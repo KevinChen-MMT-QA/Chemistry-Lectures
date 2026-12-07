@@ -1,0 +1,370 @@
+% ============================================================
+%  A2-Level Lecture 02：溶解焓与水合焓
+%  对应教材 Topic 23.2
+% ============================================================
+
+\newpage
+
+\settitle{溶解焓与水合焓（Enthalpies of Solution and Hydration）}
+
+\setcounter{section}{0}
+
+% ---- 本文件局部符号（\providecommand：多讲共存不冲突） ----
+\providecommand{\dHat}{\ensuremath{\Delta H^{\ominus}_{\rm at}}}
+\providecommand{\dHlatt}{\ensuremath{\Delta H^{\ominus}_{\rm latt}}}
+\providecommand{\dHhyd}{\ensuremath{\Delta H^{\ominus}_{\rm hyd}}}
+\providecommand{\dHsol}{\ensuremath{\Delta H^{\ominus}_{\rm sol}}}
+\providecommand{\dHf}{\ensuremath{\Delta H^{\ominus}_{\rm f}}}
+
+% ============================================================
+\section{溶解焓（Enthalpy of Solution）}
+
+\textbf{[定义]} 在标准状态下，1 mol \fillin[离子晶体][2cm] 完全溶解于 \fillin[足量水][2cm]、形成无限稀溶液时的焓变，记作 $\dHsol$。
+
+$$\ce{NaCl(s) -> Na+(aq) + Cl-(aq)} \qquad \dHsol = +3.9\ \mathrm{kJ\cdot mol^{-1}}$$
+
+\textbf{[常见离子晶体的溶解焓]}（$\mathrm{kJ\cdot mol^{-1}}$，盐不含结晶水）
+
+\vspace{1mm}
+
+\begin{center}
+\renewcommand{\arraystretch}{1.3}
+\begin{tabular}{!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}}
+\noalign{\hrule height 0.6pt}
+物质 & $\ce{NH4NO3}$ & $\ce{KNO3}$ & $\ce{KCl}$ & $\ce{NaCl}$ & $\ce{NaOH}$ & $\ce{LiCl}$ & $\ce{CuSO4}$ \\
+\noalign{\hrule height 0.6pt}
+$\dHsol$ & $+25.7$ & $+34.9$ & $+17.2$ & $+3.9$ & $-44.5$ & $-37.0$ & $-66.5$ \\
+\noalign{\hrule height 0.6pt}
+\end{tabular}
+\end{center}
+
+\vspace{1mm}
+
+\begin{itemize}
+\setlength{\itemsep}{-3pt}
+\item \textbf{溶解吸热}（$\dHsol > 0$）：$\ce{NH4NO3}$（$+25.7$）、$\ce{KNO3}$（$+34.9$）、$\ce{KCl}$（$+17.2$），溶于水时温度 \fillin[降低][1.5cm]。
+\item \textbf{溶解放热}（$\dHsol < 0$）：$\ce{NaOH}$（$-44.5$）、$\ce{LiCl}$（$-37.0$）、$\ce{CuSO4}$（$-66.5$），溶于水时温度 \fillin[升高][1.5cm]。
+\item \textbf{热效应不明显}（$\lvert\dHsol\rvert$ 很小）：$\ce{NaCl}$（$+3.9$），温度几乎不变。
+\end{itemize}
+
+\vspace{-1mm}
+
+\textbf{[生活现象]} 硝酸铵溶解时可作冰袋降温，氢氧化钠固体溶于水会明显发烫。
+
+\vspace{1mm}
+
+\begin{mdframed}
+\textbf{[例1]} 判断下列说法是否正确：
+
+（1）$\ce{NaCl}$ 溶于水时 $\dHsol \approx 0$，说明溶解过程既不吸热也不放热。（\quad）
+
+\vspace{1mm}
+
+（2）溶解焓为负值的盐，其溶解度一定比溶解焓为正值的盐大。（\quad）
+
+\begin{ansbox}
+（1）说法不正确。$\dHsol \approx 0$ 是吸热与放热两个大数相抵后的净结果：拆开晶格需吸收约 $787\ \mathrm{kJ\cdot mol^{-1}}$，水合又放出约 $783\ \mathrm{kJ\cdot mol^{-1}}$，过程中既有吸热也有放热，只是净热效应接近零。
+
+（2）说法错误。能否溶解由 $\Delta G = \Delta H - T\Delta S$ 决定，还与水合熵变有关。例如 $\ce{AgNO3}$ 的 $\dHsol = +23\ \mathrm{kJ\cdot mol^{-1}}$（吸热），却是易溶盐。
+\end{ansbox}
+\end{mdframed}
+
+% ============================================================
+
+\section{水合焓（Enthalpy of Hydration）}
+
+\textbf{[定义]} 在标准状态下，1 mol \fillin[气态离子][2cm] 溶于足量水、形成无限稀溶液时的焓变，记作 $\dHhyd$。离子与水分子之间形成 \fillin[离子-偶极作用][3cm]，放出能量，故水合焓恒为 \fillin[负值][1.5cm]。
+
+$$\ce{Na+(g) -> Na+(aq)} \qquad \dHhyd = -406\ \mathrm{kJ\cdot mol^{-1}}$$
+
+以NaCl的溶解过程为例，理解水合过程：把氯化钠晶体放入水中，晶体表面的 $\ce{Na+}$ 与 $\ce{Cl-}$ 受到水分子的吸引，脱离晶体进入溶液。水分子是 \fillin[极性][1.5cm] 分子：带部分负电的氧端朝向 $\ce{Na+}$，带部分正电的氢端朝向 $\ce{Cl-}$，把离子包围起来，形成水合离子。
+
+\vspace{1mm}
+
+\begin{center}
+    \includegraphics[width=0.40\textwidth]{lecture02_fig01.png}
+\end{center}
+
+\vspace{1mm}
+
+\textbf{[水合焓与溶解焓的联系]} 从微观上看，氯化钠的溶解可以分成两步：先拆开离子晶体，需要 \fillin[吸收][1.5cm] 能量；再让离子与水结合成水合离子，放出能量。两步的净结果就是溶解焓：
+
+$$\dHsol = \sum \dHhyd - \dHlatt$$
+
+其中 $\sum \dHhyd$ 要按化学式中的离子个数 \fillin[加权相加][2cm]，例如 $\ce{MgCl2}$ 溶解时，$\dHhyd(\ce{Cl-})$ 要乘以 \fillin[2][1.5cm]。
+
+\vspace{-2mm}
+
+\begin{itemize}
+\setlength{\itemsep}{-3pt}
+\item 水合放出的能量 \fillin[超过][1.5cm] 拆开晶体吸收的能量时，溶解放热，如 $\ce{NaOH}$、$\ce{CuSO4}$。
+\item 水合放出的能量 \fillin[不足][1.5cm] 拆开晶体吸收的能量时，溶解吸热，如 $\ce{NH4NO3}$、$\ce{KNO3}$。
+\end{itemize}
+
+\vspace{1mm}
+
+\textbf{[影响因素]} 水合焓的大小取决于离子的 \fillin[电荷密度][2cm]：电荷越高、半径越小，电荷密度越大，与水分子的吸引越强，放出的能量越多。
+
+\vspace{-2mm}
+
+\begin{itemize}
+\setlength{\itemsep}{-3pt}
+\item \textbf{离子电荷}： 半径相近时，离子电荷越高，水合焓越 \fillin[负（放出的能量越多）][3.5cm]。
+
+\begin{center}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}}
+\noalign{\hrule height 0.6pt}
+离子 & $\ce{Na+}$ & $\ce{Mg^{2+}}$ & $\ce{Al^{3+}}$ & $\ce{K+}$ & $\ce{Ca^{2+}}$ \\
+\noalign{\hrule height 0.6pt}
+$\dHhyd$ & $-406$ & $-1920$ & $-4690$ & $-322$ & $-1650$ \\
+\noalign{\hrule height 0.6pt}
+\end{tabular}
+\end{center}
+
+\item \textbf{离子半径}： 电荷相同时，离子半径越大，水合焓越 \fillin[不负（放出的能量越少）][3.5cm]。
+
+\begin{center}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}}
+\noalign{\hrule height 0.6pt}
+离子 & $\ce{Li+}$ & $\ce{Na+}$ & $\ce{K+}$ & $\ce{Cs+}$ & $\ce{F-}$ & $\ce{Cl-}$ & $\ce{Br-}$ & $\ce{I-}$ \\
+\noalign{\hrule height 0.6pt}
+$\dHhyd$ & $-519$ & $-406$ & $-322$ & $-264$ & $-506$ & $-377$ & $-347$ & $-307$ \\
+\noalign{\hrule height 0.6pt}
+\end{tabular}
+\end{center}
+\end{itemize}
+
+
+
+\begin{mdframed}
+\textbf{[例2]} 比较下列各组离子水合焓的绝对值大小（即放出能量的多少），并说明理由。
+
+\vspace{1mm}
+
+（1）$\ce{K+}$ 与 $\ce{Ca^{2+}}$：\ansline{7cm}
+
+\vspace{1mm}
+
+（2）$\ce{Li+}$ 与 $\ce{Cs+}$：\ansline{7cm}
+
+\vspace{1mm}
+
+（3）$\ce{F-}$ 与 $\ce{I-}$：\ansline{7cm}
+
+\begin{ansbox}
+（1）$\ce{Ca^{2+}}$ 的绝对值更大。它电荷更高、半径又比 $\ce{K+}$ 小，电荷密度大，与水分子的离子-偶极作用更强。
+
+（2）$\ce{Li+}$ 更大。同族从上到下半径增大、电荷密度减小，$\ce{Li+}$ 半径最小，水合放热最多。
+
+（3）$\ce{F-}$ 更大。同族从上到下半径增大，$\ce{F-}$ 半径最小、电荷密度最高。
+\end{ansbox}
+\end{mdframed}
+
+\vspace{1mm}
+
+\textbf{[为什么强调"无限稀"]} 只有在无限稀溶液中，离子间的相互作用才可以忽略，测得的 $\dHhyd$ 才只反映"单个离子与水分子"的作用，不同离子之间也才具有可比性。
+
+% ============================================================
+
+\section{溶解过程的能量循环（Energy Cycle of Dissolution）}
+
+溶解焓可以直接测定，但"为什么有的盐放热、有的盐吸热"，要靠晶格能与水合焓来解释。这两个量都可以查表，于是借助 \fillin[盖斯定律][2cm]，把"晶体直接溶解"换成"先拆成气态离子、再水合"的绕行路线，就能把溶解焓算出来。
+
+\textbf{[循环的三个节点]} 离子晶体 → 气态离子 → 水合离子。
+
+\vspace{1mm}
+
+\begin{center}
+\begin{tikzpicture}[font=\small, x=1cm, y=1cm]
+  \node (g)  at (4.6,3.6) [draw, minimum width=4.2cm, minimum height=0.9cm] {气态离子 (g)};
+  \node (s)  at (0,0)     [draw, minimum width=4.2cm, minimum height=0.9cm] {离子晶体 (s)};
+  \node (aq) at (9.2,0)   [draw, minimum width=4.6cm, minimum height=0.9cm] {水合离子 (aq)};
+
+  \draw[->,thick] (g) -- (s)  node[midway,left=3mm,align=center] {晶格能\\$\dHlatt$（负）};
+  \draw[->,thick] (g) -- (aq) node[midway,right=3mm,align=center] {水合焓总和\\$\sum\dHhyd$（负）};
+  \draw[->,thick] (s) -- (aq) node[midway,above=1.5mm] {溶解焓 $\dHsol$};
+\end{tikzpicture}
+\end{center}
+
+\vspace{1mm}
+
+下面以 $\ce{NaCl}$ 为例，按三个步骤把循环搭起来。
+
+\textbf{[步骤一：由溶解焓写出方程式]} 按溶解焓的定义，1 mol $\ce{NaCl}$ 溶于足量水：
+
+$$\ce{NaCl(s) -> Na+(aq) + Cl-(aq)} \qquad \dHsol(\ce{NaCl})$$
+
+\textbf{[步骤二：由晶格能写出方程式]} 按晶格能的定义，由气态离子结合成 1 mol $\ce{NaCl}$：
+
+$$\ce{Na+(g) + Cl-(g) -> NaCl(s)} \qquad \dHlatt(\ce{NaCl}) = -787\ \mathrm{kJ\cdot mol^{-1}}$$
+
+\textbf{[步骤三：连接气态离子与水合离子]} 步骤二从气态离子出发，步骤一以水合离子收尾。把气态离子变成水合离子，就是水合：
+
+（1）$\ce{Na+(g) -> Na+(aq)}$，$\dHhyd(\ce{Na+}) = -406\ \mathrm{kJ\cdot mol^{-1}}$。
+
+\vspace{1mm}
+
+（2）$\ce{Cl-(g) -> Cl-(aq)}$，$\dHhyd(\ce{Cl-}) = -377\ \mathrm{kJ\cdot mol^{-1}}$。
+
+\vspace{1mm}
+
+两个离子都要水合，水合焓总和为 $(-406)+(-377) = -783\ \mathrm{kJ\cdot mol^{-1}}$。
+
+\textbf{[能量图]} 把三个量按能量高低画成阶梯（单位 $\mathrm{kJ\cdot mol^{-1}}$）：气态离子在最上，晶格能与水合焓都使体系向下：
+
+\vspace{1mm}
+
+\begin{center}
+\begin{tikzpicture}[font=\footnotesize, x=1cm, y=1cm]
+  % 能级
+  \draw[thick] (0,4.0) -- (9.0,4.0);
+  \draw[thick] (0,1.4) -- (7.6,1.4);
+  \draw[thick] (2.2,2.2) -- (9.0,2.2);
+
+  % 每个能级对应的物质
+  \node[above right] at (1.8,4.0) {$\ce{Na+(g) + Cl-(g)}$};
+  \node[above right] at (1.8,1.4) {$\ce{NaCl(s)}$};
+  \node[above right] at (2.4,2.2) {$\ce{Na+(aq) + Cl-(aq)}$};
+
+  % 各步焓变
+  \draw[->,thick] (1.4,4.0) -- (1.4,1.4) node[midway,left] {晶格能 $-787$};
+  \draw[->,thick] (8.4,4.0) -- (8.4,2.2) node[midway,left=2mm] {水合焓总和 $-783$};
+  \draw[->,thick] (6.6,1.4) -- (6.6,2.2) node[midway,left] {溶解焓 $+4$};
+
+  % 能量坐标
+  \draw[->,line width=1.6pt] (-1.0,1.2) -- (-1.0,3.9);
+  \node[left] at (-1.15,3.75) {能量};
+  \node[left] at (-1.15,3.2) {高};
+  \node[left] at (-1.15,1.3) {低};
+\end{tikzpicture}
+\end{center}
+
+\vspace{1mm}
+
+说明NaCl水合放出的能量几乎正好抵消晶格能——这正是NaCl的溶解焓很小的原因。
+
+\textbf{[由能量图到关系式]} 从气态离子出发有两条路线：一条先经晶格能回到晶体、再经溶解焓到达水合离子；另一条直接水合到水合离子。两条路线的焓变相等：
+
+$$\dHlatt + \dHsol = \sum \dHhyd$$
+
+移项即得溶解焓：
+
+$$\dHsol = \sum \dHhyd - \dHlatt$$
+
+\textbf{[代入数据]}
+
+$$\dHsol(\ce{NaCl}) = (-783) - (-787) = +4\ \mathrm{kJ\cdot mol^{-1}}$$
+
+即 $\ce{NaCl}$ 溶于水吸热 $4\ \mathrm{kJ\cdot mol^{-1}}$，与实测值 $+3.9\ \mathrm{kJ\cdot mol^{-1}}$ 一致；热效应很小，溶解前后温度几乎不变。
+
+\begin{mdframed}
+\textbf{[例3]} 已知（单位 $\mathrm{kJ\cdot mol^{-1}}$）：$\dHsol(\ce{NaF}) = -10$，$\dHlatt(\ce{NaF}) = -902$。
+
+\vspace{1mm}
+
+（1）写出 $\dHsol$ 与 $\dHlatt$、$\sum\dHhyd$ 的关系式：\fillin[$\dHsol = \sum\dHhyd - \dHlatt$][6cm]
+
+\vspace{1mm}
+
+（2）求 $\dHhyd(\ce{Na+}) + \dHhyd(\ce{F-})$ 的值。\fillin[$-912\ \mathrm{kJ\cdot mol^{-1}}$][5cm]
+\end{mdframed}
+
+\begin{mdframed}
+\textbf{[例4]} 已知（单位 $\mathrm{kJ\cdot mol^{-1}}$）：$\dHsol(\ce{AgNO3}) = +23$，$\dHhyd(\ce{Ag+}) = -464$，$\dHhyd(\ce{NO3-}) = -306$。
+
+\vspace{1mm}
+
+（1）画出 $\ce{AgNO3}$ 溶解过程的能量循环图。
+
+\ansspace{5cm}
+
+（2）计算 $\ce{AgNO3(s)}$ 的晶格能。\fillin[$-793\ \mathrm{kJ\cdot mol^{-1}}$][5cm]
+
+\begin{ansbox}
+（1）循环如下：
+
+\vspace{1mm}
+
+\begin{center}
+\begin{tikzpicture}[font=\footnotesize, x=1cm, y=1cm]
+  \node (g)  at (4.6,3.4) [draw, minimum width=4.4cm, minimum height=0.85cm] {$\ce{Ag+(g) + NO3-(g)}$};
+  \node (s)  at (0,0)     [draw, minimum width=3.4cm, minimum height=0.85cm] {$\ce{AgNO3(s)}$};
+  \node (aq) at (9.0,0)   [draw, minimum width=4.8cm, minimum height=0.85cm] {$\ce{Ag+(aq) + NO3-(aq)}$};
+
+  \draw[->,thick] (s) -- (g)  node[midway,left=3mm,align=center] {$-\dHlatt$\\$= +793$};
+  \draw[->,thick] (g) -- (aq) node[midway,right=3mm,align=center] {$\sum\dHhyd$\\$= -770$};
+  \draw[->,thick] (s) -- (aq) node[midway,below=1mm] {$\dHsol = +23$};
+\end{tikzpicture}
+\end{center}
+
+（2）$\dHsol = \sum\dHhyd - \dHlatt$，即 $+23 = [(-464) + (-306)] - \dHlatt = -770 - \dHlatt$
+
+$\dHlatt(\ce{AgNO3}) = -770 - 23 = -793\ \mathrm{kJ\cdot mol^{-1}}$
+\end{ansbox}
+\end{mdframed}
+
+\begin{mdframed}
+\textbf{[例5]} 已知（单位 $\mathrm{kJ\cdot mol^{-1}}$）：$\dHsol(\ce{AlF3}) = -27$，$\dHhyd(\ce{Al^{3+}}) = -4690$，$\dHhyd(\ce{F-}) = -506$。
+
+\vspace{1mm}
+
+（1）写出水合焓总和的表达式（注意离子个数）。\fillin[$\dHhyd(\ce{Al^{3+}}) + 3\dHhyd(\ce{F-}) = -4690 + 3(-506) = -6208$][6cm]
+
+\vspace{1mm}
+
+（2）计算 $\ce{AlF3(s)}$ 的晶格能。\fillin[$-6181\ \mathrm{kJ\cdot mol^{-1}}$][5cm]
+\end{mdframed}
+
+\begin{mdframed}
+\textbf{[例6]} 已知（单位 $\mathrm{kJ\cdot mol^{-1}}$）：$\dHlatt(\ce{MgCl2}) = -2526$，$\dHhyd(\ce{Mg^{2+}}) = -1920$，$\dHhyd(\ce{Cl-}) = -377$。
+
+\vspace{1mm}
+
+（1）计算 $\ce{MgCl2(s)}$ 的溶解焓。\fillin[$-148\ \mathrm{kJ\cdot mol^{-1}}$][5cm]
+
+\vspace{1mm}
+
+（2）判断 $\ce{MgCl2}$ 溶于水时温度升高还是降低，说明依据。\ansline{6cm}
+
+\begin{ansbox}
+（1）$\dHsol = [\dHhyd(\ce{Mg^{2+}}) + 2\dHhyd(\ce{Cl-})] - \dHlatt = [(-1920) + 2(-377)] - (-2526) = -148\ \mathrm{kJ\cdot mol^{-1}}$
+
+（2）温度升高。$\dHsol < 0$，溶解过程放热，放出的热量使溶液温度上升。
+\end{ansbox}
+\end{mdframed}
+
+% ============================================================
+\section*{本讲小结：定义与符号}
+
+\vspace{1mm}
+
+\begin{center}
+\renewcommand{\arraystretch}{1.3}
+\begin{tabular}{!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}>{\centering\arraybackslash}m{0.40\textwidth}!{\vrule width 0.6pt}c!{\vrule width 0.6pt}}
+\noalign{\hrule height 0.6pt}
+\makecell{名称} & \makecell{符号} & \makecell{含义} & \makecell{符号正负} \\
+\noalign{\hrule height 0.6pt}
+晶格能 & $\dHlatt$ & 气态离子结合成 1 mol 离子晶体\newline{\small The enthalpy change when 1 mol of an ionic solid is formed from its gaseous ions under standard conditions.} & 恒为 $-$ \\
+\noalign{\hrule height 0.6pt}
+水合焓 & $\dHhyd$ & 1 mol 气态离子溶于水成为水合离子\newline{\small The enthalpy change when 1 mol of gaseous ions is completely hydrated by water.} & 恒为 $-$ \\
+\noalign{\hrule height 0.6pt}
+溶解焓 & $\dHsol$ & 1 mol 离子晶体溶于水成为水合离子\newline{\small The enthalpy change when 1 mol of an ionic solid dissolves in a large excess of water to form a very dilute solution of hydrated ions.} & 视两者相对大小 \\
+\noalign{\hrule height 0.6pt}
+\end{tabular}
+\end{center}
+
+\vspace{1mm}
+
+% ============================================================
+\vspace{6mm}
+
+\section*{课后作业}
+
+% 旧版作业与答案已移至 exercises/，暂时置空，待习题重新编排
+\input{exercises/lecture02_ex}
+
+\input{exercises/answers/lecture02_ans}
+
+\input{appendix/lecture02_app}

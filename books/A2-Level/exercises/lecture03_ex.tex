@@ -1,0 +1,275 @@
+﻿﻿% ============================================================
+% lecture03 课后作业（选自 23 Chemical Energetics Workbook）
+% 23.3 Entropy change, Delta S
+% ============================================================
+
+
+\begin{center}
+\begin{minipage}{0.96\textwidth}
+\noindent\textbf{1.} (a) Complete Table 3.1 by placing a tick ($\checkmark$) in the appropriate column for each energy change.
+
+\vspace{1mm}
+
+\centering
+\renewcommand{\arraystretch}{1.4}
+\begin{tabular}{!{\vrule width 0.6pt}p{0.30\textwidth}!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}}
+\noalign{\hrule height 0.6pt}
+\makecell[l]{\textbf{energy change}} & \makecell{\textbf{always}\\\textbf{positive}} & \makecell{\textbf{always}\\\textbf{negative}} & \makecell{\textbf{can be either}} \\
+\noalign{\hrule height 0.6pt}
+bond energy & & & \\
+\noalign{\hrule height 0.6pt}
+enthalpy change of atomisation & & & \\
+\noalign{\hrule height 0.6pt}
+enthalpy change of formation & & & \\
+\noalign{\hrule height 0.6pt}
+\end{tabular}
+\end{minipage}
+\end{center}
+
+\vspace{1mm}
+
+\noindent (b) Define the term \textit{standard enthalpy change of atomisation}. \hfill [2]
+
+\vspace{2cm}
+
+\noindent (c) Calculate the lattice energy, $\Delta H_{\mathrm{latt}}$, of $\ce{Ag2O(s)}$.
+
+\vspace{1mm}
+
+\begin{center}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{!{\vrule width 0.6pt}p{0.62\textwidth}!{\vrule width 0.6pt}c!{\vrule width 0.6pt}}
+\noalign{\hrule height 0.6pt}
+\makecell[l]{\textbf{energy change}} & \makecell{\textbf{value} / $\mathrm{kJ\,mol^{-1}}$} \\
+\noalign{\hrule height 0.6pt}
+standard enthalpy change of atomisation of silver & $+285$ \\
+\noalign{\hrule height 0.6pt}
+first ionisation energy of silver & $+731$ \\
+\noalign{\hrule height 0.6pt}
+second ionisation energy of silver & $+2074$ \\
+\noalign{\hrule height 0.6pt}
+bond energy of $\ce{O=O}$ & $+496$ \\
+\noalign{\hrule height 0.6pt}
+bond energy of $\ce{O-O}$ & $+150$ \\
+\noalign{\hrule height 0.6pt}
+first electron affinity of oxygen & $-141$ \\
+\noalign{\hrule height 0.6pt}
+second electron affinity of oxygen & $+798$ \\
+\noalign{\hrule height 0.6pt}
+first ionisation energy of oxygen & $+1314$ \\
+\noalign{\hrule height 0.6pt}
+standard enthalpy change of formation of silver oxide, $\ce{Ag2O(s)}$ & $-31$ \\
+\noalign{\hrule height 0.6pt}
+\end{tabular}
+\end{center}
+
+\vspace{1mm}
+
+\noindent Show your working. \hfill [3]
+
+\vspace{3.4cm}
+
+\noindent (d) Suggest the trend in the lattice energies of $\ce{Ag2S(s)}$, $\ce{Ag2O(s)}$ and $\ce{Ag2Se(s)}$. \hfill [2]
+
+\vspace{2.2cm}
+
+\vspace{4mm}
+
+% ------------------------------------------------------------
+\noindent\textbf{2.} Fig. 2.1 is an incomplete energy cycle for calcium fluoride, $\ce{CaF2}$.
+
+\vspace{1mm}
+
+\begin{center}
+\begin{tikzpicture}[font=\small, x=1cm, y=1cm]
+  \node (el)  at (0,0)     [draw, minimum width=3.0cm, minimum height=0.8cm] {$\ce{Ca(s) + F2(g)}$};
+  \node (ion) at (0,2.7)   [draw, minimum width=3.0cm, minimum height=0.8cm] {$\ce{Ca^{2+}(g) + 2F-(g)}$};
+  \node (sol) at (6.8,2.7) [draw, minimum width=3.0cm, minimum height=0.8cm] {$\ce{Ca^{2+}(aq) + 2F-(aq)}$};
+  \node (cmp) at (6.8,0)   [draw, minimum width=3.0cm, minimum height=0.8cm] {$\ce{CaF2(s)}$};
+
+  \draw[->,thick] (el.north) -- (ion.south)  node[midway,left=2mm,align=center] {process 1\\ $+1395$};
+  \draw[->,thick] (ion.east) -- (sol.west)   node[midway,above=1mm,align=center] {process 2\\ $\Delta H_{\mathrm{hyd}}$};
+  \draw[->,thick] (el.east) -- (cmp.west)    node[midway,below=1mm,align=center] {process 3\\ $\Delta H_{\mathrm{f}} = -1214$};
+  \draw[->,thick] (cmp.north) -- (sol.south) node[midway,right=2mm,align=center] {process 4\\ $\Delta H_{\mathrm{sol}} = +13$};
+\node[font=\footnotesize] at (3.4,-1.5) {Fig. 2.1};
+\end{tikzpicture}
+\end{center}
+
+\vspace{1mm}
+
+\noindent The enthalpy change of hydration of $\ce{Ca^{2+}}$ is $-1650\ \mathrm{kJ\,mol^{-1}}$.
+
+\vspace{1mm}
+
+\noindent Calculate the enthalpy change of hydration of $\ce{F-}$. \hfill [3]
+
+\vspace{3.2cm}
+
+
+\vspace{4mm}
+
+% ------------------------------------------------------------
+\noindent\textbf{3.} (a) Define the term \textit{entropy}. \hfill [1]
+
+\vspace{2.2cm}
+
+\needspace{5cm}
+\noindent (b) (i) Place one tick ($\checkmark$) in each row of Table 3.1 to show the sign of the entropy change, $\Delta S$, for each process.
+
+\vspace{1mm}
+
+\begin{center}
+\renewcommand{\arraystretch}{1.3}
+\begin{tabular}{!{\vrule width 0.6pt}p{0.44\textwidth}!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}}
+\noalign{\hrule height 0.6pt}
+\makecell[l]{\textbf{process}} & \makecell{$\Delta S$ is\\negative} & \makecell{$\Delta S$ is\\positive} \\
+\noalign{\hrule height 0.6pt}
+steam condensing into water & & \\
+\noalign{\hrule height 0.6pt}
+solid KCl dissolving in water & & \\
+\noalign{\hrule height 0.6pt}
+\end{tabular}
+\end{center}
+
+\vspace{1mm}
+
+\noindent (ii) Chlorine trifluoride, $\ce{ClF3}$, decomposes on heating into its elements, as shown.
+
+$$\ce{2ClF3(g) -> Cl2(g) + 3F2(g)}$$
+
+\noindent Standard entropies are shown in Table 3.2.
+
+\vspace{1mm}
+
+\begin{center}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}}
+\noalign{\hrule height 0.6pt}
+\makecell{\textbf{substance}} & \makecell{$\ce{ClF3(g)}$} & \makecell{$\ce{Cl2(g)}$} & \makecell{$\ce{F2(g)}$} \\
+\noalign{\hrule height 0.6pt}
+$S^{\ominus}/\mathrm{J\,K^{-1}\,mol^{-1}}$ & $+281.6$ & $+223.1$ & $+203.0$ \\
+\noalign{\hrule height 0.6pt}
+\end{tabular}
+\end{center}
+
+\vspace{1mm}
+
+\noindent Calculate the standard entropy change, $\Delta S^{\ominus}$, in $\mathrm{J\,K^{-1}\,mol^{-1}}$, for this reaction.
+
+\vspace{2.6cm}
+
+\noindent $\Delta S^{\ominus} = $ \dotfill\ $\mathrm{J\,K^{-1}\,mol^{-1}}$ \hfill [2]
+
+\vspace{2mm}
+
+\noindent (c) Group 2 carbonates decompose on heating:
+
+$$\ce{MCO3(s) -> MO(s) + CO2(g)}$$
+
+\noindent (i) Predict the sign of the entropy change, $\Delta S$, for this reaction. Explain your answer. \hfill [1]
+
+\vspace{2.2cm}
+
+\noindent (ii) The Gibbs equation is $\Delta G^{\ominus} = \Delta H^{\ominus} - T\Delta S^{\ominus}$.
+
+\noindent Fig. 3.1 shows values of the Gibbs free energy change, $\Delta G^{\ominus}$, in $\mathrm{kJ\,mol^{-1}}$, at different temperatures, $T$, in K. Assume that $\Delta H^{\ominus}$ and $\Delta S^{\ominus}$ remain constant over this temperature range.
+
+\vspace{1mm}
+
+\begin{center}
+\begin{tikzpicture}[font=\footnotesize, x=0.0050cm, y=0.018cm]
+  \draw[->,thick] (500,0) -- (1820,0) node[right] {$T/\mathrm{K}$};
+  \draw[->,thick] (500,-110) -- (500,170) node[left] {$\Delta G^{\ominus}/\mathrm{kJ\,mol^{-1}}$};
+  \foreach \x in {600,800,1000,1200,1400,1600} {
+    \draw[gray] (\x,0) -- (\x,-3) node[below,black] {\x};
+  }
+  \foreach \y in {-100,-50,0,50,100,150} {
+    \draw[gray] (500,\y) -- (520,\y) node[left,black] {\y};
+  }
+  \draw[very thick] (600,80) -- (1500,-55);
+  \node[below] at (1050,-150) {Fig. 3.1};
+\end{tikzpicture}
+\end{center}
+
+\vspace{1mm}
+
+\noindent Use the gradient and intercept on the $y$-axis in Fig. 3.1 and the Gibbs equation to determine:
+
+\vspace{1mm}
+
+\noindent $\Delta S^{\ominus}$ for this reaction $=$ \dotfill\ $\mathrm{J\,K^{-1}\,mol^{-1}}$
+
+\vspace{1.8cm}
+
+\noindent minimum temperature, $T = $ \dotfill\ $\mathrm{K}$
+
+\vspace{1.8cm}
+
+\noindent $\Delta H^{\ominus}$ for this reaction $=$ \dotfill\ $\mathrm{kJ\,mol^{-1}}$ \hfill [4]
+
+\vspace{2mm}
+
+
+\vspace{4mm}
+
+% ------------------------------------------------------------
+\noindent\textbf{4.} Fig. 3.1 shows how the entropy, $S$, of a pure substance changes with temperature, $T$.
+
+\vspace{1mm}
+
+\begin{center}
+\begin{tikzpicture}[font=\footnotesize, x=1cm, y=0.85cm]
+  \draw[->,thick] (0,0) -- (9,0) node[below] {$T$};
+  \draw[->,thick] (0,0) -- (0,7) node[left] {$S$};
+  \draw[very thick] (0.5,1.2) -- (3.2,2.4);
+  \draw[very thick] (3.2,3.3) -- (6.0,4.4);
+  \draw[very thick] (6.0,5.9) -- (8.6,6.6);
+  \draw[dashed] (3.2,0) -- (3.2,2.4);
+  \draw[dashed] (6.0,0) -- (6.0,4.4);
+  \node[below] at (3.2,0) {$T_1$};
+  \node[below] at (6.0,0) {$T_2$};
+  \node[below] at (4.6,-1.2) {Fig. 3.1};
+\end{tikzpicture}
+\end{center}
+
+\vspace{1mm}
+
+\noindent (a) Identify the processes occurring at $T_1$ and $T_2$. \hfill [1]
+
+\vspace{1.6cm}
+
+\noindent (b) Explain why the entropy change at $T_2$ is greater than the entropy change at $T_1$. \hfill [1]
+
+\vspace{2cm}
+
+\noindent (c) Table 2.1 shows the standard entropies of water in three states.
+
+\vspace{1mm}
+
+\begin{center}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}}
+\noalign{\hrule height 0.6pt}
+\makecell{\textbf{state}} & \makecell{$\ce{H2O(s)}$} & \makecell{$\ce{H2O(l)}$} & \makecell{$\ce{H2O(g)}$} \\
+\noalign{\hrule height 0.6pt}
+$S^{\ominus}/\mathrm{J\,K^{-1}\,mol^{-1}}$ & $41.0$ & $69.9$ & $188.8$ \\
+\noalign{\hrule height 0.6pt}
+\end{tabular}
+\end{center}
+
+\vspace{1mm}
+
+\noindent (i) Explain why the standard entropy of $\ce{H2O(g)}$ is much greater than that of $\ce{H2O(l)}$. \hfill [1]
+
+\vspace{2cm}
+
+\noindent (ii) Explain why the increase in entropy when water boils is greater than the increase in entropy when ice melts. \hfill [1]
+
+\vspace{2cm}
+
+\noindent (iii) For the melting of ice, $\Delta H^{\ominus} = +6.03\ \mathrm{kJ\,mol^{-1}}$ and $\Delta S^{\ominus} = +22.1\ \mathrm{J\,K^{-1}\,mol^{-1}}$.
+
+\noindent Show that the melting point of ice is $0\ ^{\circ}\mathrm{C}$. \hfill [2]
+
+\vspace{2.6cm}
+

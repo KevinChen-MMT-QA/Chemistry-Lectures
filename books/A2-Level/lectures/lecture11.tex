@@ -1,0 +1,303 @@
+% ============================================================
+%  A2-Level Lecture 11：溶度积与同离子效应
+%  对应教材 Topic 25.1.7–25.1.9
+% ============================================================
+
+\newpage
+
+% \settitle{溶度积与同离子效应}
+
+\settitle{溶度积与同离子效应（Solubility Product）}
+
+\setcounter{section}{0}
+
+% ============================================================
+\section{溶解度与饱和溶液（Solubility and Saturated Solutions）}
+
+\textbf{[溶解度]} 一定温度下，某物质在 $100\ \mathrm{g}$ 水中达到饱和时所溶解的质量（或物质的量），称为该物质的\textbf{溶解度}（solubility）。
+
+\textbf{[饱和溶液]} 一定温度下，不能再继续溶解某溶质的溶液，称为\textbf{饱和溶液}（saturated solution）。此时未溶解的固体与溶液中的离子之间建立动态平衡，溶解速率与结晶速率相等。
+
+\textbf{[难溶盐]} 绝对不溶的物质并不存在。习惯上把溶解度很小的盐称为\textbf{难溶盐}（sparingly soluble salt），例如 $\ce{AgCl}$、$\ce{BaSO4}$、$\ce{CaCO3}$。难溶盐的饱和溶液中离子浓度很低，但仍满足化学平衡的规律。
+
+% ============================================================
+\section{溶度积 $K_{\mathrm{sp}}$（The Solubility Product）}
+
+\textbf{[定义]} 难溶盐的饱和溶液中，各离子浓度（以 $\mathrm{mol\cdot dm^{-3}}$ 为单位）的幂之积，称为该盐的\textbf{溶度积}（solubility product），记作 $K_{\mathrm{sp}}$。
+
+对一般的难溶盐 $\mathrm{A}_a\mathrm{B}_b$：
+
+$$\mathrm{A}_a\mathrm{B}_b(\mathrm{s}) \rightleftharpoons a\,\mathrm{A}^{b+}(\mathrm{aq}) + b\,\mathrm{B}^{a-}(\mathrm{aq})$$
+
+$$K_{\mathrm{sp}} = [\mathrm{A}^{b+}]^a[\mathrm{B}^{a-}]^b$$
+
+\textbf{[两个要点]}
+
+\vspace{-2mm}
+
+\begin{itemize}
+\setlength{\itemsep}{-3pt}
+\item 纯固体的浓度视为常数，\textbf{不写入} $K_{\mathrm{sp}}$ 表达式。
+\item $K_{\mathrm{sp}}$ 只随温度改变；同一温度下，不论溶液中是否还有其他离子，$K_{\mathrm{sp}}$ 都不变。
+\end{itemize}
+
+\vspace{1mm}
+
+\textbf{[表达式的写法]} 以 $\ce{AgCl}$、$\ce{PbCl2}$、$\ce{Ag2CrO4}$ 为例：
+
+\vspace{1mm}
+
+\begin{center}
+\renewcommand{\arraystretch}{1.3}
+\begin{tabular}{!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}}
+\noalign{\hrule height 0.6pt}
+\makecell{难溶盐} & \makecell{溶解平衡} & \makecell{$K_{\mathrm{sp}}$ 表达式} \\
+\noalign{\hrule height 0.6pt}
+$\ce{AgCl}$ & $\ce{AgCl(s) <=> Ag+ + Cl-}$ & $[\ce{Ag+}][\ce{Cl-}]$ \\
+\noalign{\hrule height 0.6pt}
+$\ce{PbCl2}$ & $\ce{PbCl2(s) <=> Pb^{2+} + 2Cl-}$ & $[\ce{Pb^{2+}}][\ce{Cl-}]^2$ \\
+\noalign{\hrule height 0.6pt}
+$\ce{Ag2CrO4}$ & $\ce{Ag2CrO4(s) <=> 2Ag+ + CrO4^{2-}}$ & $[\ce{Ag+}]^2[\ce{CrO4^{2-}}]$ \\
+\noalign{\hrule height 0.6pt}
+\end{tabular}
+\end{center}
+
+\vspace{1mm}
+
+\textbf{[单位]} $K_{\mathrm{sp}}$ 的单位由表达式决定：1:1 型为 $\mathrm{mol^2\cdot dm^{-6}}$，1:2 型为 $\mathrm{mol^3\cdot dm^{-9}}$。教材与考试中常只写数值，但写单位时应按上式推导。
+
+\textbf{[常见难溶盐的 $K_{\mathrm{sp}}$]}（$298\ \mathrm{K}$）
+
+\vspace{1mm}
+
+\begin{center}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}}
+\noalign{\hrule height 0.6pt}
+\makecell{盐} & \makecell{$K_{\mathrm{sp}}$} & \makecell{盐} & \makecell{$K_{\mathrm{sp}}$} \\
+\noalign{\hrule height 0.6pt}
+$\ce{AgCl}$ & $1.8\times10^{-10}$ & $\ce{BaSO4}$ & $1.1\times10^{-10}$ \\
+\noalign{\hrule height 0.6pt}
+$\ce{CaCO3}$ & $3.3\times10^{-9}$ & $\ce{Mg(OH)2}$ & $1.8\times10^{-11}$ \\
+\noalign{\hrule height 0.6pt}
+$\ce{Ag2CrO4}$ & $1.1\times10^{-12}$ & $\ce{Ca(OH)2}$ & $5.5\times10^{-6}$ \\
+\noalign{\hrule height 0.6pt}
+\end{tabular}
+\end{center}
+
+\vspace{1mm}
+
+\textbf{[不能直接比较]} 表中 $\ce{Ag2CrO4}$ 的 $K_{\mathrm{sp}}$ 比 $\ce{AgCl}$ 小，但它的溶解度反而更大。原因是两者的表达式不同：$\ce{Ag2CrO4}$ 的 $K_{\mathrm{sp}}$ 中含 $[\ce{Ag+}]^2$，幂次不同不能直接比大小。只有\textbf{同类型}（如都是 1:1 型）的盐，才能用 $K_{\mathrm{sp}}$ 直接比较溶解度。
+
+\begin{mdframed}
+\textbf{[例1]} 写出下列难溶盐的溶解平衡与 $K_{\mathrm{sp}}$ 表达式，并注明单位：
+
+（1）$\ce{CaCO3}$：\fillin[][9cm]
+
+\vspace{1mm}
+
+（2）$\ce{Ag2CrO4}$：\fillin[][9cm]
+
+\vspace{1mm}
+
+（3）$\ce{Ca3(PO4)2}$：\fillin[][9cm]
+\end{mdframed}
+
+% ============================================================
+\section{由溶解度求 $K_{\mathrm{sp}}$（Calculating $K_{\mathrm{sp}}$ from Solubility）}
+
+\textbf{[解题思路]} 溶解度 $s$ 是“每升饱和溶液溶解的盐的物质的量”。先由溶解平衡的计量关系，把各离子浓度用 $s$ 表示，再代入 $K_{\mathrm{sp}}$ 表达式。
+
+对 1:1 型 $\mathrm{AB}$：$[\mathrm{A^+}] = [\mathrm{B^-}] = s$，$K_{\mathrm{sp}} = s^2$。
+
+对 1:2 型 $\mathrm{AB_2}$：$[\mathrm{A^{2+}}] = s$，$[\mathrm{B^-}] = 2s$，$K_{\mathrm{sp}} = s(2s)^2 = 4s^3$。
+
+\begin{mdframed}
+\textbf{[例2]}（教材原题）$298\ \mathrm{K}$ 时，$\ce{MgF2}$ 饱和溶液的溶解度为 $1.22\times10^{-3}\ \mathrm{mol\cdot dm^{-3}}$。求 $\ce{MgF2}$ 的 $K_{\mathrm{sp}}$。
+
+\vspace{1mm}
+
+（1）写出溶解平衡：\fillin[][6cm]
+
+\vspace{1mm}
+
+（2）$[\ce{Mg^{2+}}] = $ \fillin[][3cm] $\mathrm{mol\cdot dm^{-3}}$，$[\ce{F-}] = $ \fillin[][3cm] $\mathrm{mol\cdot dm^{-3}}$。
+
+\vspace{1mm}
+
+（3）$K_{\mathrm{sp}} = $ \fillin[][5cm]，单位 \fillin[][3cm]。
+\end{mdframed}
+
+\begin{mdframed}
+\textbf{[例3]}（教材原题）氟化亚汞 $\ce{Hg2F2}$ 难溶于水，阳离子以双原子离子 $\ce{Hg2^{2+}}$ 形式存在。$298\ \mathrm{K}$ 时其溶解度为 $9.20\times10^{-3}\ \mathrm{mol\cdot dm^{-3}}$。
+
+\vspace{1mm}
+
+（1）写出 $\ce{Hg2F2}$ 的 $K_{\mathrm{sp}}$ 表达式并注明单位：\fillin[][9cm]
+
+\vspace{1mm}
+
+（2）计算 $K_{\mathrm{sp}}$：\fillin[][5cm]
+\end{mdframed}
+
+\begin{mdframed}
+\textbf{[例4]} $298\ \mathrm{K}$ 时 $\ce{AgCl}$ 的溶解度为 $1.34\times10^{-5}\ \mathrm{mol\cdot dm^{-3}}$，求 $\ce{AgCl}$ 的 $K_{\mathrm{sp}}$。
+
+\vspace{2.5cm}
+\end{mdframed}
+
+% ============================================================
+\section{由 $K_{\mathrm{sp}}$ 求溶解度（Calculating Solubility from $K_{\mathrm{sp}}$）}
+
+\textbf{[解题思路]} 这是上一节的逆运算：设溶解度为 $s$，把各离子浓度用 $s$ 表示，代入 $K_{\mathrm{sp}}$ 表达式解方程。
+
+\vspace{-2mm}
+
+\begin{itemize}
+\setlength{\itemsep}{-3pt}
+\item 1:1 型：$K_{\mathrm{sp}} = s^2$，$s = \sqrt{K_{\mathrm{sp}}}$。
+\item 1:2 型：$K_{\mathrm{sp}} = 4s^3$，$s = \sqrt[3]{K_{\mathrm{sp}}/4}$。
+\end{itemize}
+
+\vspace{1mm}
+
+\begin{mdframed}
+\textbf{[例5]}（教材原题）$298\ \mathrm{K}$ 时 $\ce{CuO}$ 的 $K_{\mathrm{sp}} = 5.9\times10^{-36}\ \mathrm{mol^2\cdot dm^{-6}}$。求 $\ce{CuO}$ 饱和溶液的溶解度。
+
+\vspace{2.5cm}
+\end{mdframed}
+
+\begin{mdframed}
+\textbf{[例6]} $298\ \mathrm{K}$ 时 $\ce{Ca(OH)2}$ 的 $K_{\mathrm{sp}} = 5.5\times10^{-6}\ \mathrm{mol^3\cdot dm^{-9}}$。
+
+\vspace{1mm}
+
+（1）设溶解度为 $s$，写出 $K_{\mathrm{sp}}$ 与 $s$ 的关系式：\fillin[][6cm]
+
+\vspace{1mm}
+
+（2）$s = $ \fillin[][4cm] $\mathrm{mol\cdot dm^{-3}}$。
+
+\vspace{1mm}
+
+（3）已知 $M(\ce{Ca(OH)2}) = 74\ \mathrm{g\cdot mol^{-1}}$，饱和溶液的质量浓度为 \fillin[][3cm] $\mathrm{g\cdot dm^{-3}}$。
+\end{mdframed}
+
+% ============================================================
+\section{溶度积规则与同离子效应（The Common Ion Effect）}
+
+\textbf{[溶度积规则]} 把溶液中各离子浓度的幂之积记为 $Q$，与 $K_{\mathrm{sp}}$ 比较即可判断有无沉淀：
+
+\vspace{1mm}
+
+\begin{center}
+\renewcommand{\arraystretch}{1.3}
+\begin{tabular}{!{\vrule width 0.6pt}c!{\vrule width 0.6pt}p{0.46\textwidth}!{\vrule width 0.6pt}}
+\noalign{\hrule height 0.6pt}
+\makecell{$Q$ 与 $K_{\mathrm{sp}}$} & \makecell{结论} \\
+\noalign{\hrule height 0.6pt}
+$Q < K_{\mathrm{sp}}$ & 未饱和，无沉淀，固体继续溶解 \\
+\noalign{\hrule height 0.6pt}
+$Q = K_{\mathrm{sp}}$ & 恰好饱和，溶解与结晶达平衡 \\
+\noalign{\hrule height 0.6pt}
+$Q > K_{\mathrm{sp}}$ & 过饱和，析出沉淀 \\
+\noalign{\hrule height 0.6pt}
+\end{tabular}
+\end{center}
+
+\vspace{1mm}
+
+\textbf{[同离子效应]} 在难溶盐的饱和溶液中加入含有相同离子的另一种电解质，难溶盐的溶解度会\textbf{减小}，这种现象称为\textbf{同离子效应}（common ion effect）。
+
+$$\ce{AgCl(s) <=> Ag+ + Cl-}$$
+
+加入 $\ce{NaCl}$ 后，$[\ce{Cl-}]$ 增大，平衡向 \fillin[左][1.5cm] 移动，$\ce{AgCl}$ 析出，溶解的量减少。用 $K_{\mathrm{sp}}$ 表述就是：$[\ce{Ag+}][\ce{Cl-}]$ 已超过 $K_{\mathrm{sp}}$，多余的 $\ce{Ag+}$ 与 $\ce{Cl-}$ 结合成沉淀，直到乘积重新等于 $K_{\mathrm{sp}}$。
+
+\textbf{[含同离子时的溶解度]} 设溶液中已有浓度为 $c$ 的 $\ce{Cl-}$，且 $c$ 远大于 $\ce{AgCl}$ 溶解产生的量，则
+
+$$[\ce{Ag+}] = \frac{K_{\mathrm{sp}}}{[\ce{Cl-}]} \approx \frac{K_{\mathrm{sp}}}{c}$$
+
+\textbf{[分步沉淀]} 向含多种离子的溶液中逐滴加入沉淀剂，$Q$ 先达到 $K_{\mathrm{sp}}$ 的离子先沉淀。利用这一原理可以分离离子，但两种离子的 $K_{\mathrm{sp}}$ 相差不大时，沉淀会同时发生。
+
+\begin{mdframed}
+\textbf{[例7]} $298\ \mathrm{K}$ 时 $\ce{AgCl}$ 的 $K_{\mathrm{sp}} = 1.8\times10^{-10}$。
+
+\vspace{1mm}
+
+（1）$\ce{AgCl}$ 在纯水中的溶解度 $s_1 = $ \fillin[][4cm] $\mathrm{mol\cdot dm^{-3}}$。
+
+\vspace{1mm}
+
+（2）$\ce{AgCl}$ 在 $0.10\ \mathrm{mol\cdot dm^{-3}}$ $\ce{NaCl}$ 溶液中的溶解度 $s_2 = $ \fillin[][4cm] $\mathrm{mol\cdot dm^{-3}}$。
+
+\vspace{1mm}
+
+（3）$s_2$ 远小于 $s_1$，原因是 \fillin[][9cm]。
+\end{mdframed}
+
+\begin{mdframed}
+\textbf{[例8]} 将等体积的 $1.0\times10^{-3}\ \mathrm{mol\cdot dm^{-3}}$ $\ce{AgNO3}$ 溶液与 $1.0\times10^{-3}\ \mathrm{mol\cdot dm^{-3}}$ $\ce{NaCl}$ 溶液混合。已知 $K_{\mathrm{sp}}(\ce{AgCl}) = 1.8\times10^{-10}$。
+
+\vspace{1mm}
+
+（1）混合后 $[\ce{Ag+}]$ 与 $[\ce{Cl-}]$ 各为 \fillin[][3cm] $\mathrm{mol\cdot dm^{-3}}$。
+
+\vspace{1mm}
+
+（2）$Q = $ \fillin[][4cm]，与 $K_{\mathrm{sp}}$ 比较：\fillin[][3cm]。
+
+\vspace{1mm}
+
+（3）结论：\fillin[][5cm]。
+\end{mdframed}
+
+\begin{mdframed}
+\textbf{[例9]} 某溶液中含有 $\ce{Cl-}$ 和 $\ce{I-}$，浓度均为 $0.010\ \mathrm{mol\cdot dm^{-3}}$。逐滴加入 $\ce{AgNO3}$ 溶液。已知 $K_{\mathrm{sp}}(\ce{AgCl}) = 1.8\times10^{-10}$，$K_{\mathrm{sp}}(\ce{AgI}) = 8.5\times10^{-17}$。
+
+\vspace{1mm}
+
+（1）哪种离子先沉淀？\fillin[][3cm]
+
+\vspace{1mm}
+
+（2）开始沉淀时所需 $[\ce{Ag+}]$ 分别为 \fillin[][4cm] 和 \fillin[][4cm] $\mathrm{mol\cdot dm^{-3}}$。
+
+\vspace{1mm}
+
+（3）判断依据是 \fillin[][9cm]。
+\end{mdframed}
+
+% ============================================================
+\section*{本讲小结：$K_{\mathrm{sp}}$ 的计算与判断}
+
+\vspace{1mm}
+
+\begin{center}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{!{\vrule width 0.6pt}p{0.18\textwidth}!{\vrule width 0.6pt}p{0.46\textwidth}!{\vrule width 0.6pt}p{0.26\textwidth}!{\vrule width 0.6pt}}
+\noalign{\hrule height 0.6pt}
+\makecell{类型} & \makecell{关键式} & \makecell{注意} \\
+\noalign{\hrule height 0.6pt}
+写表达式 & 固体不写入，系数变指数 & 单位按幂次推导 \\
+\noalign{\hrule height 0.6pt}
+溶解度 $\rightarrow K_{\mathrm{sp}}$ & 1:1 型 $K_{\mathrm{sp}} = s^2$；1:2 型 $K_{\mathrm{sp}} = 4s^3$ & 先算各离子浓度 \\
+\noalign{\hrule height 0.6pt}
+$K_{\mathrm{sp}} \rightarrow$ 溶解度 & $s = \sqrt{K_{\mathrm{sp}}}$ 或 $s = \sqrt[3]{K_{\mathrm{sp}}/4}$ & 注意开方与开立方 \\
+\noalign{\hrule height 0.6pt}
+沉淀判断 & $Q$ 与 $K_{\mathrm{sp}}$ 比较 & $Q > K_{\mathrm{sp}}$ 才有沉淀 \\
+\noalign{\hrule height 0.6pt}
+同离子效应 & $[\ce{Ag+}] \approx K_{\mathrm{sp}}/c$ & 溶解度减小 \\
+\noalign{\hrule height 0.6pt}
+\end{tabular}
+\end{center}
+
+\vspace{6mm}
+
+\section*{课后作业}
+
+% 旧版作业与答案已移至 exercises/，暂时置空，待习题重新编排
+\input{exercises/lecture11_ex}
+
+\input{exercises/answers/lecture11_ans}
+
+\input{appendix/lecture11_app}

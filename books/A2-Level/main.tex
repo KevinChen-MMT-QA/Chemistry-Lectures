@@ -1,0 +1,47 @@
+\documentclass{exam}
+
+% 引入全局 preamble
+\input{../../common/preamble.tex}
+
+% ---------- 本书专属配置 ----------
+\newcommand{\insertsubject}{《A2 Chemistry 讲义》}
+\newcommand{\bookauthor}{kevin0591chen}
+\graphicspath{{images/}{../../common/images/}}
+
+\hypersetup{
+    colorlinks = true,
+    linkcolor = blue!70!black,
+    urlcolor = blue!70!black,
+    pdftitle = \insertsubject,
+    pdfauthor = \bookauthor
+}
+
+\begin{document}
+
+% ---------- 封面 ----------
+\input{cover}
+
+% ---------- 讲目录 ----------
+\printlecturetoc
+
+% ---------- 讲义内容 ----------
+\input{lectures/lecture01}
+\input{lectures/lecture02}
+\input{lectures/lecture03}
+\input{lectures/lecture04}
+\input{lectures/lecture05}
+\input{lectures/lecture06}
+\input{lectures/lecture07}
+\input{lectures/lecture08}
+\input{lectures/lecture09}
+\input{lectures/lecture10}
+\input{lectures/lecture11}
+\input{lectures/lecture12}
+
+% ---------- 附录（可选） ----------
+% \appendix
+% \input{appendix/formulas}
+% \input{appendix/answers}
+
+\end{document}
+

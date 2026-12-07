@@ -1,0 +1,335 @@
+% ============================================================
+%  A2-Level Lecture 10：缓冲溶液
+%  对应教材 Topic 25.1.5–25.1.6
+% ============================================================
+
+\newpage
+
+% \settitle{缓冲溶液}
+
+\settitle{缓冲溶液（Buffer Solutions）}
+
+\setcounter{section}{0}
+
+% ============================================================
+\section{缓冲溶液的组成（What Is a Buffer Solution?）}
+
+\textbf{[定义]} 能抵抗外加少量强酸、强碱或稀释，使溶液 $\mathrm{pH}$ 基本保持不变的溶液，称为\textbf{缓冲溶液}（buffer solution）。
+
+\textbf{[组成]} 缓冲溶液一般由一对共轭酸碱组成，两种组分的浓度都较大：
+
+\vspace{-2mm}
+
+\begin{itemize}
+\setlength{\itemsep}{-3pt}
+\item \textbf{酸性缓冲溶液}：弱酸与其共轭碱（弱酸盐）的混合溶液，如 $\ce{CH3COOH}$ 与 $\ce{CH3COONa}$，$\mathrm{pH} < 7$。
+\item \textbf{碱性缓冲溶液}：弱碱与其共轭酸（弱碱盐）的混合溶液，如 $\ce{NH3}$ 与 $\ce{NH4Cl}$，$\mathrm{pH} > 7$。
+\end{itemize}
+
+\vspace{1mm}
+
+\textbf{[常见体系]}
+
+\vspace{1mm}
+
+\begin{center}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}}
+\noalign{\hrule height 0.6pt}
+\makecell{类型} & \makecell{共轭酸碱对} & \makecell{$\mathrm{pH}$ 范围} \\
+\noalign{\hrule height 0.6pt}
+酸性 & $\ce{CH3COOH}$ / $\ce{CH3COO-}$ & $< 7$ \\
+\noalign{\hrule height 0.6pt}
+酸性 & $\ce{H2CO3}$ / $\ce{HCO3-}$ & $< 7$ \\
+\noalign{\hrule height 0.6pt}
+碱性 & $\ce{NH4+}$ / $\ce{NH3}$ & $> 7$ \\
+\noalign{\hrule height 0.6pt}
+\end{tabular}
+\end{center}
+
+\vspace{1mm}
+
+\textbf{[为什么能抵抗]} 缓冲溶液中同时存在较大浓度的酸和共轭碱，外来的少量 $\ce{H+}$ 或 $\ce{OH-}$ 会被其中一种组分“吸收”，转化为另一种组分，因此 $[\ce{H+}]$ 几乎不变。
+
+\textbf{[缓冲溶液的配制]} 除直接混合弱酸与它的盐外，还可以让\textbf{弱酸过量}与少量强碱反应，或让\textbf{弱碱过量}与少量强酸反应，在体系中“就地”生成共轭酸碱对。例如把少量 $\ce{NaOH}$ 加入过量的乙酸中：
+
+$$\ce{CH3COOH + OH- -> CH3COO- + H2O}$$
+
+反应后溶液中同时有大量的 $\ce{CH3COOH}$ 和生成的 $\ce{CH3COO-}$，即构成缓冲溶液。
+
+\begin{mdframed}
+\textbf{[例1]} 判断下列混合液能否作缓冲溶液，能作的在括号内写“酸”或“碱”，不能作的写“否”：
+
+（1）等体积 $0.1\ \mathrm{mol\cdot dm^{-3}}$ $\ce{CH3COOH}$ 与 $0.1\ \mathrm{mol\cdot dm^{-3}}$ $\ce{CH3COONa}$（\quad）
+
+\vspace{1mm}
+
+（2）等体积 $0.1\ \mathrm{mol\cdot dm^{-3}}$ $\ce{HCl}$ 与 $0.1\ \mathrm{mol\cdot dm^{-3}}$ $\ce{NaCl}$（\quad）
+
+\vspace{1mm}
+
+（3）等体积 $0.1\ \mathrm{mol\cdot dm^{-3}}$ $\ce{NH3}$ 与 $0.1\ \mathrm{mol\cdot dm^{-3}}$ $\ce{NH4Cl}$（\quad）
+
+\vspace{1mm}
+
+（4）$0.1\ \mathrm{mol\cdot dm^{-3}}$ $\ce{CH3COOH}$ 中加入少量 $\ce{NaOH}$，乙酸仍过量（\quad）
+
+\vspace{1mm}
+
+（5）等体积 $0.1\ \mathrm{mol\cdot dm^{-3}}$ $\ce{NaOH}$ 与 $0.1\ \mathrm{mol\cdot dm^{-3}}$ $\ce{CH3COONa}$（\quad）
+\end{mdframed}
+
+% ============================================================
+\section{缓冲作用的机理（How a Buffer Works）}
+
+\textbf{[外加少量强酸]} 加入的 $\ce{H+}$ 与共轭碱结合，生成弱酸，平衡向左移动：
+
+$$\ce{CH3COO- + H+ -> CH3COOH}$$
+
+\textbf{[外加少量强碱]} 加入的 $\ce{OH-}$ 与弱酸反应，生成共轭碱和水，平衡向右移动：
+
+$$\ce{CH3COOH + OH- -> CH3COO- + H2O}$$
+
+两式说明：外加的酸或碱被“储存”为弱酸或共轭碱，$[\ce{H+}]$ 只在很小范围内变动。若加入大量强酸或强碱，把其中一种组分耗尽，缓冲作用就会失效。
+
+\textbf{[碱性缓冲溶液]} $\ce{NH3}$ / $\ce{NH4Cl}$ 体系同理：
+
+$$\ce{NH3 + H+ -> NH4+} \qquad\qquad \ce{NH4+ + OH- -> NH3 + H2O}$$
+
+\begin{mdframed}
+\textbf{[例2]} 乙酸—乙酸钠缓冲溶液中分别加入少量盐酸和少量氢氧化钠。
+
+\vspace{1mm}
+
+（1）加入盐酸时发生反应的离子方程式：\fillin[][7cm]
+
+\vspace{1mm}
+
+（2）加入氢氧化钠时发生反应的离子方程式：\fillin[][7cm]
+
+\vspace{1mm}
+
+（3）上述两个反应发生后，溶液的 $\mathrm{pH}$ 变化都很小，原因是 \fillin[][7cm]。
+\end{mdframed}
+
+\begin{mdframed}
+\textbf{[例3]} 将过量的钙加入乙酸中，待钙完全反应后得到不含固体的混合液 $D$。
+
+\vspace{1mm}
+
+（1）写出生成混合液 $D$ 的离子方程式：\fillin[][7cm]
+
+\vspace{1mm}
+
+（2）写出两条方程式，说明 $D$ 能起缓冲作用：\fillin[][9cm]
+\end{mdframed}
+
+\vspace{1mm}
+
+\textbf{[缓冲作用与稀释]} 把缓冲溶液稀释若干倍，$[\ce{HA}]$ 与 $[\ce{A-}]$ 按相同比例减小，其比值不变，因此 $\mathrm{pH}$ 基本不变。但两种组分的浓度都变小，能“吸收”的外来酸碱量减少，缓冲能力下降。
+
+% ============================================================
+\section{缓冲溶液 pH 的计算（Calculating the pH of a Buffer）}
+
+\textbf{[公式推导]} 以 $\ce{CH3COOH}$ / $\ce{CH3COO-}$ 为例，体系中存在电离平衡：
+
+$$\ce{CH3COOH <=> H+ + CH3COO-}$$
+
+$$K_{\mathrm{a}} = \frac{[\ce{H+}][\ce{CH3COO-}]}{[\ce{CH3COOH}]}$$
+
+整理得
+
+$$[\ce{H+}] = K_{\mathrm{a}}\times\frac{[\ce{CH3COOH}]}{[\ce{CH3COO-}]}$$
+
+两边取负对数，并利用 $\mathrm{pH} = -\lg[\ce{H+}]$、$\mathrm{p}K_{\mathrm{a}} = -\lg K_{\mathrm{a}}$：
+
+$$\mathrm{pH} = \mathrm{p}K_{\mathrm{a}} + \lg\frac{[\ce{CH3COO-}]}{[\ce{CH3COOH}]}$$
+
+即
+
+$$\mathrm{pH} = \mathrm{p}K_{\mathrm{a}} + \lg\frac{[\text{共轭碱}]}{[\text{弱酸}]}$$
+
+\textbf{[两个近似]} 计算时作如下近似：
+
+\vspace{-2mm}
+
+\begin{itemize}
+\setlength{\itemsep}{-3pt}
+\item 弱酸的电离程度很小，平衡时 $[\ce{HA}]$ 近似等于其起始浓度；
+\item 弱酸盐完全电离，平衡时 $[\ce{A-}]$ 近似等于盐的起始浓度。
+\end{itemize}
+
+\vspace{1mm}
+
+\textbf{[解题步骤]}
+
+\vspace{1mm}
+
+\begin{center}
+\renewcommand{\arraystretch}{1.3}
+\begin{tabular}{!{\vrule width 0.6pt}p{0.10\textwidth}!{\vrule width 0.6pt}p{0.72\textwidth}!{\vrule width 0.6pt}}
+\noalign{\hrule height 0.6pt}
+\makecell{步骤} & \makecell{内容} \\
+\noalign{\hrule height 0.6pt}
+1 & 写出弱酸的电离方程式与 $K_{\mathrm{a}}$ 表达式 \\
+\noalign{\hrule height 0.6pt}
+2 & 由 $[\ce{H+}] = K_{\mathrm{a}}[\text{酸}]/[\text{盐}]$ 求 $[\ce{H+}]$ \\
+\noalign{\hrule height 0.6pt}
+3 & 由 $\mathrm{pH} = -\lg[\ce{H+}]$ 求 $\mathrm{pH}$，或直接用 $\mathrm{pH} = \mathrm{p}K_{\mathrm{a}} + \lg([\text{盐}]/[\text{酸}])$ \\
+\noalign{\hrule height 0.6pt}
+\end{tabular}
+\end{center}
+
+\vspace{1mm}
+
+\begin{mdframed}
+\textbf{[例4]}（教材原题）缓冲溶液含 $0.600\ \mathrm{mol\cdot dm^{-3}}$ 丙酸和 $0.800\ \mathrm{mol\cdot dm^{-3}}$ 丙酸钠，丙酸的 $K_{\mathrm{a}} = 1.35\times10^{-5}\ \mathrm{mol\cdot dm^{-3}}$。求该溶液的 $\mathrm{pH}$。
+
+\vspace{1mm}
+
+（1）写出丙酸的电离方程式：\fillin[][6cm]
+
+\vspace{1mm}
+
+（2）$[\ce{H+}] = $ \fillin[][5cm] $\mathrm{mol\cdot dm^{-3}}$。
+
+\vspace{1mm}
+
+（3）$\mathrm{pH} = $ \fillin[][2cm]。
+\end{mdframed}
+
+\begin{mdframed}
+\textbf{[例5]}（教材原题）缓冲溶液含 $0.305\ \mathrm{mol\cdot dm^{-3}}$ 乙酸和 $0.520\ \mathrm{mol\cdot dm^{-3}}$ 乙酸钠，乙酸的 $K_{\mathrm{a}} = 1.43\times10^{-5}\ \mathrm{mol\cdot dm^{-3}}$。求该溶液的 $\mathrm{pH}$。
+
+\vspace{3cm}
+\end{mdframed}
+
+\begin{mdframed}
+\textbf{[例6]}（教材原题）把 $2.04\ \mathrm{g}$ 没食子酸（$\ce{C7H6O5}$，$M = 170\ \mathrm{g\cdot mol^{-1}}$）溶于 $250\ \mathrm{cm^3}$ 含 $0.0600\ \mathrm{mol\cdot dm^{-3}}$ 没食子酸根离子（$\ce{C7H5O5-}$）的溶液中，所得溶液的 $\mathrm{pH}$ 是多少？已知 $298\ \mathrm{K}$ 时 $K_{\mathrm{a}} = 3.89\times10^{-5}\ \mathrm{mol\cdot dm^{-3}}$。
+
+\vspace{1mm}
+
+（1）没食子酸的物质的量：\fillin[][3cm] $\mathrm{mol}$，浓度：\fillin[][3cm] $\mathrm{mol\cdot dm^{-3}}$。
+
+\vspace{1mm}
+
+（2）$\mathrm{pH} = $ \fillin[][2.5cm]。
+\end{mdframed}
+
+\begin{mdframed}
+\textbf{[例7]} 缓冲溶液含 $0.100\ \mathrm{mol\cdot dm^{-3}}$ $\ce{NH3}$ 和 $0.200\ \mathrm{mol\cdot dm^{-3}}$ $\ce{NH4Cl}$。已知 $298\ \mathrm{K}$ 时 $\ce{NH4+}$ 的 $K_{\mathrm{a}} = 5.62\times10^{-10}\ \mathrm{mol\cdot dm^{-3}}$，求溶液的 $\mathrm{pH}$。
+
+\vspace{3cm}
+\end{mdframed}
+
+% ============================================================
+\section{缓冲能力与缓冲范围（Buffer Capacity and Range）}
+
+\textbf{[缓冲能力最大的条件]} 由 $\mathrm{pH} = \mathrm{p}K_{\mathrm{a}} + \lg([\text{盐}]/[\text{酸}])$ 可以看出：
+
+\vspace{-2mm}
+
+\begin{itemize}
+\setlength{\itemsep}{-3pt}
+\item 当 $[\text{盐}] = [\text{酸}]$ 时，$\lg 1 = 0$，$\mathrm{pH} = \mathrm{p}K_{\mathrm{a}}$，此时溶液对外加酸、碱的抵抗能力\textbf{最大}。
+\item 盐与酸的浓度比偏离 1 越远，缓冲能力越弱。
+\item 两种组分的绝对浓度越大，能吸收的外来酸碱越多，缓冲能力越强。
+\end{itemize}
+
+\vspace{1mm}
+
+\textbf{[缓冲范围]} 缓冲溶液只在 $\mathrm{pH} \approx \mathrm{p}K_{\mathrm{a}} \pm 1$ 的范围内有效。超出这个范围，其中一种组分的浓度过小，缓冲作用明显减弱。
+
+\textbf{[选择缓冲体系]} 要配制某一 $\mathrm{pH}$ 的缓冲溶液，应选择 $\mathrm{p}K_{\mathrm{a}}$ 与该 $\mathrm{pH}$ 尽量接近的弱酸。例如配制 $\mathrm{pH} \approx 5$ 的缓冲溶液，选乙酸（$\mathrm{p}K_{\mathrm{a}} = 4.76$）而不用甲酸（$\mathrm{p}K_{\mathrm{a}} = 3.75$）。
+
+\begin{mdframed}
+\textbf{[例8]} 两份缓冲溶液：
+
+A：$0.10\ \mathrm{mol\cdot dm^{-3}}$ $\ce{CH3COOH}$ 与 $0.10\ \mathrm{mol\cdot dm^{-3}}$ $\ce{CH3COONa}$；
+
+B：$0.010\ \mathrm{mol\cdot dm^{-3}}$ $\ce{CH3COOH}$ 与 $0.010\ \mathrm{mol\cdot dm^{-3}}$ $\ce{CH3COONa}$。
+
+\vspace{1mm}
+
+（1）两份溶液的 $\mathrm{pH}$ 是否相同？\fillin[][3cm]
+
+\vspace{1mm}
+
+（2）分别加入 $1\ \mathrm{cm^3}$ $0.10\ \mathrm{mol\cdot dm^{-3}}$ 盐酸后，哪份溶液的 $\mathrm{pH}$ 变化更小？\fillin[][3cm]
+
+\vspace{1mm}
+
+（3）理由是 \fillin[][9cm]。
+\end{mdframed}
+
+% ============================================================
+\section{血液中的缓冲体系（Buffers in Blood）}
+
+\textbf{[碳酸—碳酸氢盐体系]} 人体血液的 $\mathrm{pH}$ 稳定在 7.35–7.45 之间，主要依靠 $\ce{H2CO3}$ / $\ce{HCO3-}$ 缓冲对。呼吸作用产生的 $\ce{CO2}$ 溶于水后建立如下平衡：
+
+$$\ce{CO2 + H2O <=> H2CO3 <=> H+ + HCO3-}$$
+
+\textbf{[平衡的移动]}
+
+\vspace{-2mm}
+
+\begin{itemize}
+\setlength{\itemsep}{-3pt}
+\item 血液中 $\ce{H+}$ 增多时，平衡向 \fillin[左][1.5cm] 移动，多余的 $\ce{H+}$ 与 $\ce{HCO3-}$ 结合生成 $\ce{H2CO3}$，$\mathrm{pH}$ 基本不变。
+\item 血液中 $\ce{H+}$ 减少时，平衡向 \fillin[右][1.5cm] 移动，$\ce{H2CO3}$ 继续电离补充 $\ce{H+}$。
+\end{itemize}
+
+\vspace{1mm}
+
+\textbf{[酸中毒]} 若 $\mathrm{pH}$ 低于 7.35，称为酸中毒（acidosis）。此时血液中酸性物质过多，超出缓冲体系的调节能力，会引起机体功能紊乱，严重时导致昏迷。
+
+\begin{mdframed}
+\textbf{[例9]} 某人因呼吸不畅，血液中 $\ce{CO2}$ 浓度升高。
+
+\vspace{1mm}
+
+（1）上述平衡向哪个方向移动？\fillin[][2cm]
+
+\vspace{1mm}
+
+（2）血液的 $\mathrm{pH}$ 会如何变化？\fillin[][3cm]
+
+\vspace{1mm}
+
+（3）用勒夏特列原理解释：\fillin[][9cm]
+\end{mdframed}
+
+% ============================================================
+\section*{本讲小结：缓冲溶液的三条主线}
+
+\vspace{1mm}
+
+\begin{center}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{!{\vrule width 0.6pt}p{0.20\textwidth}!{\vrule width 0.6pt}p{0.50\textwidth}!{\vrule width 0.6pt}p{0.20\textwidth}!{\vrule width 0.6pt}}
+\noalign{\hrule height 0.6pt}
+\makecell{内容} & \makecell{要点} & \makecell{用途} \\
+\noalign{\hrule height 0.6pt}
+组成 & 弱酸 + 其共轭碱，或弱碱 + 其共轭酸 & 判断能否缓冲 \\
+\noalign{\hrule height 0.6pt}
+机理 & 外加 $\ce{H+}$ 被共轭碱吸收，外加 $\ce{OH-}$ 被弱酸吸收 & 解释 $\mathrm{pH}$ 稳定 \\
+\noalign{\hrule height 0.6pt}
+计算 & $\mathrm{pH} = \mathrm{p}K_{\mathrm{a}} + \lg\dfrac{[\text{盐}]}{[\text{酸}]}$ & 求缓冲液 $\mathrm{pH}$ \\
+\noalign{\hrule height 0.6pt}
+能力 & $[\text{盐}] = [\text{酸}]$ 时最大，范围为 $\mathrm{p}K_{\mathrm{a}} \pm 1$ & 选择与配制 \\
+\noalign{\hrule height 0.6pt}
+血液 & $\ce{H2CO3}$ / $\ce{HCO3-}$，$\mathrm{pH}$ 7.35–7.45 & 解释生理现象 \\
+\noalign{\hrule height 0.6pt}
+\end{tabular}
+\end{center}
+
+\vspace{6mm}
+
+\section*{课后作业}
+
+% 旧版作业与答案已移至 exercises/，暂时置空，待习题重新编排
+\input{exercises/lecture10_ex}
+
+\input{exercises/answers/lecture10_ans}
+
+\input{appendix/lecture10_app}

@@ -1,0 +1,50 @@
+% ============================================================
+%  Book Main Template
+%  每本书的 main.tex 骨架。复制到 books/<book-name>/main.tex
+%  需要修改：\insertsubject、\author、\graphicspath、封面信息、\input 章节列表
+% ============================================================
+
+\documentclass{exam}
+
+% 引入全局 preamble（路径根据每本书的层级调整，见 README）
+\input{../../common/preamble.tex}
+
+% ---------- 本书专属配置 ----------
+% 书名（显示在页眉、封面、PDF 元数据中）
+\newcommand{\insertsubject}{《在此填写书名》}
+
+% 作者（可改为你的名字）
+\newcommand{\bookauthor}{kevin0591chen}
+
+% 图片搜索路径（本书 images/ + 全局 common/images/）
+\graphicspath{{images/}{../../common/images/}}
+
+% ---------- 超链接设置 ----------
+\hypersetup{
+    colorlinks = true,
+    linkcolor = blue!70!black,
+    urlcolor = blue!70!black,
+    pdftitle = \insertsubject,
+    pdfauthor = \bookauthor
+}
+
+\begin{document}
+
+% ---------- 封面 ----------
+\input{cover}
+
+% ---------- 讲目录 ----------
+\printlecturetoc
+
+% ---------- 讲义内容（逐个 \input） ----------
+\input{lectures/lecture01}
+% \input{lectures/lecture02}
+% \input{lectures/lecture03}
+% ...
+
+% ---------- 附录（可选） ----------
+% \appendix
+% \input{appendix/formulas}
+% \input{appendix/answers}
+
+\end{document}

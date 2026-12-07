@@ -1,0 +1,407 @@
+% ============================================================
+%  A2-Level Lecture 08：浓度影响、Nernst 方程与吉布斯自由能
+%  对应教材 Topic 24.2.8–24.2.10
+% ============================================================
+
+\newpage
+
+\settitle{电极电势的影响因素与 $\Delta G$（The Nernst Equation）}
+
+\setcounter{section}{0}
+
+% ============================================================
+\section{浓度与压强对电极电势的影响（Effects of Concentration and Pressure）}
+
+\textbf{[定性规律]} 标准电极电势只适用于各物种都处于标准状态的场合。改变浓度或分压时，电极反应
+
+$$\ce{ox + n e^- <=> red}$$
+
+的平衡随之移动，电极电势也改变。用勒夏特列原理判断即可：
+
+\vspace{-2mm}
+
+\begin{itemize}
+\setlength{\itemsep}{-3pt}
+\item 增大\textbf{氧化型}的浓度（或分压）：平衡向 \fillin[右][1.5cm] 移，电极电势 \fillin[升高][1.5cm]。
+\item 增大\textbf{还原型}的浓度（或分压）：平衡向 \fillin[左][1.5cm] 移，电极电势 \fillin[降低][1.5cm]。
+\item 若 $\ce{H+}$ 出现在半反应的左侧，增大酸度同样使电势升高。
+\end{itemize}
+
+\vspace{1mm}
+
+\textbf{[重铬酸根的实例]} 酸性条件下：
+
+$$\ce{Cr2O7^{2-} + 14H+ + 6e^- <=> 2Cr^{3+} + 7H2O} \qquad E^{\ominus} = +1.33\ \mathrm{V}$$
+
+半反应左侧有 1 个 $\ce{Cr2O7^{2-}}$ 和 14 个 $\ce{H+}$，右侧有 2 个 $\ce{Cr^{3+}}$，因此：
+
+\vspace{-2mm}
+
+\begin{itemize}
+\setlength{\itemsep}{-3pt}
+\item 增大 $[\ce{Cr2O7^{2-}}]$，电势升高，氧化性增强。
+\item 增大 $[\ce{H+}]$（加酸酸化），电势升高；$\ce{H+}$ 的系数是 14，酸度的影响格外显著。
+\item 增大 $[\ce{Cr^{3+}}]$，电势降低，氧化性减弱。
+\end{itemize}
+
+\vspace{1mm}
+
+\textbf{[氧电极的 pH 依赖]} 氧气的还原同样消耗 $\ce{H+}$：
+
+$$\ce{O2 + 4H+ + 4e^- <=> 2H2O} \qquad E^{\ominus} = +1.23\ \mathrm{V}$$
+
+溶液碱性越强，$[\ce{H+}]$ 越小，电势越低，$\ce{O2}$ 的氧化性越弱。这解释了为什么 $\ce{O2}$ 在酸性介质中是强氧化剂，在中性或碱性介质中则温和得多。
+
+\vspace{1mm}
+
+\begin{mdframed}
+\textbf{[例1]}（教材原题）某一半电池的反应为 $\ce{Cr2O7^{2-} + 14H+ + 6e^- <=> 2Cr^{3+} + 7H2O}$，$E^{\ominus} = +1.33\ \mathrm{V}$。其他物种浓度不变时，判断下列改变使 $E$ 升高还是降低：
+
+（1）增大 $[\ce{Cr2O7^{2-}}]$：\fillin[][2.5cm]
+
+\vspace{1mm}
+
+（2）增大 $[\ce{H+}]$：\fillin[][2.5cm]
+
+\vspace{1mm}
+
+（3）增大 $[\ce{Cr^{3+}}]$：\fillin[][2.5cm]
+
+\vspace{1mm}
+
+（4）要使该半电池的氧化性最强，应把溶液调成 \fillin[][3cm]。
+
+\vspace{1mm}
+
+（5）理由是 \fillin[][9cm]。
+\end{mdframed}
+
+\newpage
+
+\begin{mdframed}
+\textbf{[例2]} 用勒夏特列原理解释：为什么 $\ce{O2}$ 在碱性溶液中的氧化性明显弱于酸性溶液？
+
+\vspace{3cm}
+\end{mdframed}
+
+% ============================================================
+\section{Nernst 方程（The Nernst Equation）}
+
+\textbf{[公式]} 把上述定性规律定量化，得到 \fillin[Nernst 方程][2.5cm]：
+
+$$E = E^{\ominus} + \frac{0.059}{z}\lg\frac{[\mathrm{ox}]}{[\mathrm{red}]}$$
+
+其中 $z$ 是该半反应中转移的 \fillin[电子数][2cm]，$0.059$ 是 $298\ \mathrm{K}$ 下 $\dfrac{2.303RT}{F}$ 的数值。温度变化时该常数也随之改变，中学阶段只在 $298\ \mathrm{K}$ 下使用。
+
+\textbf{[各物种的取值]} 比值中只写\textbf{参与电极反应}的物种，其"浓度"按下列规则代入：
+
+\vspace{1mm}
+
+\begin{center}
+\renewcommand{\arraystretch}{1.3}
+\begin{tabular}{!{\vrule width 0.6pt}p{0.28\textwidth}!{\vrule width 0.6pt}p{0.50\textwidth}!{\vrule width 0.6pt}}
+\noalign{\hrule height 0.6pt}
+\makecell{物种类型} & \makecell{代入的值} \\
+\noalign{\hrule height 0.6pt}
+溶液中的离子 & 浓度，单位 $\mathrm{mol\cdot dm^{-3}}$ \\
+\noalign{\hrule height 0.6pt}
+气体 & 分压，以 $100\ \mathrm{kPa}$ 为 1 的相对值 \\
+\noalign{\hrule height 0.6pt}
+纯固体、纯液体 & 记为 1，不写入表达式 \\
+\noalign{\hrule height 0.6pt}
+水 & 记为 1，不写入表达式 \\
+\noalign{\hrule height 0.6pt}
+\end{tabular}
+\end{center}
+
+\vspace{1mm}
+
+\textbf{[系数变指数]} 若某物种在配平后的半反应中系数不为 1，其浓度要取相应的 \fillin[幂][1.5cm]。例如 $\ce{2H+ + 2e^- <=> H2}$ 中：
+
+$$E = E^{\ominus} + \frac{0.059}{2}\lg\frac{[\ce{H+}]^2}{p(\ce{H2})}$$
+
+\textbf{[三个常见错误]} \textcircled{1} 把 $z$ 写成离子的电荷数而漏掉系数；\textcircled{2} 把固体、水写进比值；\textcircled{3} 忘记给系数加指数。
+
+\vspace{1mm}
+
+\begin{mdframed}
+\textbf{[例3]}（教材原题）计算 $298\ \mathrm{K}$ 时 $\ce{Fe^{3+}}/\ce{Fe^{2+}}$ 电极的电势，已知 $[\ce{Fe^{2+}}]$ 恰好是 $[\ce{Fe^{3+}}]$ 的 5 倍，$E^{\ominus} = +0.77\ \mathrm{V}$。
+
+\vspace{1mm}
+
+（1）写出半反应，并确定 $z$：\fillin[][7cm]
+
+\vspace{1mm}
+
+（2）写出比值 $[\ce{Fe^{3+}}]/[\ce{Fe^{2+}}]$ 的数值：\fillin[][3cm]
+
+\vspace{1mm}
+
+（3）计算 $E$：\fillin[][6cm]
+\end{mdframed}
+
+\newpage
+
+\begin{mdframed}
+\textbf{[例4]}（教材原题）$298\ \mathrm{K}$ 时，$\ce{Ni^{2+}}$ 浓度为 $1.5\ \mathrm{mol\cdot dm^{-3}}$，求 $\ce{Ni(s)}/\ce{Ni^{2+}(aq)}$ 电极的电势。已知 $E^{\ominus} = -0.25\ \mathrm{V}$。
+
+\vspace{4cm}
+\end{mdframed}
+
+\begin{mdframed}
+\textbf{[例5]} $298\ \mathrm{K}$ 时，某酸性溶液中 $[\ce{MnO4^-}] = [\ce{Mn^{2+}}] = 1.00\ \mathrm{mol\cdot dm^{-3}}$，pH $= 2.00$。已知
+
+$$\ce{MnO4^- + 8H+ + 5e^- <=> Mn^{2+} + 4H2O} \qquad E^{\ominus} = +1.52\ \mathrm{V}$$
+
+\vspace{1mm}
+
+（1）写出该电极的 Nernst 表达式：\fillin[][9cm]
+
+\vspace{1mm}
+
+（2）计算 $E$：\fillin[][6cm]
+
+\vspace{1mm}
+
+（3）与 $E^{\ominus}$ 相比，电势降低了 \fillin[][2cm] $\mathrm{V}$，说明酸度对高锰酸根的氧化性影响 \fillin[][2cm]。
+\end{mdframed}
+
+% ============================================================
+\section{Nernst 方程的应用（Applications of the Nernst Equation）}
+
+\textbf{[一、浓差电池]} 两个半电池用同一种电对、只是离子浓度不同，这样组成的电池称为 \fillin[浓差电池][2.5cm]。因为两电极的 $E^{\ominus}$ 相同，标准电动势为零，但实际电动势不为零：
+
+$$E_{\mathrm{cell}} = \frac{0.059}{z}\lg\frac{c_{\mathrm{conc}}}{c_{\mathrm{dil}}}$$
+
+浓度大的一侧作 \fillin[正极][1.5cm]（得电子），浓度小的一侧作 \fillin[负极][1.5cm]（失电子），直到两侧浓度相等、电动势降为零。
+
+\textbf{[二、判断非标准条件下的方向]} 对整电池，Nernst 方程可写成
+
+$$E_{\mathrm{cell}} = E^{\ominus}_{\mathrm{cell}} - \frac{0.059}{n}\lg Q$$
+
+$Q$ 为产物浓度的幂之积除以反应物浓度的幂之积。只要 $E_{\mathrm{cell}} > 0$，反应就能进行；即使 $E^{\ominus}_{\mathrm{cell}} < 0$，只要 $Q$ 足够小，反应仍可能发生。
+
+\textbf{[三、测定 pH]} 氢电极的电势随 $[\ce{H+}]$ 改变。$298\ \mathrm{K}$、$p(\ce{H2}) = 100\ \mathrm{kPa}$ 时：
+
+$$E = \frac{0.059}{2}\lg[\ce{H+}]^2 = 0.059\lg[\ce{H+}] = -0.059\,\mathrm{pH}$$
+
+把氢电极与参比电极组成电池，测出电动势即可求 pH。
+
+\textbf{[四、燃料电池]} 氢氧燃料电池中，燃料在 \fillin[负极][1.5cm] 被氧化，氧化剂在 \fillin[正极][1.5cm] 被还原，产物只有水：
+
+\vspace{1mm}
+
+\begin{center}
+\begin{tikzpicture}[font=\footnotesize, x=1cm, y=1cm]
+  % 电解质区
+  \fill[cyan!8] (2.5,0.9) rectangle (5.5,3.3);
+  \draw[thick] (2.5,0.9) rectangle (5.5,3.3);
+  \node[align=center] at (4.0,1.35) {\small 电解质\\ \small $\ce{H+}$ 可透过};
+  % 电极
+  \fill[gray!60] (2.2,0.9) rectangle (2.5,3.3);
+  \fill[gray!60] (5.5,0.9) rectangle (5.8,3.3);
+  \node[below] at (2.35,0.85) {\small 负极};
+  \node[below] at (5.65,0.85) {\small 正极};
+  % 进气
+  \draw[-stealth, thick] (0.9,2.7) -- (2.2,2.7);
+  \node[left] at (0.9,2.7) {\small $\ce{H2}$};
+  \draw[-stealth, thick] (7.1,2.7) -- (5.8,2.7);
+  \node[right] at (7.1,2.7) {\small $\ce{O2}$};
+  % 排水
+  \draw[-stealth, thick] (5.8,1.3) -- (7.1,1.3);
+  \node[right] at (7.1,1.3) {\small $\ce{H2O}$};
+  % 外电路
+  \draw[thick] (2.35,3.3) -- (2.35,4.2) -- (3.5,4.2);
+  \draw[thick] (4.5,4.2) -- (5.65,4.2) -- (5.65,3.3);
+  \draw[thick] (3.5,4.0) rectangle (4.5,4.4);
+  \node at (4.0,4.2) {\small 负载};
+  % 电子与质子
+  \draw[-stealth, thick] (2.6,4.35) -- (3.35,4.35);
+  \node[above] at (2.95,4.35) {\scriptsize $\ce{e^-}$};
+  \draw[-stealth, thick] (3.0,2.1) -- (5.0,2.1);
+  \node[above] at (4.0,2.1) {\scriptsize $\ce{H+}$};
+\end{tikzpicture}
+\end{center}
+
+\vspace{1mm}
+
+两极反应与总反应为：
+
+$$\text{负极：}\ \ce{H2 -> 2H+ + 2e^-} \qquad \text{正极：}\ \ce{O2 + 4H+ + 4e^- -> 2H2O}$$
+
+$$\ce{2H2 + O2 -> 2H2O} \qquad E^{\ominus}_{\mathrm{cell}} = 1.23\ \mathrm{V}$$
+
+电池的总反应就是氢气燃烧，但能量以电能形式释放，不经过热机，因此不受卡诺效率的限制。
+
+\vspace{1mm}
+
+\begin{mdframed}
+\textbf{[例6]} $298\ \mathrm{K}$ 时，把两个铜电极分别插入 $1.00\ \mathrm{mol\cdot dm^{-3}}$ 与 $0.010\ \mathrm{mol\cdot dm^{-3}}$ 的 $\ce{CuSO4}$ 溶液，用盐桥连接组成电池。
+
+\vspace{1mm}
+
+（1）这是 \fillin[][3cm] 电池，$E^{\ominus}_{\mathrm{cell}} = $ \fillin[][2.5cm] $\mathrm{V}$。
+
+\vspace{1mm}
+
+（2）电动势 $E_{\mathrm{cell}} = $ \fillin[][3cm] $\mathrm{V}$。
+
+\vspace{1mm}
+
+（3）正极是 \fillin[][4cm]，负极是 \fillin[][4cm]。
+
+\vspace{1mm}
+
+（4）写出负极的反应式：\fillin[][6cm]。
+\end{mdframed}
+
+\begin{mdframed}
+\textbf{[例7]} $298\ \mathrm{K}$ 时，某氢电极（$p(\ce{H2}) = 100\ \mathrm{kPa}$）测得电势为 $-0.236\ \mathrm{V}$。
+
+\vspace{1mm}
+
+（1）写出 $E$ 与 pH 的关系式：\fillin[][6cm]
+
+\vspace{1mm}
+
+（2）该溶液的 pH $= $ \fillin[][2.5cm]。
+\end{mdframed}
+
+\begin{mdframed}
+\textbf{[例8]} 氢氧燃料电池（酸性电解质）。
+
+\vspace{1mm}
+
+（1）写出负极、正极的电极反应式：\fillin[][9cm]
+
+\vspace{1mm}
+
+（2）$E^{\ominus}_{\mathrm{cell}} = 1.23\ \mathrm{V}$，总反应为 $\ce{2H2 + O2 -> 2H2O}$，每生成 $1\ \mathrm{mol}$ 液态水释放的电能为 \fillin[][2cm] $\mathrm{kJ}$。
+
+\vspace{1mm}
+
+（3）该电池工作时，电解质中的 $\ce{H+}$ 向 \fillin[][1.5cm] 极移动，外电路中电子由 \fillin[][1.5cm] 极流向 \fillin[][1.5cm] 极。
+\end{mdframed}
+
+% ============================================================
+\section{电动势与吉布斯自由能（Cell Potential and Gibbs Free Energy）}
+
+\textbf{[核心公式]} 电池所做的最大电功等于系统吉布斯自由能的减少，由此得到
+
+$$\Delta G^{\ominus} = -nE^{\ominus}_{\mathrm{cell}}F$$
+
+其中 $n$ 是\textbf{配平后总反应}中转移的电子数，$F = 96500\ \mathrm{C\cdot mol^{-1}}$。$n$ 与半反应的系数有关，配平系数变了，$n$ 也要跟着变。
+
+\textbf{[符号的对应]} 两个判据说的是同一件事：
+
+\vspace{-2mm}
+
+\begin{itemize}
+\setlength{\itemsep}{-3pt}
+\item $E^{\ominus}_{\mathrm{cell}} > 0$ $\Longleftrightarrow$ $\Delta G^{\ominus} < 0$：反应自发，电池对外做功。
+\item $E^{\ominus}_{\mathrm{cell}} < 0$ $\Longleftrightarrow$ $\Delta G^{\ominus} > 0$：反应非自发，需外界输入电能。
+\item $E^{\ominus}_{\mathrm{cell}} = 0$ $\Longleftrightarrow$ $\Delta G^{\ominus} = 0$：反应处于平衡。
+\end{itemize}
+
+\vspace{1mm}
+
+\textbf{[与热力学的衔接]} 第四讲已得到 $\Delta G^{\ominus} = \Delta H^{\ominus} - T\Delta S^{\ominus}$。两条式子联立，就把电化学与热力学连了起来：测得电池电动势，即可求出反应的 $\Delta G^{\ominus}$，进而判断反应能否自发、估算反应放出的最大电功。
+
+\vspace{1mm}
+
+\begin{center}
+\renewcommand{\arraystretch}{1.3}
+\begin{tabular}{!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}p{0.44\textwidth}!{\vrule width 0.6pt}}
+\noalign{\hrule height 0.6pt}
+\makecell{$E^{\ominus}_{\mathrm{cell}}$} & \makecell{$\Delta G^{\ominus}$} & \makecell{结论} \\
+\noalign{\hrule height 0.6pt}
+$> 0$ & $< 0$ & 反应自发，可组成原电池对外供电 \\
+\noalign{\hrule height 0.6pt}
+$= 0$ & $= 0$ & 反应处于平衡，电池没有电动势 \\
+\noalign{\hrule height 0.6pt}
+$< 0$ & $> 0$ & 反应非自发，需电解才能进行 \\
+\noalign{\hrule height 0.6pt}
+\end{tabular}
+\end{center}
+
+\vspace{1mm}
+
+\begin{mdframed}
+\textbf{[例9]} 锌铜原电池中，$E^{\ominus}_{\mathrm{cell}} = +1.10\ \mathrm{V}$，总反应为 $\ce{Zn + Cu^{2+} -> Zn^{2+} + Cu}$。
+
+\vspace{1mm}
+
+（1）总反应中转移的电子数 $n = $ \fillin[][1.5cm]。
+
+\vspace{1mm}
+
+（2）计算 $\Delta G^{\ominus}$：\fillin[][7cm]
+
+\vspace{1mm}
+
+（3）由 $\Delta G^{\ominus}$ 的符号判断该反应能否自发进行：\fillin[][5cm]。
+\end{mdframed}
+
+\begin{mdframed}
+\textbf{[例10]} 已知 $298\ \mathrm{K}$ 时反应 $\ce{2H2 + O2 -> 2H2O(l)}$ 的 $\Delta G^{\ominus} = -474\ \mathrm{kJ\cdot mol^{-1}}$。
+
+\vspace{1mm}
+
+（1）该反应中转移的电子数 $n = $ \fillin[][1.5cm]。
+
+\vspace{1mm}
+
+（2）计算氢氧燃料电池的 $E^{\ominus}_{\mathrm{cell}}$：\fillin[][6cm]
+
+\vspace{1mm}
+
+（3）每生成 $1\ \mathrm{mol}$ 液态水，$\Delta G^{\ominus} = $ \fillin[][3cm] $\mathrm{kJ}$。
+\end{mdframed}
+
+\vspace{1mm}
+
+\textbf{[易错点提示]}
+
+\vspace{-2mm}
+
+\begin{itemize}
+\setlength{\itemsep}{-3pt}
+\item Nernst 方程中把 $z$ 写成离子的电荷数：$z$ 是\textbf{半反应}中的电子数。$\ce{2H+ + 2e^- <=> H2}$ 的 $z = 2$，不是 1。
+\item 把固体、水写进浓度比：$\ce{MnO4^-}$ 的还原中不出现 $\ce{H2O}$，因为液态水记为 1。
+\item 忘记给系数加指数：$\ce{H+}$ 系数为 8 时必须写成 $[\ce{H+}]^8$，否则结果差几个数量级。
+\item 用 $\Delta G^{\ominus}$ 判据时直接套 $n = 1$：$n$ 必须从\textbf{配平后}的总反应读出。
+\item 认为浓差电池没有电动势：$E^{\ominus}_{\mathrm{cell}} = 0$ 只说明标准态下无电动势，浓度不等时仍有 $E > 0$。
+\end{itemize}
+
+% ============================================================
+\section*{本讲小结：三条线索}
+
+\vspace{1mm}
+
+\begin{center}
+\renewcommand{\arraystretch}{1.3}
+\begin{tabular}{!{\vrule width 0.6pt}p{0.22\textwidth}!{\vrule width 0.6pt}p{0.32\textwidth}!{\vrule width 0.6pt}p{0.36\textwidth}!{\vrule width 0.6pt}}
+\noalign{\hrule height 0.6pt}
+\makecell{线索} & \makecell{公式} & \makecell{用途} \\
+\noalign{\hrule height 0.6pt}
+浓度影响 & $E = E^{\ominus} + \dfrac{0.059}{z}\lg\dfrac{[\text{ox}]}{[\text{red}]}$ & 非标准电极电势 \\
+\noalign{\hrule height 0.6pt}
+浓差电池 & $E = \dfrac{0.059}{z}\lg\dfrac{c_{\mathrm{conc}}}{c_{\mathrm{dil}}}$ & 浓度差产生电动势 \\
+\noalign{\hrule height 0.6pt}
+氢电极 & $E = -0.059\,\mathrm{pH}$ & 测定溶液 pH \\
+\noalign{\hrule height 0.6pt}
+热力学 & $\Delta G^{\ominus} = -nE^{\ominus}_{\mathrm{cell}}F$ & 判断自发性、算最大电功 \\
+\noalign{\hrule height 0.6pt}
+\end{tabular}
+\end{center}
+
+\vspace{6mm}
+
+\section*{课后作业}
+
+% 旧版作业与答案已移至 exercises/，暂时置空，待习题重新编排
+\input{exercises/lecture08_ex}
+
+\input{exercises/answers/lecture08_ans}
+
+\input{appendix/lecture08_app}

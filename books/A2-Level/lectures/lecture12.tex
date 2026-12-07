@@ -1,0 +1,230 @@
+% ============================================================
+%  A2-Level Lecture 12：分配系数
+%  对应教材 Topic 25.2.1–25.2.3
+% ============================================================
+
+\newpage
+
+% \settitle{分配系数}
+
+\settitle{分配系数（Partition Coefficient）}
+
+\setcounter{section}{0}
+
+% ============================================================
+\section{分配系数的定义（The Partition Coefficient）}
+
+\textbf{[分配平衡]} 把一种溶质加入两种互不相溶的溶剂中，充分振荡后静置分层。溶质会在两层之间分配，直到有机层中溶质分子进入水层的速率与水层中溶质分子进入有机层的速率相等，达到\textbf{动态平衡}：
+
+$$\ce{NH3}(\mathrm{aq}) \rightleftharpoons \ce{NH3}(\mathrm{org})$$
+
+\textbf{[定义]} 在一定温度下，溶质在两种互不相溶的溶剂中达到分配平衡时，溶质在两种溶剂中的浓度之比是一个常数，称为\textbf{分配系数}（partition coefficient），记作 $K_{\mathrm{pc}}$：
+
+$$K_{\mathrm{pc}} = \frac{[\text{溶质}]_{\text{有机相}}}{[\text{溶质}]_{\text{水相}}}$$
+
+\textbf{[两个要点]}
+
+\vspace{-2mm}
+
+\begin{itemize}
+\setlength{\itemsep}{-3pt}
+\item $K_{\mathrm{pc}}$ 是两个浓度之比，浓度单位相同，因此 $K_{\mathrm{pc}}$ 是\textbf{纯数}，没有单位。
+\item $K_{\mathrm{pc}}$ 只随温度改变。同一温度下，溶质的起始浓度、两溶剂的体积比都不影响 $K_{\mathrm{pc}}$ 的数值。
+\end{itemize}
+
+\vspace{1mm}
+
+\textbf{[$K_{\mathrm{pc}}$ 大小的含义]}
+
+\vspace{-2mm}
+
+\begin{itemize}
+\setlength{\itemsep}{-3pt}
+\item $K_{\mathrm{pc}} > 1$：溶质在有机相中的浓度更大，更易溶于有机溶剂。
+\item $K_{\mathrm{pc}} < 1$：溶质在水相中的浓度更大，更易溶于水。
+\item $K_{\mathrm{pc}} = 1$：溶质在两相中浓度相等。
+\end{itemize}
+
+\vspace{1mm}
+
+\textbf{[测定方法]} 实验中常用\textbf{滴定法}测定水相中剩余溶质的量：取一定体积的水层，用标准溶液滴定，求出水相中溶质的物质的量；再由溶质总量减去水相中的量，得到有机相中的量，最后换算成两相浓度。
+
+% ============================================================
+\section{分配系数的计算（Partition Coefficient Calculations）}
+
+\textbf{[解题步骤]}
+
+\vspace{1mm}
+
+\begin{center}
+\renewcommand{\arraystretch}{1.3}
+\begin{tabular}{!{\vrule width 0.6pt}p{0.10\textwidth}!{\vrule width 0.6pt}p{0.72\textwidth}!{\vrule width 0.6pt}}
+\noalign{\hrule height 0.6pt}
+\makecell{步骤} & \makecell{内容} \\
+\noalign{\hrule height 0.6pt}
+1 & 由滴定数据求水相中溶质的物质的量，并换算成全部水相的物质的量 \\
+\noalign{\hrule height 0.6pt}
+2 & 由溶质总量减去水相中的量，得到有机相中的物质的量 \\
+\noalign{\hrule height 0.6pt}
+3 & 分别除以两相的体积，得到两相浓度 \\
+\noalign{\hrule height 0.6pt}
+4 & 代入 $K_{\mathrm{pc}} = [\text{有机相}]/[\text{水相}]$ 计算 \\
+\noalign{\hrule height 0.6pt}
+\end{tabular}
+\end{center}
+
+\vspace{1mm}
+
+\textbf{[滴定的作用]} 氨与盐酸按 1:1 反应：
+
+$$\ce{NH3 + HCl -> NH4Cl}$$
+
+由消耗的盐酸可以算出所取水层中氨的物质的量，再按体积比换算成整个水层中的量。
+
+\begin{mdframed}
+\textbf{[例1]}（教材原题）$20\ ^{\circ}\mathrm{C}$ 时，把 $100\ \mathrm{cm^3}$ $0.100\ \mathrm{mol\cdot dm^{-3}}$ 的氨水与 $50\ \mathrm{cm^3}$ 有机溶剂放入分液漏斗中振荡，静置达到平衡。取 $20.0\ \mathrm{cm^3}$ 水层，用 $0.200\ \mathrm{mol\cdot dm^{-3}}$ 盐酸滴定，终点时消耗盐酸 $9.40\ \mathrm{cm^3}$。求氨在这两种溶剂中的分配系数。
+
+\vspace{1mm}
+
+（1）滴定中消耗 $\ce{HCl}$ 的物质的量：\fillin[][3cm] $\mathrm{mol}$。
+
+\vspace{1mm}
+
+（2）水层中氨的总物质的量：\fillin[][3cm] $\mathrm{mol}$。
+
+\vspace{1mm}
+
+（3）有机层中氨的物质的量：\fillin[][3cm] $\mathrm{mol}$。
+
+\vspace{1mm}
+
+（4）两相浓度与 $K_{\mathrm{pc}}$：\fillin[][9cm]
+\end{mdframed}
+
+\begin{mdframed}
+\textbf{[例2]}（教材原题）将含 $0.704\ \mathrm{g}$ 丁酸（$\ce{CH3CH2CH2COOH}$）的 $80.0\ \mathrm{cm^3}$ 水溶液与 $100\ \mathrm{cm^3}$ 苯（$\ce{C6H6}$）混合振荡，达到平衡时苯层中含丁酸 $0.556\ \mathrm{g}$。求丁酸在苯与水之间的分配系数。
+
+\vspace{1mm}
+
+（1）平衡时水层中丁酸的质量：\fillin[][3cm] $\mathrm{g}$。
+
+\vspace{1mm}
+
+（2）水相与有机相的浓度：\fillin[][7cm]
+
+\vspace{1mm}
+
+（3）$K_{\mathrm{pc}} = $ \fillin[][2cm]。
+\end{mdframed}
+
+\begin{mdframed}
+\textbf{[例3]}（教材原题）化合物 X 在二硫化碳与水之间的分配系数为 10.5。将 $1.85\ \mathrm{g}$ X 溶于水并配成 $100\ \mathrm{cm^3}$ 溶液，取其中 $40.0\ \mathrm{cm^3}$ 与 $25.0\ \mathrm{cm^3}$ $\ce{CS2}$ 混合振荡至平衡。求被萃取到 $\ce{CS2}$ 层中的 X 的质量。
+
+\vspace{1mm}
+
+（1）$40.0\ \mathrm{cm^3}$ 水溶液中 X 的质量：\fillin[][3cm] $\mathrm{g}$。
+
+\vspace{1mm}
+
+（2）设萃取后有机相中含 $x$ g X，列出 $K_{\mathrm{pc}}$ 的表达式：\fillin[][7.5cm]
+
+\vspace{1mm}
+
+（3）解得 $x = $ \fillin[][3cm] $\mathrm{g}$。
+\end{mdframed}
+
+% ============================================================
+\section{影响分配系数的因素（Factors Affecting $K_{\mathrm{pc}}$）}
+
+\textbf{[根本原因]} 分配系数取决于溶质在两种溶剂中的\textbf{溶解度}，而溶解度由溶质与溶剂分子之间\textbf{分子间作用力}的强弱决定，作用力的强弱又取决于分子的\textbf{极性}。
+
+\textbf{[极性匹配]} “相似相溶”是判断 $K_{\mathrm{pc}}$ 大小的基本依据：
+
+\vspace{-2mm}
+
+\begin{itemize}
+\setlength{\itemsep}{-3pt}
+\item 极性溶质在极性溶剂中溶解度大。例如 $\ce{NH3}$ 与水都是极性分子，二者之间能形成 \fillin[氢键][2cm]，因此氨更易溶于水，$K_{\mathrm{pc}} < 1$。
+\item 非极性溶质在非极性溶剂中溶解度大。例如 $\ce{I2}$ 是非极性分子，在 $\ce{CCl4}$ 中的溶解度明显大于在水中，$K_{\mathrm{pc}} > 1$（以 $\ce{CCl4}$ 为有机相）。
+\item 溶质与溶剂之间作用力越强，该相中的浓度越大，$K_{\mathrm{pc}}$ 越偏离 1。
+\end{itemize}
+
+\vspace{1mm}
+
+\textbf{[氨在有机溶剂中]} 氨与己烷（$\ce{C6H14}$）之间只有较弱的偶极—诱导偶极作用，远不如氨与水之间的氢键强，因此氨在己烷中的溶解度很小。这正是例 1 中 $K_{\mathrm{pc}} = 0.128 < 1$ 的原因。
+
+\textbf{[温度]} 分配过程伴随能量变化，因此 $K_{\mathrm{pc}}$ 随温度改变。定义中强调“在一定温度下”，测定与使用 $K_{\mathrm{pc}}$ 时必须注明温度。
+
+\textbf{[测定条件]} 分配系数只在恒温下才是常数。实验时应把分液漏斗置于恒温水浴中振荡，静置分层后尽快取样滴定；温度波动会使 $K_{\mathrm{pc}}$ 改变，导致测定结果出现偏差。
+
+\begin{mdframed}
+\textbf{[例4]} 判断下列体系的 $K_{\mathrm{pc}}$（有机相/水相）大于 1 还是小于 1，并说明理由：
+
+（1）$\ce{I2}$ 在 $\ce{CCl4}$ 与水中：\fillin[][7cm]
+
+\vspace{1mm}
+
+（2）乙醇在乙醚与水中：\fillin[][7cm]
+
+\vspace{1mm}
+
+（3）$\ce{NH3}$ 在己烷与水中：\fillin[][7cm]
+\end{mdframed}
+
+% ============================================================
+\section{萃取（Solvent Extraction）}
+
+\textbf{[原理]} 萃取是利用溶质在两种互不相溶的溶剂中分配系数不同，把溶质从一种溶剂转移到另一种溶剂中的方法。若 $K_{\mathrm{pc}}$ 较大，溶质优先进入有机相，一次萃取就能回收大部分溶质。
+
+\textbf{[多次萃取]} 用相同总体积的萃取剂分多次萃取，比一次用全部萃取剂的效果更好。原因是：第一次萃取后水相中溶质已减少，第二次萃取时两相的浓度比仍按 $K_{\mathrm{pc}}$ 分配，相当于对剩余溶质再“抽走”同样比例的一部分。
+
+\begin{mdframed}
+\textbf{[例5]} $298\ \mathrm{K}$ 时，某溶质在有机溶剂与水之间的 $K_{\mathrm{pc}} = 4.0$。$100\ \mathrm{cm^3}$ 水溶液中含有该溶质 $0.50\ \mathrm{g}$。
+
+\vspace{1mm}
+
+（1）用 $50\ \mathrm{cm^3}$ 有机溶剂萃取一次，剩余在水中的质量为 \fillin[][3cm] $\mathrm{g}$。
+
+\vspace{1mm}
+
+（2）改用 $25\ \mathrm{cm^3}$ 有机溶剂萃取两次，剩余在水中的质量为 \fillin[][3cm] $\mathrm{g}$。
+
+\vspace{1mm}
+
+（3）比较两种方法，结论是 \fillin[][9cm]。
+\end{mdframed}
+
+% ============================================================
+\vspace{3mm}
+
+\section*{本讲小结：定义、计算与影响因素}
+
+\vspace{1mm}
+
+\begin{center}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{!{\vrule width 0.6pt}p{0.22\textwidth}!{\vrule width 0.6pt}p{0.48\textwidth}!{\vrule width 0.6pt}p{0.20\textwidth}!{\vrule width 0.6pt}}
+\noalign{\hrule height 0.6pt}
+\makecell{类型} & \makecell{关键式} & \makecell{注意} \\
+\noalign{\hrule height 0.6pt}
+定义 & $K_{\mathrm{pc}} = \dfrac{[\text{有机相}]}{[\text{水相}]}$ & 纯数，无单位 \\
+\noalign{\hrule height 0.6pt}
+测定 & 滴定求水相，差减求有机相 & 体积要换算到全部 \\
+\noalign{\hrule height 0.6pt}
+萃取 & 设萃取量为 $x$，两相浓度代入 $K_{\mathrm{pc}}$ & 多次少量效率更高 \\
+\noalign{\hrule height 0.6pt}
+影响因素 & 极性相似相溶，氢键增强水溶性 & $K_{\mathrm{pc}}$ 随温度改变 \\
+\noalign{\hrule height 0.6pt}
+\end{tabular}
+\end{center}
+
+\vspace{6mm}
+
+\section*{课后作业}
+
+% 旧版作业与答案已移至 exercises/，暂时置空，待习题重新编排
+\input{exercises/lecture12_ex}
+
+\input{exercises/answers/lecture12_ans}
+
+\input{appendix/lecture12_app}

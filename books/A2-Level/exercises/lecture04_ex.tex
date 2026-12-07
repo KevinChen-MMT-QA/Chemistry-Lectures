@@ -1,0 +1,323 @@
+﻿﻿% ============================================================
+% lecture04 课后作业（选自 23 Chemical Energetics Workbook）
+% 23.4 Gibbs free energy change, Delta G
+% ============================================================
+
+
+\noindent\textbf{1.} (a) Predict and explain the variation in enthalpy change of hydration for the ions $\ce{Na+}$, $\ce{Mg^{2+}}$ and $\ce{Al^{3+}}$. \hfill [2]
+
+\vspace{2.6cm}
+
+\noindent (b) Fig. 2.1 shows an incomplete energy cycle.
+
+\vspace{1mm}
+
+\begin{center}
+\begin{tikzpicture}[font=\small, x=1cm, y=1cm]
+  \node (ion) at (4.6,3.2) [draw, minimum width=4.4cm, minimum height=0.9cm] {$\ce{Mg^{2+}(g) + 2Cl-(g)}$};
+  \node (cmp) at (0,0)     [draw, minimum width=4.0cm, minimum height=0.9cm] {$\ce{MgCl2(s)}$};
+  \node (sol) at (9.2,0)   [draw, minimum width=4.6cm, minimum height=0.9cm] {$\ce{Mg^{2+}(aq) + 2Cl-(aq)}$};
+
+  \draw[->,thick] (ion) -- (cmp) node[midway,left=3mm,align=center] {change 1\\ $\Delta H_{\mathrm{latt}}$};
+  \draw[->,thick] (ion) -- (sol) node[midway,right=3mm,align=center] {change 2};
+  \draw[->,thick] (cmp) -- (sol) node[midway,above=1.5mm,align=center] {change 3\\ $\Delta H_{\mathrm{sol}}$};
+\node[font=\footnotesize] at (4.6,-1.5) {Fig. 2.1};
+\end{tikzpicture}
+\end{center}
+
+\vspace{1mm}
+
+\noindent (i) Write the species present in the solution (line C), including state symbols. \hfill [1]
+
+\vspace{1.8cm}
+
+\noindent (ii) Use both words and symbols to identify change 2 on Fig. 2.1.
+
+\noindent Use changes 1 and 3 as examples of how this should be done. \hfill [2]
+
+\vspace{2.4cm}
+
+\noindent (iii) Calculate a value for the lattice energy of magnesium chloride, $\Delta H_{\mathrm{latt}}\ \ce{MgCl2}$, selecting and using appropriate data from Table 2.1.
+
+\vspace{1mm}
+
+\begin{center}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{!{\vrule width 0.6pt}p{0.62\textwidth}!{\vrule width 0.6pt}c!{\vrule width 0.6pt}}
+\noalign{\hrule height 0.6pt}
+\makecell[l]{\textbf{energy change}} & \makecell{\textbf{value} / $\mathrm{kJ\,mol^{-1}}$} \\
+\noalign{\hrule height 0.6pt}
+enthalpy change of solution of magnesium chloride & $-155$ \\
+\noalign{\hrule height 0.6pt}
+enthalpy change of formation of magnesium chloride & $-642$ \\
+\noalign{\hrule height 0.6pt}
+first ionisation energy of magnesium & $+736$ \\
+\noalign{\hrule height 0.6pt}
+second ionisation energy of magnesium & $+1450$ \\
+\noalign{\hrule height 0.6pt}
+electron affinity of chlorine & $-349$ \\
+\noalign{\hrule height 0.6pt}
+enthalpy change of hydration of $\ce{Mg^{2+}}$ & $-1920$ \\
+\noalign{\hrule height 0.6pt}
+enthalpy change of hydration of $\ce{Cl-}$ & $-364$ \\
+\noalign{\hrule height 0.6pt}
+\end{tabular}
+\end{center}
+
+\vspace{1mm}
+
+\noindent Show your working. \hfill [3]
+
+\vspace{3.2cm}
+
+
+\vspace{4mm}
+
+% ------------------------------------------------------------
+\noindent\textbf{2.} (a) At $298\ \mathrm{K}$, the Gibbs free energy change, $\Delta G$, for the solution of compound T is $+6.00\ \mathrm{kJ\,mol^{-1}}$.
+
+\noindent The enthalpy change of solution, $\Delta H_{\mathrm{sol}}$, of compound T is $+30.0\ \mathrm{kJ\,mol^{-1}}$ at $298\ \mathrm{K}$.
+
+\noindent Calculate the value of the entropy change, $\Delta S$, for the solution of compound T at $298\ \mathrm{K}$. \hfill [2]
+
+\vspace{2.6cm}
+
+\noindent (b) Predict whether compound T becomes more or less soluble as the water is heated from $298\ \mathrm{K}$ to $360\ \mathrm{K}$. Explain your answer. \hfill [2]
+
+\vspace{2.6cm}
+
+
+\vspace{4mm}
+
+% ------------------------------------------------------------
+\needspace{5cm}
+\noindent\textbf{3.} The formation of calcium fluoride at $298\ \mathrm{K}$ is shown.
+
+$$\ce{Ca(s) + F2(g) -> CaF2(s)} \qquad \Delta H^{\ominus} = -1214\ \mathrm{kJ\,mol^{-1}}$$
+
+$$\Delta G^{\ominus} = -1162\ \mathrm{kJ\,mol^{-1}}$$
+
+\noindent Calculate the entropy change, $\Delta S^{\ominus}$, in $\mathrm{J\,K^{-1}\,mol^{-1}}$, for this reaction. \hfill [2]
+
+\vspace{2.6cm}
+
+\noindent $\Delta S^{\ominus} = $ \dotfill\ $\mathrm{J\,K^{-1}\,mol^{-1}}$
+
+\vspace{2mm}
+
+
+\vspace{4mm}
+
+% ------------------------------------------------------------
+\noindent\textbf{4.} (a) At $25\ ^{\circ}\mathrm{C}$ the enthalpy change of solution of compound Z is $+26\ \mathrm{kJ\,mol^{-1}}$.
+
+\noindent The entropy change of solution of Z at the same temperature is $+52\ \mathrm{J\,K^{-1}\,mol^{-1}}$.
+
+\noindent Calculate the value of the Gibbs free energy change, $\Delta G$, for the solution of Z at $25\ ^{\circ}\mathrm{C}$. \hfill [2]
+
+\vspace{2.4cm}
+
+\noindent (b) (i) Predict whether compound Z is soluble in water at $25\ ^{\circ}\mathrm{C}$. Explain your answer. \hfill [1]
+
+\vspace{2cm}
+
+\noindent (ii) Predict whether the solubility of Z increases or decreases when the temperature is raised to $95\ ^{\circ}\mathrm{C}$. Explain your answer. \hfill [1]
+
+\vspace{2.2cm}
+
+
+\vspace{4mm}
+
+% ------------------------------------------------------------
+\noindent\textbf{5.} Iron(III) oxide is reduced by carbon monoxide:
+
+$$\ce{Fe2O3(s) + 3CO(g) -> 2Fe(s) + 3CO2(g)}$$
+
+\noindent At $450\ ^{\circ}\mathrm{C}$, $\Delta G^{\ominus} = -36.2\ \mathrm{kJ\,mol^{-1}}$.
+
+\noindent Table 3.1 shows the enthalpy of formation, $\Delta H_{\mathrm{f}}^{\ominus}$, and the entropy, $S^{\ominus}$, for some substances.
+
+\vspace{1mm}
+
+\begin{center}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{!{\vrule width 0.6pt}p{2.8cm}!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}}
+\noalign{\hrule height 0.6pt}
+ & \makecell{$\ce{Fe2O3(s)}$} & \makecell{$\ce{CO(g)}$} & \makecell{$\ce{Fe(s)}$} & \makecell{$\ce{CO2(g)}$} \\
+\noalign{\hrule height 0.6pt}
+$\Delta H_{\mathrm{f}}^{\ominus}/\mathrm{kJ\,mol^{-1}}$ & $-824.2$ & $-110.5$ & $0.0$ & $-393.5$ \\
+\noalign{\hrule height 0.6pt}
+$S^{\ominus}/\mathrm{J\,K^{-1}\,mol^{-1}}$ & $87.4$ & to be calculated & $27.3$ & $213.8$ \\
+\noalign{\hrule height 0.6pt}
+\end{tabular}
+\end{center}
+
+\vspace{1mm}
+
+\noindent Use the data in Table 3.1 to calculate the entropy, $S^{\ominus}$, of carbon monoxide at $450\ ^{\circ}\mathrm{C}$.
+
+\noindent Show your working. \hfill [3]
+
+\vspace{3.4cm}
+
+\noindent $S^{\ominus}$ of $\ce{CO(g)} = $ \dotfill\ $\mathrm{J\,K^{-1}\,mol^{-1}}$
+
+\vspace{2mm}
+
+\noindent (b) Iron(II) oxide can also be reduced to iron by carbon monoxide:
+
+$$\ce{FeO(s) + CO(g) -> Fe(s) + CO2(g)} \qquad \Delta H^{\ominus} = -11.1\ \mathrm{kJ\,mol^{-1}}$$
+
+$$\Delta S^{\ominus} = -15.2\ \mathrm{J\,K^{-1}\,mol^{-1}}$$
+
+\noindent State the effect of increasing temperature on the feasibility of this reaction. Explain your answer. \hfill [2]
+
+\vspace{2.4cm}
+
+
+\vspace{4mm}
+
+% ------------------------------------------------------------
+\noindent\textbf{6.} (a) Carbon disulfide, $\ce{CS2}$, is flammable and reacts readily with oxygen:
+
+$$\ce{CS2(g) + 3O2(g) -> CO2(g) + 2SO2(g)}$$
+
+\noindent Table 3.1 shows the standard enthalpy of formation, $\Delta H_{\mathrm{f}}^{\ominus}$, and the standard entropy, $S^{\ominus}$, for some substances.
+
+\vspace{1mm}
+
+\begin{center}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{!{\vrule width 0.6pt}p{2.8cm}!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}}
+\noalign{\hrule height 0.6pt}
+ & \makecell{$\ce{CS2(g)}$} & \makecell{$\ce{O2(g)}$} & \makecell{$\ce{CO2(g)}$} & \makecell{$\ce{SO2(g)}$} \\
+\noalign{\hrule height 0.6pt}
+$\Delta H_{\mathrm{f}}^{\ominus}/\mathrm{kJ\,mol^{-1}}$ & $116.7$ & $0.0$ & $-393.5$ & $-296.8$ \\
+\noalign{\hrule height 0.6pt}
+$S^{\ominus}/\mathrm{J\,K^{-1}\,mol^{-1}}$ & $237.8$ & $205.2$ & $213.8$ & $248.2$ \\
+\noalign{\hrule height 0.6pt}
+\end{tabular}
+\end{center}
+
+\vspace{1mm}
+
+\noindent Calculate the standard Gibbs free energy change, $\Delta G^{\ominus}$, in $\mathrm{kJ\,mol^{-1}}$, for this reaction at $25\ ^{\circ}\mathrm{C}$. \hfill [3]
+
+\vspace{3.4cm}
+
+\noindent $\Delta G^{\ominus} = $ \dotfill\ $\mathrm{kJ\,mol^{-1}}$
+
+\vspace{2mm}
+
+\noindent (b) Carbon disulfide reacts with chlorine to form tetrachloromethane:
+
+$$\ce{CS2 + 3Cl2 -> CCl4 + S2Cl2}$$
+
+\noindent $\Delta H^{\ominus} = -261.6\ \mathrm{kJ\,mol^{-1}}$, $\Delta S^{\ominus} = -365.5\ \mathrm{J\,K^{-1}\,mol^{-1}}$.
+
+\noindent Calculate the maximum temperature, in K, for this reaction to be feasible. \hfill [2]
+
+\vspace{2.6cm}
+
+
+\vspace{4mm}
+
+% ------------------------------------------------------------
+\noindent\textbf{7.} Iron(II) chloride, $\ce{FeCl2}$, is oxidised by chlorine to form iron(III) chloride, $\ce{FeCl3}$, under standard conditions.
+
+$$\ce{2FeCl2(s) + Cl2(g) -> 2FeCl3(s)} \qquad \Delta H^{\ominus} = -128\ \mathrm{kJ\,mol^{-1}}$$
+
+\noindent Table 3.2 gives some standard entropies.
+
+\vspace{1mm}
+
+\begin{center}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}}
+\noalign{\hrule height 0.6pt}
+\makecell{\textbf{species}} & \makecell{$S^{\ominus}/\mathrm{J\,K^{-1}\,mol^{-1}}$} \\
+\noalign{\hrule height 0.6pt}
+$\ce{Cl2(g)}$ & $223$ \\
+\noalign{\hrule height 0.6pt}
+$\ce{FeCl2(s)}$ & $120$ \\
+\noalign{\hrule height 0.6pt}
+$\ce{FeCl3(s)}$ & $142$ \\
+\noalign{\hrule height 0.6pt}
+\end{tabular}
+\end{center}
+
+\vspace{1mm}
+
+\noindent Use Table 3.2 and other data to calculate the Gibbs free energy change, $\Delta G^{\ominus}$, for this reaction.
+
+\noindent Show your working. \hfill [3]
+
+\vspace{3.2cm}
+
+\noindent $\Delta G^{\ominus} = $ \dotfill\ $\mathrm{kJ\,mol^{-1}}$
+
+\vspace{2mm}
+
+\noindent Predict whether this reaction becomes more or less feasible at a higher temperature. Explain your answer.
+
+\noindent The reaction becomes \dotfill\ feasible.
+
+\vspace{1.6cm}
+
+\noindent Explanation \dotfill
+
+\vspace{1.8cm}
+
+
+\vspace{4mm}
+
+% ------------------------------------------------------------
+\noindent\textbf{8.} Zinc metal can be obtained in a two-step process:
+
+$$\text{step 1:}\quad \ce{2ZnS(s) + 3O2(g) -> 2ZnO(s) + 2SO2(g)}$$
+
+$$\text{step 2:}\quad \ce{ZnO(s) + C(s) -> Zn(l) + CO(g)}$$
+
+\noindent The reactions are carried out at $800\ ^{\circ}\mathrm{C}$.
+
+\vspace{1mm}
+
+\noindent (i) Predict the sign of the entropy change, $\Delta S^{\ominus}$, of the reaction in step 1. Explain your answer. \hfill [1]
+
+\vspace{2cm}
+
+\noindent (ii) Use the data in Table 1.1 to calculate $\Delta S^{\ominus}$ of the reaction shown in step 2. \hfill [1]
+
+\vspace{1mm}
+
+\begin{center}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}}
+\noalign{\hrule height 0.6pt}
+\makecell{\textbf{chemical}} & \makecell{$\ce{ZnO(s)}$} & \makecell{$\ce{C(s)}$} & \makecell{$\ce{Zn(l)}$} & \makecell{$\ce{CO(g)}$} \\
+\noalign{\hrule height 0.6pt}
+$S^{\ominus}/\mathrm{J\,K^{-1}\,mol^{-1}}$ & $43.7$ & $5.7$ & $50.8$ & $197.7$ \\
+\noalign{\hrule height 0.6pt}
+\end{tabular}
+\end{center}
+
+\vspace{1mm}
+
+\noindent $\Delta S^{\ominus} = $ \dotfill\ $\mathrm{J\,K^{-1}\,mol^{-1}}$
+
+\vspace{2mm}
+
+\noindent (iii) An equation for the direct reduction of ZnS by carbon is shown.
+
+$$\ce{2ZnS(s) + C(s) -> 2Zn(l) + CS2(g)} \qquad \Delta H^{\ominus} = +733\ \mathrm{kJ\,mol^{-1}}$$
+
+$$\Delta S^{\ominus} = +218\ \mathrm{J\,K^{-1}\,mol^{-1}}$$
+
+\noindent Calculate $\Delta G^{\ominus}$ for this reaction at $800\ ^{\circ}\mathrm{C}$. \hfill [2]
+
+\vspace{2.8cm}
+
+\noindent $\Delta G^{\ominus} = $ \dotfill\ $\mathrm{kJ\,mol^{-1}}$
+
+\vspace{2mm}
+

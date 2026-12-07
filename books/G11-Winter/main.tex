@@ -1,0 +1,37 @@
+﻿\documentclass{exam}
+
+% 引入全局 preamble
+\input{../../common/preamble.tex}
+
+% ---------- 本书专属配置 ----------
+\newcommand{\insertsubject}{《高二化学寒假提升讲义》}
+\newcommand{\bookauthor}{kevin0591chen}
+\graphicspath{{images/}{../../common/images/}}
+
+\hypersetup{
+    colorlinks = true,
+    linkcolor = blue!70!black,
+    urlcolor = blue!70!black,
+    pdftitle = \insertsubject,
+    pdfauthor = \bookauthor
+}
+
+\begin{document}
+
+% ---------- 封面 ----------
+\input{cover}
+
+% ---------- 讲目录 ----------
+\printlecturetoc
+
+% ---------- 讲义内容 ----------
+% \input{lectures/lecture01}
+% \input{lectures/lecture02}
+% \input{lectures/lecture03}
+
+% ---------- 附录（可选） ----------
+% \appendix
+% \input{appendix/formulas}
+% \input{appendix/answers}
+
+\end{document}

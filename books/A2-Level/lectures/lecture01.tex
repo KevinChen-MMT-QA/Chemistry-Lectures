@@ -1,0 +1,502 @@
+% ============================================================
+%  A2-Level Lecture 01：晶格能与玻恩-哈伯循环
+%  对应教材 Topic 23.1
+% ============================================================
+
+\newpage
+
+\settitle{晶格能与玻恩-哈伯循环（Lattice Energy and Born-Haber Cycles）}
+
+\setcounter{section}{0}
+
+% ---- 本文件局部符号（\providecommand：多讲共存不冲突） ----
+\providecommand{\dHat}{\ensuremath{\Delta H^{\ominus}_{\rm at}}}
+\providecommand{\dHlatt}{\ensuremath{\Delta H^{\ominus}_{\rm latt}}}
+\providecommand{\dHf}{\ensuremath{\Delta H^{\ominus}_{\rm f}}}
+\providecommand{\EA}{\ensuremath{\mathrm{EA}}}
+
+% ============================================================
+\section{原子化焓（Enthalpy Change of Atomization）}
+
+\textbf{[定义]} 在标准状态下，由 \fillin[单质][2cm] 生成 1 mol \fillin[气态原子][2cm] 时的焓变。
+
+$$\ce{1/2 Cl2(g) -> Cl(g)} \qquad \dHat = +122\ \mathrm{kJ\cdot mol^{-1}}$$
+
+\textbf{[符号]} 记作 $\dHat$，单位 $\mathrm{kJ\cdot mol^{-1}}$。由单质得到气态原子，必须 \fillin[吸收能量][3cm] 去断开化学键，因此原子化焓恒为 \fillin[正值（吸热）][2.5cm]。
+
+\vspace{1mm}
+
+\textbf{[影响因素]} 原子化焓的大小取决于单质的组成与结构：
+
+\vspace{-2mm}
+
+\begin{itemize}
+\setlength{\itemsep}{-3pt}
+\item \textbf{双原子分子}：$\dHat$ 等于其键能的 \fillin[一半][1cm]。1 mol $\ce{X2}$ 完全断键生成 \fillin[2 mol][1.5cm] 气态原子所吸收的能量即键能，而原子化焓只对应生成 1 mol 气态原子，故取键能的二分之一。例如 $\ce{Cl-Cl}$ 键能为 $+244\ \mathrm{kJ\cdot mol^{-1}}$，则 $\dHat(\ce{Cl}) = +122\ \mathrm{kJ\cdot mol^{-1}}$。
+\item \textbf{金属}：金属单质的原子化需克服 \fillin[金属键][1.5cm]，金属键越强，原子化焓越 \fillin[大][1.5cm]。金属键的强弱取决于价电子数与原子半径：同周期从左到右价电子数增多、半径减小，金属键增强，故 $\dHat(\ce{Na}) < \dHat(\ce{Mg}) < \dHat(\ce{Al})$；同主族自上而下半径增大，金属键减弱，故 $\dHat(\ce{Na}) > \dHat(\ce{K})$。
+\item \textbf{单原子气体}：稀有气体在标准状态下已是单原子气体，由单质到气态原子没有发生任何变化，因此 $\dHat(\ce{He}) = $ \fillin[0][1cm] $\mathrm{kJ\cdot mol^{-1}}$。
+\end{itemize}
+
+
+\textbf{[常见元素的原子化焓]}（$\mathrm{kJ\cdot mol^{-1}}$）
+
+\vspace{1mm}
+
+\begin{center}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}}
+\noalign{\hrule height 0.6pt}
+元素 & $\ce{Na}$ & $\ce{Mg}$ & $\ce{Al}$ & $\ce{C}$ & $\ce{O}$ & $\ce{F}$ & $\ce{S}$ & $\ce{Cl}$ & $\ce{K}$ \\
+\noalign{\hrule height 0.6pt}
+$\dHat$ & $+107$ & $+148$ & $+326$ & $+715$ & $+249$ & $+79$ & $+279$ & $+122$ & $+89$ \\
+\noalign{\hrule height 0.6pt}
+\end{tabular}
+\end{center}
+
+\vspace{-1mm}
+
+\begin{mdframed}
+\textbf{[例1]} 写出下列元素原子化焓的热化学方程式（须标明状态符号）：
+
+\vspace{1mm}
+
+氧：\fillin[$\frac{1}{2}\ce{O2(g) -> O(g)}$][7cm]
+
+\vspace{1mm}
+
+钠：\fillin[$\ce{Na(s) -> Na(g)}$][7cm]
+
+\vspace{1mm}
+\end{mdframed}
+
+% ============================================================
+
+\section{晶格能（Lattice Energy）}
+
+\textbf{[定义]} 在标准状态下，由 1 mol \fillin[气态离子][2cm] 结合生成 1 mol \fillin[离子晶体][2cm] 时的焓变。
+
+$$\ce{Na+(g) + Cl-(g) -> NaCl(s)} \qquad \dHlatt = -787\ \mathrm{kJ\cdot mol^{-1}}$$
+
+\textbf{[符号]} 记作 $\dHlatt$，恒为 \fillin[负值][1.5cm]（放热）；其绝对值越大，说明离子键越强。
+
+\vspace{1mm}
+
+\textbf{[影响因素]} 晶格能本质上衡量离子键（静电作用）的强弱，其大小由离子的电荷密度（电荷与体积之比）决定：
+
+\vspace{-2mm}
+
+\begin{itemize}
+\setlength{\itemsep}{-3pt}
+\item \textbf{离子半径}：电荷相同时，离子半径越大，同样的电荷分散在更大的体积上，电荷密度 \fillin[降低][1.5cm]，与异号离子之间的静电引力随之 \fillin[减弱][1.5cm]，晶格能的绝对值越 \fillin[小（放出的能量越少）][4cm]。
+\item \textbf{离子电荷}：半径相近时，离子电荷越高，电荷密度越大，晶格能的绝对值越 \fillin[大（放出的能量越多）][4cm]。
+\item \textbf{电荷密度}：前两条可统一为同一条规律——离子的电荷密度越大，与异号离子的静电引力越强，晶格能越负。
+\end{itemize}
+
+固定离子电荷、改变离子半径时，晶格能的变化如下表：
+
+\vspace{1mm}
+
+\begin{center}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}}
+\noalign{\hrule height 0.6pt}
+物质 & $\ce{LiF}$ & $\ce{LiCl}$ & $\ce{LiBr}$ & $\ce{LiI}$ \\
+\noalign{\hrule height 0.6pt}
+$\dHlatt/\mathrm{kJ\cdot mol^{-1}}$ & $-1036$ & $-853$ & $-807$ & $-757$ \\
+\noalign{\hrule height 0.6pt}
+物质 & $\ce{NaF}$ & $\ce{NaCl}$ & $\ce{NaBr}$ & $\ce{NaI}$ \\
+\noalign{\hrule height 0.6pt}
+$\dHlatt/\mathrm{kJ\cdot mol^{-1}}$ & $-923$ & $-787$ & $-747$ & $-704$ \\
+\noalign{\hrule height 0.6pt}
+物质 & $\ce{KF}$ & $\ce{KCl}$ & $\ce{KBr}$ & $\ce{KI}$ \\
+\noalign{\hrule height 0.6pt}
+$\dHlatt/\mathrm{kJ\cdot mol^{-1}}$ & $-821$ & $-715$ & $-682$ & $-649$ \\
+\noalign{\hrule height 0.6pt}
+\end{tabular}
+\end{center}
+
+
+半径相近、改变离子电荷时，晶格能的变化如下表：
+
+\vspace{1mm}
+
+\begin{center}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}}
+\noalign{\hrule height 0.6pt}
+物质 & $\ce{NaOH}$ & $\ce{Mg(OH)2}$ & $\ce{Al(OH)3}$ & $\ce{Na2O}$ & $\ce{MgO}$ & $\ce{Al2O3}$ \\
+\noalign{\hrule height 0.6pt}
+$\dHlatt/\mathrm{kJ\cdot mol^{-1}}$ & $-900$ & $-3066$ & $-5627$ & $-2481$ & $-3791$ & $-15916$ \\
+\noalign{\hrule height 0.6pt}
+\end{tabular}
+\end{center}
+
+\vspace{-1mm}
+
+\begin{mdframed}
+\textbf{[例2]} 下列各组化合物中，哪一种的晶格能更负（即放出的能量更多）？说明判断依据。
+
+\vspace{1mm}
+
+（1）$\ce{KCl}$ 与 $\ce{BaO}$（相应离子的半径相近）\ansline{5cm}
+
+\vspace{1mm}
+
+（2）$\ce{MgI2}$ 与 $\ce{SrI2}$ \ansline{5cm}
+
+\vspace{1mm}
+
+（3）$\ce{CaO}$ 与 $\ce{NaCl}$（相应离子的半径相近）\ansline{5cm}
+
+\begin{ansbox}
+（1）$\ce{BaO}$ 的晶格能更负。$\ce{Ba^{2+}}$ 与 $\ce{O^{2-}}$ 的电荷都是 $\ce{K+}$、$\ce{Cl-}$ 的两倍，而半径相近，静电作用强得多。
+
+（2）$\ce{MgI2}$ 更负。两者阴离子相同，$\ce{Mg^{2+}}$ 的半径小于 $\ce{Sr^{2+}}$，电荷密度更高，与 $\ce{I-}$ 的吸引更强。
+
+（3）$\ce{CaO}$ 更负。$\ce{Ca^{2+}}$、$\ce{O^{2-}}$ 均为二价离子，$\ce{NaCl}$ 为一价离子，电荷越高、晶格能越负。
+\end{ansbox}
+\end{mdframed}
+
+% ============================================================
+
+\section{第一电子亲合能（First Electron Affinity）}
+
+\textbf{[定义]} 在标准状态下，1 mol \fillin[气态原子][2cm] 获得 1 mol 电子，形成 1 mol 带 \fillin[一个单位负电荷][2.5cm] 的气态离子时的焓变。
+
+$$\ce{Cl(g) + e- -> Cl-(g)} \qquad \EA_1 = -348\ \mathrm{kJ\cdot mol^{-1}}$$
+
+\textbf{[符号]} 记作 $\EA_1$。原子核对外来电子的吸引使体系能量 \fillin[降低][1.5cm]（放出能量），故第一电子亲合能一般为 \fillin[负值][2cm]，数值越负表示放热越多。
+
+\vspace{1mm}
+
+\textbf{[影响因素]} 电子亲合能放出的能量多少，取决于 \fillin[外加电子与原子核之间的静电引力][6cm] 的大小：引力越强，放出的能量越 \fillin[多][1cm]（$\EA_1$ 越负）。
+
+\vspace{-2mm}
+
+\begin{itemize}
+\setlength{\itemsep}{-3pt}
+\item \textbf{核电荷}：核电荷越大，原子核对最外层电子的吸引越强，放出的能量越 \fillin[多][1cm]。同一周期从左到右核电荷增大而屏蔽效应基本不变，故第 \fillin[$\mathrm{VIIA}$][1.5cm] 族元素的电子亲合能比同周期的第 $\mathrm{VIA}$ 族更 \fillin[负（放出的能量更多）][3cm]。
+\item \textbf{屏蔽效应与半径}：电子层数越多，内层电子对外加电子的排斥（屏蔽）越强，原子核对外加电子的吸引越 \fillin[弱][1cm]，放出的能量越少，故同族自上而下（从第三周期起）电子亲合能越来越 \fillin[不负（放出的能量越来越少）][4cm]。但第二周期的 $\ce{O}$、$\ce{F}$ 原子半径过小、电子密度极大，外加电子进入后 \fillin[电子间的排斥作用][4cm] 十分显著，反而比 $\ce{S}$、$\ce{Cl}$ 更不负，属于反常。
+\end{itemize}
+
+
+\vspace{1mm}
+
+\textbf{[延伸：第二、三电子亲合能]} 第二、第三电子亲合能恒为 \fillin[正值（吸热）][2cm]。原因是电子要进入已经带 \fillin[负电][1.5cm] 的离子，必须克服同种电荷之间的排斥。
+
+\textbf{[常见元素的第一电子亲合能]}（$\mathrm{kJ\cdot mol^{-1}}$）
+
+\vspace{1mm}
+
+同一周期从左到右，核电荷增大而屏蔽效应基本不变，电子亲合能依次变负：
+
+\vspace{1mm}
+
+\begin{center}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}}
+\noalign{\hrule height 0.6pt}
+周期 & $\mathrm{IVA}$ & $\mathrm{VIA}$ & $\mathrm{VIIA}$ \\
+\noalign{\hrule height 0.6pt}
+第二周期 & $\ce{C}$ \ $-122.3$ & $\ce{O}$ \ $-141.1$ & $\ce{F}$ \ $-328.0$ \\
+\noalign{\hrule height 0.6pt}
+第三周期 & --- & $\ce{S}$ \ $-200.4$ & $\ce{Cl}$ \ $-348.8$ \\
+\noalign{\hrule height 0.6pt}
+\end{tabular}
+\end{center}
+
+\vspace{1mm}
+
+同一族自上而下，电子层数增多、屏蔽增强，电子亲合能越来越不负；第二周期的 $\ce{O}$、$\ce{F}$ 半径过小，外加电子受排斥显著，反而比 $\ce{S}$、$\ce{Cl}$ 更不负：
+
+\vspace{1mm}
+
+\begin{center}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}}
+\noalign{\hrule height 0.6pt}
+族 & 第二周期 & 第三周期 & 第四周期 & 第五周期 \\
+\noalign{\hrule height 0.6pt}
+$\mathrm{VIA}$ & $\ce{O}$ \ $-141.1$ & $\ce{S}$ \ $-200.4$ & $\ce{Se}$ \ $-195$ & $\ce{Te}$ \ $-190$ \\
+\noalign{\hrule height 0.6pt}
+$\mathrm{VIIA}$ & $\ce{F}$ \ $-328.0$ & $\ce{Cl}$ \ $-348.8$ & $\ce{Br}$ \ $-324.6$ & $\ce{I}$ \ $-295.4$ \\
+\noalign{\hrule height 0.6pt}
+\end{tabular}
+\end{center}
+
+\vspace{-1mm}
+
+\begin{mdframed}
+\textbf{[例3]} 回答下列问题：
+
+（1）硫的第一电子亲合能为 $-200\ \mathrm{kJ\cdot mol^{-1}}$，第二电子亲合能为 $+640\ \mathrm{kJ\cdot mol^{-1}}$。计算 $\ce{S(g) + 2e- -> S^{2-}(g)}$ 的焓变。\fillin[$+440\ \mathrm{kJ\cdot mol^{-1}}$][4cm]
+
+\vspace{1mm}
+
+（2）写出下列过程的方程式：
+
+碘的第一电子亲合能：\fillin[$\ce{I(g) + e- -> I-(g)}$][7cm]
+
+\vspace{1mm}
+
+硫的第二电子亲合能：\fillin[$\ce{S-(g) + e- -> S^{2-}(g)}$][7cm]
+\end{mdframed}
+
+% ============================================================
+
+\section{玻恩-哈伯循环（Born-Haber Cycle）}
+
+晶格能无法直接由实验测定，而标准生成焓、电离能、电子亲合能、原子化焓都可以测定。于是借助 \fillin[盖斯定律][2cm]，沿一条可测量的路径绕行，就能间接求出晶格能。
+
+\textbf{[循环的三个节点]} 元素标准状态 → 气态离子 → 离子晶体。
+
+\vspace{1mm}
+
+\begin{center}
+\begin{tikzpicture}[font=\small]
+  \node (el)  at (0,0)      [draw, minimum width=4.4cm, minimum height=0.95cm] {元素标准状态};
+  \node (ion) at (-4.1,3.6) [draw, minimum width=4.4cm, minimum height=0.95cm] {气态离子};
+  \node (cmp) at (4.1,3.6)  [draw, minimum width=4.4cm, minimum height=0.95cm] {离子晶体};
+
+  \draw[->,thick] (el) -- (ion)
+      node[midway,left=7mm,align=center] {原子化焓 $\dHat$\\电离能 $\mathrm{IE}$\\电子亲合能 $\mathrm{EA}$};
+  \draw[->,thick] (ion) -- (cmp)
+      node[midway,above=1mm] {晶格能 $\dHlatt$（负）};
+  \draw[->,thick] (el) -- (cmp)
+      node[midway,right=3mm,align=center] {标准生成焓\\$\dHf$};
+\end{tikzpicture}
+\end{center}
+
+下面以 $\ce{NaCl}$ 为例，按三个步骤把循环搭起来。
+
+\textbf{[步骤一：由生成焓写出方程式]} 按标准生成焓的定义，由单质生成 1 mol $\ce{NaCl}$：
+
+$$\ce{Na(s) + 1/2 Cl2(g) -> NaCl(s)} \qquad \dHf(\ce{NaCl}) = -411\ \mathrm{kJ\cdot mol^{-1}}$$
+
+\textbf{[步骤二：由晶格能写出方程式]} 按晶格能的定义，由气态离子结合成 1 mol $\ce{NaCl}$：
+
+$$\ce{Na+(g) + Cl-(g) -> NaCl(s)} \qquad \dHlatt(\ce{NaCl})$$
+
+\textbf{[步骤三：连接两个起点]} 步骤一的起点是单质，步骤二的起点是气态离子。从单质到气态离子，要依次经过原子化、电离与电子亲合：
+
+\vspace{1mm}
+
+（1）原子化：$\ce{Na(s) -> Na(g)}$，$\dHat(\ce{Na}) = +107\ \mathrm{kJ\cdot mol^{-1}}$；$\ce{1/2 Cl2(g) -> Cl(g)}$，$\dHat(\ce{Cl}) = +122\ \mathrm{kJ\cdot mol^{-1}}$。
+
+\vspace{1mm}
+
+（2）电离：$\ce{Na(g) -> Na+(g) + e-}$，$\mathrm{IE}_1(\ce{Na}) = +496\ \mathrm{kJ\cdot mol^{-1}}$。
+
+\vspace{1mm}
+
+（3）电子亲合：$\ce{Cl(g) + e- -> Cl-(g)}$，$\mathrm{EA}_1(\ce{Cl}) = -349\ \mathrm{kJ\cdot mol^{-1}}$。
+
+\vspace{1mm}
+
+从单质到气态离子的总焓变为 $(+107)+(+496)+(+122)+(-349) = +376\ \mathrm{kJ\cdot mol^{-1}}$。
+
+\textbf{[能量图]} 把上述各步按能量高低画成阶梯（数值单位 $\mathrm{kJ\cdot mol^{-1}}$）：吸热的步骤向上走，放热的步骤向下走，每一个能级都标明对应的物质：
+
+\vspace{1mm}
+
+\begin{center}
+\begin{tikzpicture}[font=\footnotesize, x=1cm, y=0.9cm]
+  % ===== 能级横线 =====
+  \draw[thick] (0,-2.6)  -- (9.2,-2.6);
+  \draw[thick] (0,0)     -- (9.2,0);
+  \draw[thick] (0,1.6)   -- (9.2,1.6);
+  \draw[thick] (0,3.2)   -- (9.2,3.2);
+  \draw[thick] (0,4.8)   -- (9.2,4.8);
+  \draw[thick] (3.9,2.4) -- (9.2,2.4);
+
+  % ===== 每个能级对应的物质 =====
+  \node[below right] at (0.15,-2.6) {$\ce{NaCl(s)}$};
+  \node[above right] at (1.85,0)    {$\ce{Na(s) + 1/2 Cl2(g)}$};
+  \node[above right] at (1.85,1.6)  {$\ce{Na(g) + 1/2 Cl2(g)}$};
+  \node[above right] at (1.85,3.2)  {$\ce{Na+(g) + e- + 1/2 Cl2(g)}$};
+  \node[above right] at (1.85,4.8)  {$\ce{Na+(g) + Cl(g) + e-}$};
+  \node[above right] at (4.1,2.4)   {$\ce{Na+(g) + Cl-(g)}$};
+
+  % ===== 各步焓变 =====
+  \draw[->,thick] (1.15,0)   -- (1.15,1.6) node[midway,right] {\textcircled{1} 原子化 $+107$};
+  \draw[->,thick] (1.15,1.6) -- (1.15,3.2) node[midway,right] {\textcircled{2} 电离 $+496$};
+  \draw[->,thick] (1.15,3.2) -- (1.15,4.8) node[midway,right] {\textcircled{3} 原子化 $+122$};
+  \draw[->,thick] (8.7,4.8)  -- (8.7,2.4)  node[pos=0.25,left]  {\textcircled{4} 电子亲合 $-349$};
+  \draw[->,thick] (8.7,2.4)  -- (8.7,-2.6) node[pos=0.72,left] {\textcircled{5} 晶格能 $-787$};
+  \draw[->,thick] (0.55,0)   -- (0.55,-2.6) node[midway,right] {生成焓 $-411$};
+
+  % ===== 能量坐标 =====
+  \draw[->,line width=1.6pt] (-1.0,-2.4) -- (-1.0,4.9);
+  \node[left] at (-1.15,4.75) {能量};
+  \node[left] at (-1.15,4.15) {高};
+  \node[left] at (-1.15,-2.2) {低};
+\end{tikzpicture}
+\end{center}
+
+\vspace{1mm}
+
+\textbf{[由能量图到关系式]} 沿 $\ce{NaCl}$ 的两条路线分别列式，焓变相等：
+
+$$\dHf(\ce{NaCl}) = \dHat(\ce{Na}) + \mathrm{IE}_1(\ce{Na}) + \dHat(\ce{Cl}) + \mathrm{EA}_1(\ce{Cl}) + \dHlatt(\ce{NaCl})$$
+
+把 $\ce{Na}$、$\ce{Cl}$ 换成一般的金属 $\mathrm{M}$ 与非金属 $\mathrm{X}$，即得通用式：
+
+$$\dHf = \dHat(\mathrm{M}) + \mathrm{IE} + \dHat(\mathrm{X}) + \mathrm{EA} + \dHlatt$$
+
+移项即得晶格能：
+
+$$\dHlatt = \dHf - \Big[\dHat(\mathrm{M}) + \mathrm{IE} + \dHat(\mathrm{X}) + \mathrm{EA}\Big]$$
+
+\textbf{[代入数据]} 把图与步骤三中的数据代入上式（单位 $\mathrm{kJ\cdot mol^{-1}}$）：
+
+$$\dHlatt(\ce{NaCl}) = -411 - \big[(+107) + (+496) + (+122) + (-349)\big] = -411 - (+376) = -787\ \mathrm{kJ\cdot mol^{-1}}$$
+
+即 $\ce{NaCl}$ 的晶格能为 $-787\ \mathrm{kJ\cdot mol^{-1}}$，与第 2 节表中的 $-787$ 完全一致。
+
+\needspace{6\baselineskip}
+
+\begin{mdframed}
+\textbf{[例4]} 下表给出与硫化钾 $\ce{K2S(s)}$ 有关的热力学数据。
+
+\vspace{1mm}
+
+\begin{center}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{!{\vrule width 0.6pt}p{0.62\textwidth}!{\vrule width 0.6pt}c!{\vrule width 0.6pt}}
+\noalign{\hrule height 0.6pt}
+\makecell{能量变化} & \makecell{数值$/\mathrm{kJ\cdot mol^{-1}}$} \\
+\noalign{\hrule height 0.6pt}
+钾的原子化焓 & $+89$ \\
+\noalign{\hrule height 0.6pt}
+钾的第一电离能 & $+419$ \\
+\noalign{\hrule height 0.6pt}
+钾的第二电离能 & $+3070$ \\
+\noalign{\hrule height 0.6pt}
+硫的原子化焓 & $+279$ \\
+\noalign{\hrule height 0.6pt}
+$\ce{S-S}$ 键能 & $+265$ \\
+\noalign{\hrule height 0.6pt}
+硫的第一电子亲合能 & $-200$ \\
+\noalign{\hrule height 0.6pt}
+硫的第二电子亲合能 & $+640$ \\
+\noalign{\hrule height 0.6pt}
+$\ce{K2S(s)}$ 的标准生成焓 & $-381$ \\
+\noalign{\hrule height 0.6pt}
+\end{tabular}
+\end{center}
+
+（1）补全 $\ce{K2S}$ 的玻恩-哈伯循环（所有物种须标状态符号）。
+
+\ansspace{5cm}
+
+（2）计算 $\ce{K2S(s)}$ 的晶格能 $\dHlatt$，写出计算过程。\ansline{4cm}
+
+\begin{ansbox}
+（1）循环如下（注意钾只需第一电离能，硫的原子化焓已包含断键，$\ce{S-S}$ 键能与 $\mathrm{IE}_2(\ce{K})$ 是干扰数据）：
+
+\vspace{1mm}
+
+\begin{center}
+\begin{tikzpicture}[x=1cm, y=1cm]
+  \node (el)  at (0,0)     [draw, minimum width=4.2cm, minimum height=0.85cm] {$2\mathrm{K(s)} + \mathrm{S(s)}$};
+  \node (ion) at (-3.2,3.2) [draw, minimum width=3.8cm, minimum height=0.85cm] {$2\mathrm{K^+(g)} + \mathrm{S^{2-}(g)}$};
+  \node (cmp) at (3.3,3.2)  [draw, minimum width=2.6cm, minimum height=0.85cm] {$\mathrm{K_2S(s)}$};
+
+  \draw[->,thick] (el) -- (ion);
+
+  \node[left,align=right,font=\footnotesize] at (-2.9,1.9) {$2\dHat(\mathrm{K}) + 2\mathrm{IE}_1(\mathrm{K})$};
+  \node[left,align=right,font=\footnotesize] at (-2.9,1.2) {$+\ \dHat(\mathrm{S}) + \EA_1(\mathrm{S}) + \EA_2(\mathrm{S})$};
+  \draw[->,thick] (ion) -- (cmp) node[midway,above=1mm] {$\dHlatt$};
+  \draw[->,thick] (el) -- (cmp) node[midway,right=3mm,align=left] {$\dHf = -381$};
+\end{tikzpicture}
+\end{center}
+
+（2）$\dHf = 2\dHat(\ce{K}) + 2\mathrm{IE}_1(\ce{K}) + \dHat(\ce{S}) + \EA_1(\ce{S}) + \EA_2(\ce{S}) + \dHlatt$
+
+$-381 = 2(89) + 2(419) + 279 - 200 + 640 + \dHlatt = 1735 + \dHlatt$
+
+$\dHlatt(\ce{K2S}) = -381 - 1735 = -2116\ \mathrm{kJ\cdot mol^{-1}}$
+\end{ansbox}
+\end{mdframed}
+
+\vspace{1mm}
+
+\begin{mdframed}
+\textbf{[例5]} 已知下列数据（单位 $\mathrm{kJ\cdot mol^{-1}}$）：
+
+$\dHf(\ce{CaO}) = -635$，$\dHat(\ce{Ca}) = +178$，$\mathrm{IE}_1(\ce{Ca}) = +590$，$\mathrm{IE_2}(\ce{Ca}) = +1150$，$\dHat(\ce{O}) = +249$，$\EA_1(\ce{O}) = -141$，$\EA_2(\ce{O}) = +744$。
+
+（1）画出 $\ce{CaO}$ 的玻恩-哈伯循环示意图。
+
+\ansspace{5cm}
+
+（2）计算 $\ce{CaO(s)}$ 的晶格能。\ansline{4cm}
+
+\begin{ansbox}
+（1）循环如下：
+
+\vspace{1mm}
+
+\begin{center}
+\begin{tikzpicture}[x=1cm, y=1cm]
+  \node (el)  at (0,0)     [draw, minimum width=3.8cm, minimum height=0.85cm] {$\mathrm{Ca(s)} + \frac{1}{2}\mathrm{O_2(g)}$};
+  \node (ion) at (-3.3,3.2) [draw, minimum width=3.6cm, minimum height=0.85cm] {$\mathrm{Ca^{2+}(g)} + \mathrm{O^{2-}(g)}$};
+  \node (cmp) at (3.3,3.2)  [draw, minimum width=2.4cm, minimum height=0.85cm] {$\mathrm{CaO(s)}$};
+
+  \draw[->,thick] (el) -- (ion);
+
+  \node[left,align=right,font=\footnotesize] at (-2.9,1.9) {$\dHat(\mathrm{Ca}) + \mathrm{IE}_1 + \mathrm{IE}_2$};
+  \node[left,align=right,font=\footnotesize] at (-2.9,1.2) {$+\ \dHat(\mathrm{O}) + \EA_1 + \EA_2$};
+  \draw[->,thick] (ion) -- (cmp) node[midway,above=1mm] {$\dHlatt$};
+  \draw[->,thick] (el) -- (cmp) node[midway,right=3mm,align=left] {$\dHf = -635$};
+\end{tikzpicture}
+\end{center}
+
+（2）$\dHf = \dHat(\ce{Ca}) + \mathrm{IE}_1 + \mathrm{IE}_2 + \dHat(\ce{O}) + \EA_1 + \EA_2 + \dHlatt$
+
+$-635 = 178 + 590 + 1150 + 249 - 141 + 744 + \dHlatt = 2770 + \dHlatt$
+
+$\dHlatt(\ce{CaO}) = -635 - 2770 = -3405\ \mathrm{kJ\cdot mol^{-1}}$
+\end{ansbox}
+\end{mdframed}
+
+\vspace{1mm}
+
+% ============================================================
+
+\section*{本讲小结：定义与符号}
+
+\vspace{1mm}
+
+\begin{center}
+\renewcommand{\arraystretch}{1.3}
+\begin{tabular}{!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}>{\centering\arraybackslash}m{0.36\textwidth}!{\vrule width 0.6pt}c!{\vrule width 0.6pt}}
+\noalign{\hrule height 0.6pt}
+\makecell{名称} & \makecell{符号} & \makecell{含义} & \makecell{符号正负} \\
+\noalign{\hrule height 0.6pt}
+原子化焓 & $\dHat$ & 由单质生成 1 mol 气态原子的焓变\newline{\small The enthalpy change when 1 mol of gaseous atoms is formed from the element in its standard state.} & 恒为 $+$ \\
+\noalign{\hrule height 0.6pt}
+晶格能 & $\dHlatt$ & 由气态离子生成 1 mol 离子晶体的焓变\newline{\small The enthalpy change when 1 mol of an ionic solid is formed from its gaseous ions under standard conditions.} & 恒为 $-$ \\
+\noalign{\hrule height 0.6pt}
+第一电子亲合能 & $\EA_1$ & 1 mol 气态原子获得 1 mol 电子的焓变\newline{\small The enthalpy change when 1 mol of gaseous atoms each gains 1 mol of electrons to form 1 mol of gaseous $-1$ ions.} & 一般为 $-$ \\
+\noalign{\hrule height 0.6pt}
+第二电子亲合能 & $\EA_2$ & 带负电的气态离子再获得 1 mol 电子\newline{\small The enthalpy change when 1 mol of gaseous $-1$ ions each gains 1 mol of electrons to form 1 mol of gaseous $-2$ ions.} & 恒为 $+$ \\
+\noalign{\hrule height 0.6pt}
+标准生成焓 & $\dHf$ & 由元素标准状态生成 1 mol 物质的焓变\newline{\small The enthalpy change when 1 mol of a compound is formed from its elements in their standard states under standard conditions.} & 视物质而定 \\
+\noalign{\hrule height 0.6pt}
+第一电离能 & $\mathrm{IE}_1$ & 1 mol 气态原子失去 1 mol 电子的能量\newline{\small The energy required to remove 1 mol of electrons from 1 mol of gaseous atoms.} & 恒为 $+$ \\
+\noalign{\hrule height 0.6pt}
+\end{tabular}
+\end{center}
+
+% ============================================================
+\vspace{6mm}
+
+\section*{课后作业}
+
+% 旧版作业与答案已移至 exercises/，暂时置空，待习题重新编排
+\input{exercises/lecture01_ex}
+
+\input{exercises/answers/lecture01_ans}
+
+\input{appendix/lecture01_app}

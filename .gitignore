@@ -1,0 +1,45 @@
+# LaTeX 编译产物
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.bmc
+*.bmk
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.run.xml
+*.synctex.gz
+*.toc
+*.xdv
+
+# 编译输出目录（每本书都有）
+out/
+*/out/
+books/*/out/
+out_teacher/
+*/out_teacher/
+books/*/out_teacher/
+
+# PDF 成品与提取文本（本地按需编译，不入库）
+*.pdf
+*.txt
+
+# 蓝本 / 试验性文件（不入库）
+scratch/
+
+# 教材与试题原始资料（PDF、扫描件等，体积大且有版权，不入库）
+textbooks/
+
+# 编辑器临时文件
+.texpadtmp
+*~
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# 系统文件
+Thumbs.db
+ehthumbs.db

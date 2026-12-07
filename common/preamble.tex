@@ -1,0 +1,184 @@
+% ============================================================
+%  Chemistry Lecture — Global Preamble
+%  所有讲义共用的宏包配置、页面布局、自定义命令
+%  每本书的 main.tex 通过 \input{../../common/preamble.tex} 引入
+%  本书专属的 \insertsubject、\graphicspath 在 main.tex 中定义
+% ============================================================
+
+% ---------- 字体设置（必须在 ctex 之前完成） ----------
+\usepackage{fontspec}
+\usepackage{xeCJK}
+\setCJKmainfont{SimSun}[AutoFakeBold=4, AutoFakeSlant=0.15]
+
+% ---------- 宏包加载 ----------
+\usepackage[fontset=none]{ctex}   % fontset=none：ctex 不再重置字体
+
+% ---------- 其他宏包 ----------
+\usepackage{hyperref}
+\usepackage{setspace}
+\usepackage{listings}
+\usepackage{xcolor}
+\usepackage{ulem}
+\normalem
+\usepackage{amsmath}
+\usepackage{amsthm}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{geometry}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{titletoc}
+\usepackage{tocloft}
+\usepackage{tocbibind}
+\usepackage{mdframed}
+\usepackage{needspace}
+\usepackage{subfigure}
+\usepackage{multirow}
+\usepackage{makecell}
+\usepackage{array}
+\usepackage{multicol}
+\usepackage{comment}
+
+% 化学相关宏包
+\usepackage[version=4]{mhchem}
+\usepackage{chemfig}
+\usepackage{extarrows}
+\usepackage{tikz}
+\usepackage{tasks}
+% \usepackage{arydshln}  ← 已移除：与 exam 文档类冲突导致 tabular 竖线断裂
+% \usepackage{picinpar}     ← 已移除：window 环境在 XeLaTeX + exam 类下触发 Missing character（U+0000~U+001F），用 minipage 两栏替代
+\usepackage{chemmacros}
+
+% ---------- 页面布局 ----------
+\geometry{
+    top = 0.7in,
+    bottom = 0.8in,
+    left = 0.6in,
+    right = 0.6in
+}
+
+% ---------- 页眉页脚 ----------
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\insertsubject}     % 左页眉：书名（每本书重定义）
+\fancyhead[R]{\leftmark}          % 右页眉：当前讲讲义标题
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% ---------- 章节格式 ----------
+\titleformat{\chapter}[display]
+    {\normalfont\huge\bfseries\centering}
+    {\chaptertitlename\ \thechapter}{20pt}{\Huge}
+\titlespacing*{\chapter}{0pt}{30pt}{40pt}
+
+\titleformat{\section}
+    {\normalfont\Large\bfseries}
+    {\thesection}{1em}{}
+\titlespacing*{\section}{0pt}{20pt}{10pt}
+
+\titleformat{\subsection}
+    {\normalfont\large\bfseries}
+    {\thesubsection}{1em}{}
+\titlespacing*{\subsection}{0pt}{15pt}{5pt}
+
+% ---------- 目录格式 ----------
+\renewcommand{\cfttoctitlefont}{\hfill\Huge\bfseries}
+\renewcommand{\cftaftertoctitle}{\hfill}
+
+% ---------- 化学自定义命令 ----------
+\newcommand{\eq}[1]{{\xlongequal{\text{#1}}}}
+\newcommand{\eqt}[2]{{\xlongequal[\text{#2}]{\text{#1}}}}
+\newcommand{\under}[2]{\underset{\text{#2}}{\ce{#1}}}
+\newcommand{\valence}[2]{\overset{#2}{\ce{#1}}}
+\newcommand{\Heat}{$\bigtriangleup$}
+
+% ---------- 例题解答（仅教师版 answers 模式输出，学生版零痕迹） ----------
+\mdfdefinestyle{answerbox}{
+  backgroundcolor = gray!8,
+  linecolor = gray!55,
+  linewidth = 0.4pt,
+  innertopmargin = 3pt,
+  innerbottommargin = 4pt,
+  leftmargin = 0pt,
+  rightmargin = 0pt,
+  skipabove = 5pt,
+  skipbelow = 2pt
+}
+
+\ifprintanswers
+  \newenvironment{ansbox}
+    {\par\begin{mdframed}[style=answerbox]\small\textbf{解：}\par\vspace{0.6mm}}
+    {\end{mdframed}\par}
+\else
+  \excludecomment{ansbox}
+\fi
+
+% 例题作答位：学生版留书写线/空白，教师版由解答替代
+\newcommand{\ansline}[1]{\ifprintanswers\else\fillin[][#1]\fi}
+\newcommand{\ansspace}[1]{\ifprintanswers\else\vspace{#1}\fi}
+
+% ---------- 讲目录系统 ----------
+\newcommand{\chaptermark}[1]{\markboth{#1}{}}
+\renewcommand{\sectionmark}[1]{\markright{#1}}
+\newcommand{\lecture}[1]{\chapter{#1}}
+
+\newlistof{lecture}{lec}{}
+\renewcommand{\cftlecturefont}{\large\bfseries}
+\renewcommand{\cftlecturepagefont}{\normalfont}
+\renewcommand{\cftlecturedotsep}{\cftdotsep}
+\renewcommand{\cftlectureafterpnum}{\hskip 1em}
+\setlength{\cftlecturenumwidth}{2.2em}
+\setlength{\cftlectureindent}{0em}
+\newcounter{lecturecounter}
+\setcounter{lecturecounter}{0}
+
+\makeatletter
+\newcommand{\settitle}[1]{%
+  \refstepcounter{lecturecounter}%
+  \addcontentsline{lec}{lecture}{\protect\numberline{\thelecturecounter}#1}%
+  {
+    \vspace{9mm}
+    \begin{center}\LARGE\textbf{第\chinese{lecturecounter}讲：#1}\end{center}
+    \vspace{-5mm}
+  }
+  \chaptermark{#1}
+}
+\makeatother
+
+\newcommand{\printlecturetoc}{%
+    \clearpage
+    \thispagestyle{empty}
+    \begin{center}
+    \Huge\textbf{目\quad 录}
+    \end{center}
+    \vspace{10pt}
+    \listoflecture
+    \clearpage
+    \setcounter{page}{1}
+}
+
+\let\oldsection\section
+\makeatletter
+\newcommand{\lecturesection}[1]{%
+  \oldsection{#1}%
+  \addcontentsline{lec}{subsection}{#1}%
+}
+\renewcommand{\section}{%
+  \@ifstar{\oldsection*}{\lecturesection}%
+}
+\makeatother
+
+% ---------- 公式上下间距（\AtBeginDocument 保证覆盖类文件设置） ----------
+% 实测偏移：上方比设定值多约 16pt（前一行下伸 + 公式盒上沿），下方多约 4pt。
+% 取上方 -5.4pt、下方 6.7pt，使上下墨迹间隙各约 10.7pt（居中且更紧凑）。
+\AtBeginDocument{%
+  \setlength{\abovedisplayskip}{-3.8pt plus 1pt minus 1pt}%
+  \setlength{\belowdisplayskip}{8.3pt plus 1pt minus 1pt}%
+  \setlength{\abovedisplayshortskip}{-3.8pt plus 1pt}%
+  \setlength{\belowdisplayshortskip}{8.3pt plus 1pt minus 1pt}%
+}
+
+% 字体已在文件开头设置

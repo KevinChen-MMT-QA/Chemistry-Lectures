@@ -1,0 +1,244 @@
+% ============================================================
+%  A2-Level Lecture 03：熵
+%  对应教材 Topic 23.3
+% ============================================================
+
+\newpage
+
+\settitle{熵（Entropy）}
+
+\setcounter{section}{0}
+
+% ---- 本文件局部符号（\providecommand：多讲共存不冲突） ----
+\providecommand{\dS}{\ensuremath{\Delta S^{\ominus}}}
+\providecommand{\Sstd}{\ensuremath{S^{\ominus}}}
+
+% ============================================================
+\section{熵的定义（Definition of Entropy）}
+
+\textbf{[定义]} 熵是体系中粒子及其能量的 \fillin[可能排列方式][3cm] 数目的量度，记作 $S$。排列方式越多，体系越 \fillin[无序][1.5cm]，熵值越 \fillin[大][1cm]。
+
+\vspace{-1mm}
+
+\begin{itemize}
+\setlength{\itemsep}{-3pt}
+\item \textbf{单位}： $\mathrm{J\cdot K^{-1}\cdot mol^{-1}}$或者$\mathrm{kJ\cdot K^{-1}\cdot mol^{-1}}$，两者在数值上相差 1000 倍。
+\item \textbf{标准熵}： 在 $298\ \mathrm{K}$、$100\ \mathrm{kPa}$ 下 1 mol 纯物质的熵，记作 $\Sstd$。与标准生成焓不同，熵有 \fillin[绝对数值][2cm]（可以从 $0\ \mathrm{K}$ 时的零熵推算），所以 $\Sstd$ 一律为 \fillin[正值][1.5cm]。
+\item \textbf{同一物质，三种状态的熵的熵}： 同一物质 \fillin[气态][1.5cm] 的熵最大，\fillin[液态][1.5cm] 次之，\fillin[固态][1.5cm] 最小——气体分子可以在整个容器内自由移动，排列方式远多于只能在固定位置附近振动的固体；不同物质之间同理，分子越大、结构越复杂，熵值越高。下表展示了常见物质的标准熵数值：（$\mathrm{J\cdot K^{-1}\cdot mol^{-1}}$）
+\end{itemize}
+
+\begin{center}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}}
+\noalign{\hrule height 0.6pt}
+物质 & $\ce{C(s)}$ & $\ce{CaO(s)}$ & $\ce{H2O(s)}$ & $\ce{H2O(l)}$ & $\ce{H2O(g)}$ & $\ce{CO2(g)}$ & $\ce{NH3(g)}$ \\
+\noalign{\hrule height 0.6pt}
+$\Sstd$ & $5.7$ & $39.7$ & $41.0$ & $69.9$ & $188.8$ & $213.6$ & $192.5$ \\
+\noalign{\hrule height 0.6pt}
+\end{tabular}
+\end{center}
+
+\begin{mdframed}
+\textbf{[例1]} 回答下列问题：
+
+（1）为什么气体的熵远大于同种物质的液体与固体？\ansline{6cm}
+
+\vspace{1mm}
+
+（2）判断下列各组物质熵的大小顺序（用 $>$ 连接）：$\ce{H2O(s)}$、$\ce{H2O(l)}$、$\ce{H2O(g)}$。\fillin[$\ce{H2O(g)} > \ce{H2O(l)} > \ce{H2O(s)}$][5cm]
+
+\vspace{1mm}
+
+（3）$25\ ^\circ\mathrm{C}$ 时 $\Sstd(\ce{H2O(g)}) = 188.8\ \mathrm{J\cdot K^{-1}\cdot mol^{-1}}$，$\Sstd(\ce{H2O(l)}) = 69.9\ \mathrm{J\cdot K^{-1}\cdot mol^{-1}}$。两者相差多少？这个差值对应哪一种物理过程？\fillin[$118.9\ \mathrm{J\cdot K^{-1}\cdot mol^{-1}}$，对应汽化][5cm]
+
+\begin{ansbox}
+（1）气体分子可以在整个容器内自由平动，位置与能量的排列方式远多于只能在固定位置附近振动的固体、以及只能相对滑动的液体，因此同种物质气态的熵最大。
+\end{ansbox}
+\end{mdframed}
+
+% ============================================================
+\section{熵变符号的判断（Predicting the Sign of $\Delta S$）}
+
+\textbf{[判断原则]} 先比较始态与终态谁的 \fillin[无序度][2cm] 更大：终态更无序，则 $\dS > 0$；终态更有序，则 $\dS < 0$。以下是四种常见情形：
+
+\vspace{-2mm}
+
+\begin{itemize}
+\setlength{\itemsep}{-3pt}
+\item \textbf{状态变化}：固 $\to$ 液 $\to$ 气，熵 \fillin[增大][1.5cm]；反之 \fillin[减小][1.5cm]。
+\item \textbf{升温}：温度升高，分子运动更剧烈、能量分布更分散，熵 \fillin[增大][1.5cm]。
+\item \textbf{溶解}：离子由规则排列的晶体进入溶液，熵一般 \fillin[增大][1.5cm]（水合作用会使部分水分子变有序，故增幅往往不大）。
+\item \textbf{气体分子数变化}：反应前后气态物质的物质的量增加，熵 \fillin[增大][1.5cm]；减少则熵 \fillin[减小][1.5cm]。这一条判据最可靠，因为气体的熵远大于液体与固体，常能主导熵变的符号。
+\end{itemize}
+
+\vspace{1mm}
+
+\textbf{[熵随温度的变化]} 把某物质从低温加热到高温，其熵-温度曲线如下：
+
+\vspace{1mm}
+
+\begin{center}
+\begin{tikzpicture}[font=\footnotesize, x=1cm, y=0.42cm]
+  % 坐标轴
+  \draw[->,thick] (0,0) -- (8.8,0) node[right] {$T$};
+  \draw[->,thick] (0,0) -- (0,7.8) node[above] {$S$};
+
+  % 固体段
+  \draw[very thick] (0.4,0.6) -- (3.2,2.1);
+  % 熔化跃变
+  \draw[very thick] (3.2,2.1) -- (3.2,3.1);
+  % 液体段
+  \draw[very thick] (3.2,3.1) -- (5.4,3.9);
+  % 汽化跃变
+  \draw[very thick] (5.4,3.9) -- (5.4,6.3);
+  % 气体段
+  \draw[very thick] (5.4,6.3) -- (8.2,7.4);
+
+  % 标注
+  \node[above] at (1.6,1.5) {固体};
+  \node[above] at (4.1,3.6) {液体};
+  \node[above] at (6.9,7.0) {气体};
+  \node[right] at (3.3,2.6) {熔化};
+  \node[right] at (5.5,5.1) {汽化};
+  \node[below] at (3.2,0) {$T_m$};
+  \node[below] at (5.4,0) {$T_b$};
+\end{tikzpicture}
+\end{center}
+
+\begin{itemize}
+\setlength{\itemsep}{-3pt}
+\item 斜线段表示同一相内升温，熵 \fillin[缓慢增大][2cm]（斜率即 $C_p/T$）。
+\item 竖直跃变对应 \fillin[相变][1.5cm]：熔化、汽化期间，使熵突然增大，温度却 \fillin[不变][1.5cm]。
+\end{itemize}
+
+\begin{mdframed}
+\textbf{[例2]} 判断下列过程的熵变符号，并说明理由：
+
+\vspace{1mm}
+
+（1）$\ce{2H2O2(l) -> 2H2O(l) + O2(g)}$ \ansline{6cm}
+
+\vspace{1mm}
+
+（2）$\ce{Ca(s) + F2(g) -> CaF2(s)}$ \ansline{6cm}
+
+\vspace{1mm}
+
+（3）$\ce{NaCl(s) -> Na+(aq) + Cl-(aq)}$ \ansline{6cm}
+
+\vspace{1mm}
+
+（4）$\ce{H2O(l) -> H2O(s)}$ \ansline{6cm}
+
+\vspace{1mm}
+
+（5）$\ce{N2(g) + 3H2(g) -> 2NH3(g)}$ \ansline{6cm}
+
+\vspace{1mm}
+
+（6）$\ce{CaCO3(s) -> CaO(s) + CO2(g)}$ \ansline{6cm}
+
+\begin{ansbox}
+（1）$\dS > 0$。由液体生成气体，气体分子数增加，无序度增大。
+
+（2）$\dS < 0$。气体被消耗、生成固体，粒子由自由运动变为固定排列。
+
+（3）$\dS > 0$。离子由规则排列的晶体进入溶液，虽有一部分水分子被水合作用束缚，总体仍更无序。
+
+（4）$\dS < 0$。液体变为固体，分子运动受限。
+
+（5）$\dS < 0$。气体分子数由 4 减为 2，而气体的熵远大于液体与固体。
+
+（6）$\dS > 0$。固体分解产生气体，气体分子数增加。
+\end{ansbox}
+\end{mdframed}
+
+% ============================================================
+\section{熵变的计算（Calculating $\Delta S$）}
+
+\textbf{[计算公式]} 标准熵变等于产物的标准熵之和减去反应物的标准熵之和：
+
+$$\dS = \sum \Sstd(\mathrm{P}) - \sum \Sstd(\mathrm{R})$$
+
+（其中 $\mathrm{P}$ 代表产物，$\mathrm{R}$ 代表反应物）
+
+\begin{itemize}
+\setlength{\itemsep}{-3pt}
+\item \textbf{系数要与方程式一致}：方程式中各物质的化学计量数要作为 \fillin[系数][1.5cm] 乘在相应物质的标准熵之前，与标准生成焓的算法完全相同。
+\item \textbf{单位陷阱}：熵变的单位是 $\mathrm{J\cdot K^{-1}\cdot mol^{-1}}$，而焓变是 $\mathrm{kJ\cdot mol^{-1}}$。代入 $\Delta G = \Delta H - T\Delta S$ 之前，必须把 $\dS$ \fillin[除以 1000][2cm] 换成 $\mathrm{kJ\cdot K^{-1}\cdot mol^{-1}}$。
+\end{itemize}
+
+\vspace{1mm}
+
+\begin{mdframed}
+\textbf{[例3]} 已知（单位 $\mathrm{J\cdot K^{-1}\cdot mol^{-1}}$）：$\Sstd(\ce{AgCl(s)}) = 96.2$，$\Sstd(\ce{Ag+}) = 72.7$，$\Sstd(\ce{Cl-}) = 56.5$。计算 $\ce{AgCl(s) -> Ag+(aq) + Cl-(aq)}$ 的熵变，并说明符号与定性判断是否一致。
+
+\ansspace{2cm}
+
+\begin{ansbox}
+$\dS = (72.7 + 56.5) - 96.2 = +33.0\ \mathrm{J\cdot K^{-1}\cdot mol^{-1}}$
+
+熵变为正，与“晶体溶解后离子更无序”的定性判断一致。
+\end{ansbox}
+
+\noindent \textbf{[例4]} 已知（单位 $\mathrm{J\cdot K^{-1}\cdot mol^{-1}}$）：$\Sstd(\ce{CaCO3}) = 92.9$，$\Sstd(\ce{CaO}) = 39.7$，$\Sstd(\ce{CO2}) = 213.6$。
+
+\vspace{1mm}
+
+（1）计算 $\ce{CaCO3(s) -> CaO(s) + CO2(g)}$ 的熵变。\fillin[$+160.4\ \mathrm{J\cdot K^{-1}\cdot mol^{-1}}$][6cm]
+
+\vspace{1mm}
+
+（2）该反应在高温下才能自发进行。请据此判断其焓变的正负，并说明理由。\ansline{4.5cm}
+
+\begin{ansbox}
+（2）$\Delta H^{\ominus} > 0$（吸热）。该反应 $\dS > 0$，随温度升高 $-T\dS$ 越来越负，$\Delta G^{\ominus} = \Delta H^{\ominus} - T\dS$ 才可能小于零；若 $\Delta H^{\ominus} < 0$，则任何温度下 $\Delta G^{\ominus}$ 都为负，不存在“只有高温才自发”。
+\end{ansbox}
+\end{mdframed}
+
+\begin{mdframed}
+\textbf{[例5]} 已知（单位 $\mathrm{J\cdot K^{-1}\cdot mol^{-1}}$）：$\Sstd(\ce{N2}) = 191.6$，$\Sstd(\ce{H2}) = 130.7$，$\Sstd(\ce{NH3}) = 192.5$。
+
+\vspace{1mm}
+
+（1）计算 $\ce{N2(g) + 3H2(g) -> 2NH3(g)}$ 的熵变（注意系数）。\fillin[$-198.7\ \mathrm{J\cdot K^{-1}\cdot mol^{-1}}$][6cm]
+
+\vspace{1mm}
+
+（2）从气体分子数变化的角度解释熵变为负的原因。\ansline{6cm}
+
+\begin{ansbox}
+（2）反应前后气体分子数由 4 减为 2。气体的熵远大于液体与固体，气体分子数减少意味着粒子可占据的微观状态数减少，无序度下降，故 $\dS < 0$。
+\end{ansbox}
+\end{mdframed}
+
+
+
+% ============================================================
+\section*{本讲小结：定义与符号}
+
+\vspace{1mm}
+
+\begin{center}
+\renewcommand{\arraystretch}{1.3}
+\begin{tabular}{!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}>{\centering\arraybackslash}m{0.40\textwidth}!{\vrule width 0.6pt}c!{\vrule width 0.6pt}}
+\noalign{\hrule height 0.6pt}
+\makecell{名称} & \makecell{符号} & \makecell{含义} & \makecell{符号正负} \\
+\noalign{\hrule height 0.6pt}
+熵 & $S$ & 体系无序度的量度（排列方式数）\newline{\small A measure of the disorder of a system; the greater the number of ways of arranging the particles and their energy, the greater the entropy.} & 恒为 $+$ \\
+\noalign{\hrule height 0.6pt}
+标准熵 & $\Sstd$ & 标准状态下 1 mol 纯物质的熵（绝对值）\newline{\small The entropy of 1 mol of a pure substance under standard conditions of $298\ \mathrm{K}$ and $100\ \mathrm{kPa}$.} & 恒为 $+$ \\
+\noalign{\hrule height 0.6pt}
+标准熵变 & $\dS$ & 产物标准熵之和减反应物标准熵之和 & 视反应而定 \\
+\noalign{\hrule height 0.6pt}
+\end{tabular}
+\end{center}
+
+\section*{课后作业}
+
+% 旧版作业与答案已移至 exercises/，暂时置空，待习题重新编排
+\input{exercises/lecture03_ex}
+
+\input{exercises/answers/lecture03_ans}
+
+\input{appendix/lecture03_app}

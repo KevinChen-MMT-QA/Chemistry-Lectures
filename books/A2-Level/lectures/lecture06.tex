@@ -1,0 +1,354 @@
+% ============================================================
+%  A2-Level Lecture 06：电解的定量计算
+%  对应教材 Topic 24.1.2–24.1.4
+% ============================================================
+
+\newpage
+
+\settitle{电解的定量计算（Quantitative Electrolysis）}
+
+\setcounter{section}{0}
+
+% ============================================================
+\section{电量与电子的物质的量（Quantity of Charge and Moles of Electrons）}
+
+\textbf{[电流与电量]} 电流 $I$ 是单位时间内通过导体横截面的电量，通电 $t$ 秒通过的电量为
+
+$$Q = It$$
+
+其中 $I$ 的单位是 \fillin[$\mathrm{A}$][1.5cm]，$t$ 的单位必须是 \fillin[$\mathrm{s}$][1.5cm]，$Q$ 的单位是 \fillin[$\mathrm{C}$][1.5cm]。若题目给出的是分钟，须先乘 60 换算成秒。
+
+\textbf{[法拉第常数]} 1 mol 电子所带的电量称为 \fillin[法拉第常数][2.5cm]，记作 $F$：
+
+$$F = Le \approx 96500\ \mathrm{C\cdot mol^{-1}}$$
+
+其中 $L$ 为阿伏加德罗常数，$e \approx 1.60\times10^{-19}\ \mathrm{C}$ 为一个电子所带的电量。因此通过 $Q$ 库仑电量时，转移电子的物质的量为
+
+$$n(\ce{e^-}) = \frac{Q}{F} = \frac{It}{96500}$$
+
+\textbf{[“1 法拉第”的说法]} 通过 $1\ \mathrm{F}$ 的电量即通过 $96500\ \mathrm{C}$，相当于转移 $1\ \mathrm{mol}$ 电子。析出 $1\ \mathrm{mol}$ 二价金属需要 $2\ \mathrm{F}$，析出 $1\ \mathrm{mol}$ 一价金属只需 $1\ \mathrm{F}$。
+
+\vspace{1mm}
+
+\begin{mdframed}
+\textbf{[例1]} 以 $2.00\ \mathrm{A}$ 的电流电解某溶液，通电 $10.0\ \mathrm{min}$。
+
+\vspace{1mm}
+
+（1）通过的电量为 \fillin[][2.5cm] $\mathrm{C}$。
+
+\vspace{1mm}
+
+（2）转移电子的物质的量为 \fillin[][3cm] $\mathrm{mol}$（保留 3 位有效数字）。
+
+\vspace{1mm}
+
+（3）这些电子相当于 \fillin[][2cm] 法拉第的电量。
+\end{mdframed}
+
+% ============================================================
+\section{电极反应中的电子计量（Electron Accounting in Half-equations）}
+
+\textbf{[从半反应读电子数]} 定量计算的第一步永远是写出\textbf{目标电极}的半反应，读出“生成 1 mol 产物需要（或放出）多少摩尔电子”。这个数字记作 $z$，它就是该物质的 \fillin[电荷数（价态变化数）][4cm]。
+
+\vspace{1mm}
+
+\begin{center}
+\renewcommand{\arraystretch}{1.35}
+\begin{tabular}{!{\vrule width 0.6pt}p{0.40\textwidth}!{\vrule width 0.6pt}c!{\vrule width 0.6pt}p{0.34\textwidth}!{\vrule width 0.6pt}}
+\noalign{\hrule height 0.6pt}
+\makecell{电极反应} & \makecell{$z$} & \makecell{1 F 电量可得} \\
+\noalign{\hrule height 0.6pt}
+$\ce{Ag+ + e^- -> Ag}$ & 1 & $1\ \mathrm{mol}$ $\ce{Ag}$ \\
+\noalign{\hrule height 0.6pt}
+$\ce{Cu^{2+} + 2e^- -> Cu}$ & 2 & $0.5\ \mathrm{mol}$ $\ce{Cu}$ \\
+\noalign{\hrule height 0.6pt}
+$\ce{Al^{3+} + 3e^- -> Al}$ & 3 & $1/3\ \mathrm{mol}$ $\ce{Al}$ \\
+\noalign{\hrule height 0.6pt}
+$\ce{2H+ + 2e^- -> H2}$ & 2 & $0.5\ \mathrm{mol}$ $\ce{H2}$ \\
+\noalign{\hrule height 0.6pt}
+$\ce{2Cl^- -> Cl2 + 2e^-}$ & 2 & $0.5\ \mathrm{mol}$ $\ce{Cl2}$ \\
+\noalign{\hrule height 0.6pt}
+$\ce{4OH^- -> O2 + 2H2O + 4e^-}$ & 4 & $0.25\ \mathrm{mol}$ $\ce{O2}$ \\
+\noalign{\hrule height 0.6pt}
+\end{tabular}
+\end{center}
+
+\vspace{1mm}
+
+\textbf{[三条换算关系]} 设电极上生成产物的物质的量为 $n$，则
+
+\vspace{-2mm}
+
+\begin{itemize}
+\setlength{\itemsep}{-3pt}
+\item 电子：$n(\ce{e^-}) = z\,n$。
+\item 电量：$Q = z\,n\,F$；已知电量时 $n = \dfrac{Q}{zF}$。
+\item 质量与气体体积：先由上式求 $n$，再用 $m = nM$ 或 $V = nV_{\mathrm{m}}$ 换算。
+\end{itemize}
+
+\vspace{1mm}
+
+\textbf{[气体摩尔体积]} 室温常压（r.t.p.，$25\ ^\circ\mathrm{C}$、$1\ \mathrm{atm}$）下 $V_{\mathrm{m}} = 24.0\ \mathrm{dm^3\cdot mol^{-1}}$；标准状况（s.t.p.，$0\ ^\circ\mathrm{C}$、$1\ \mathrm{atm}$）下 $V_{\mathrm{m}} = 22.4\ \mathrm{dm^3\cdot mol^{-1}}$。题目未指明时按 r.t.p. 取 24.0，两种数值不可混用。
+
+\vspace{1mm}
+
+\begin{mdframed}
+\textbf{[例2]} 电解熔融 $\ce{Al2O3}$，电路中通过 $0.30\ \mathrm{mol}$ 电子。
+
+\vspace{1mm}
+
+（1）阴极析出铝 \fillin[][2cm] $\mathrm{mol}$，质量为 \fillin[][2cm] $\mathrm{g}$（$A_{\mathrm{r}}(\ce{Al}) = 27$）。
+
+\vspace{1mm}
+
+（2）阳极生成氧气 \fillin[][2.5cm] $\mathrm{mol}$。
+
+\vspace{1mm}
+
+（3）通过的电量为 \fillin[][3cm] $\mathrm{C}$。
+\end{mdframed}
+
+\begin{mdframed}
+\textbf{[例3]} 用两支铂电极电解稀硫酸，通过的电流为 $3.00\ \mathrm{A}$，通电 $20.0\ \mathrm{min}$。
+
+\vspace{1mm}
+
+（1）写出阴极反应式，并求生成 $1\ \mathrm{mol}$ $\ce{H2}$ 所需电子数：\fillin[][6cm]
+
+\vspace{1mm}
+
+（2）计算阴极生成 $\ce{H2}$ 的物质的量：\fillin[][4cm]
+
+\vspace{1mm}
+
+（3）阳极生成 $\ce{O2}$ 的物质的量为 \fillin[][2.5cm] $\mathrm{mol}$，在 r.t.p. 下体积为 \fillin[][2.5cm] $\mathrm{dm^3}$。
+\end{mdframed}
+
+% ============================================================
+\section{四类定量计算（Four Types of Calculations）}
+
+\textbf{[第一类：析出金属的质量]} 由 $Q = It$ 求电量，再由 $n(\ce{e^-}) = Q/F$ 与半反应求金属的物质的量，最后乘摩尔质量：
+
+$$m = \frac{It}{zF}\,M$$
+
+\textbf{[第二类：气体的体积]} 气体产物先把电量换算成物质的量，再乘摩尔体积。注意阴极与阳极的气体不同，$z$ 也不同（$\ce{H2}$ 为 2，$\ce{O2}$ 为 4）。
+
+\textbf{[第三类：溶液的 pH 与浓度]} 电解不消耗 $\ce{H+}$、$\ce{OH^-}$ 的体系（如 $\ce{Na2SO4}$、$\ce{H2SO4}$ 溶液）只是电解水，pH 变化很小；电解 $\ce{NaCl}$ 溶液时阴极生成 $\ce{OH^-}$，电解 $\ce{CuSO4}$ 溶液时阳极生成 $\ce{H+}$，须先算出生成量，再除以溶液体积。
+
+\textbf{[第四类：串联电解池]} 多个电解池串联时，各池通过的 \fillin[电量][1.5cm] 相同，因而各电极上转移的 \fillin[电子物质的量][3cm] 相同。这是串联计算的唯一桥梁，不必逐池重复算电量。
+
+\vspace{1mm}
+
+\begin{mdframed}
+\textbf{[例4]}（教材原题）用 $0.50\ \mathrm{A}$ 的电流电解浓硫酸 $30.0\ \mathrm{min}$，计算 r.t.p. 下阳极生成氧气的体积。
+
+\vspace{1mm}
+
+（$F = 96500\ \mathrm{C\cdot mol^{-1}}$，$V_{\mathrm{m}} = 24.0\ \mathrm{dm^3\cdot mol^{-1}}$）
+
+\vspace{1mm}
+
+（1）写出阳极反应式，并求生成 $1\ \mathrm{mol}$ $\ce{O2}$ 所需电量：\fillin[][6cm]
+
+\vspace{1mm}
+
+（2）计算通电过程中通过的电量：\fillin[][5cm]
+
+\vspace{1mm}
+
+（3）计算氧气的体积：\fillin[][5cm]
+\end{mdframed}
+
+\newpage
+
+\begin{mdframed}
+\textbf{[例5]}（教材原题）$1.80\ \mathrm{A}$ 的电流通过硝酸银溶液 $45.0\ \mathrm{min}$，计算阴极析出银的质量。
+
+\vspace{1mm}
+
+（$A_{\mathrm{r}}(\ce{Ag}) = 108$，$F = 96500\ \mathrm{C\cdot mol^{-1}}$）
+
+\vspace{4cm}
+\end{mdframed}
+
+\begin{mdframed}
+\textbf{[例6]} 把盛有 $\ce{CuSO4}$ 溶液与 $\ce{NaCl}$ 溶液的两个电解池串联，通电一段时间后，铜电极上析出 $0.635\ \mathrm{g}$ 铜。
+
+\vspace{1mm}
+
+（$A_{\mathrm{r}}(\ce{Cu}) = 63.5$）
+
+\vspace{1mm}
+
+（1）电路中转移电子 \fillin[][2.5cm] $\mathrm{mol}$。
+
+\vspace{1mm}
+
+（2）另一池阳极生成 $\ce{Cl2}$ \fillin[][2.5cm] $\mathrm{mol}$，r.t.p. 下体积为 \fillin[][2.5cm] $\mathrm{dm^3}$。
+
+\vspace{1mm}
+
+（3）若 $\ce{NaCl}$ 溶液的体积为 $500\ \mathrm{cm^3}$，忽略体积变化，电解后溶液的 pH 约为 \fillin[][2cm]。
+\end{mdframed}
+
+\begin{mdframed}
+\textbf{[例7]} 用惰性电极电解 $500\ \mathrm{cm^3}$ $\ce{NaCl}$ 溶液，电流为 $1.00\ \mathrm{A}$，通电 $965\ \mathrm{s}$。
+
+\vspace{1mm}
+
+（1）转移电子的物质的量：\fillin[][4cm]
+
+\vspace{1mm}
+
+（2）阴极生成的 $\ce{OH^-}$ 的物质的量为 \fillin[][2.5cm] $\mathrm{mol}$，溶液中 $c(\ce{OH^-}) = $ \fillin[][3cm] $\mathrm{mol\cdot dm^{-3}}$。
+
+\vspace{1mm}
+
+（3）溶液的 pH = \fillin[][2cm]，阳极产物的检验方法是 \fillin[][6cm]。
+\end{mdframed}
+
+% ============================================================
+\section{阿伏加德罗常数的测定（Determination of the Avogadro Constant）}
+
+\textbf{[测定思路]} 由定义
+
+$$L = \frac{\text{1 mol 电子所带的电量}}{\text{一个电子所带的电量}} = \frac{F}{e}$$
+
+只要用电解实验测出 $F$，再除以已知的 $e = 1.60\times10^{-19}\ \mathrm{C}$，即可得到 $L$。
+
+\textbf{[铜库仑计]} 实验装置如下：以铜片为两极电解 $\ce{CuSO4}$ 溶液，串联电流表与可变电阻，通电一段时间后称量阴极的增重。
+
+\vspace{1mm}
+
+\begin{center}
+\begin{tikzpicture}[font=\footnotesize, x=1cm, y=1cm]
+  % 烧杯与溶液
+  \draw[thick] (1.2,2.6) -- (1.2,0.3) -- (6.4,0.3) -- (6.4,2.6);
+  \fill[cyan!8] (1.25,0.35) rectangle (6.35,2.05);
+  \node[anchor=east] at (4.85,1.7) {$\ce{CuSO4}$ 溶液};
+  % 铜电极
+  \fill[orange!45] (2.2,0.6) rectangle (2.5,2.9);
+  \fill[orange!45] (5.0,0.6) rectangle (5.3,2.9);
+  \node[below] at (2.35,0.25) {阴极（铜片）};
+  \node[below] at (5.15,0.25) {阳极（铜片）};
+  % 导线
+  \draw[thick] (2.35,2.9) -- (2.35,3.9) -- (2.95,3.9);
+  \draw[thick] (3.45,3.9) -- (4.45,3.9);
+  \draw[thick] (4.75,3.9) -- (5.15,3.9) -- (5.15,2.9);
+  % 电流表
+  \draw[thick] (3.2,3.9) circle (0.25);
+  \node at (3.2,3.9) {A};
+  % 电源（左短右长，左负右正）
+  \draw[thick] (4.45,3.65) -- (4.45,4.15);
+  \draw[thick] (4.75,3.75) -- (4.75,4.05);
+  \node[above] at (4.35,4.15) {$-$};
+  \node[above] at (4.85,4.15) {$+$};
+  \node[above] at (4.6,4.45) {直流电源};
+\end{tikzpicture}
+\end{center}
+
+\vspace{1mm}
+
+\textbf{[实验步骤]} \textcircled{1} 取下阴极铜片，洗净、干燥后称量质量 $m_1$；\textcircled{2} 装回电解池，接通电路，同时计时，记录电流 $I$ 与通电时间 $t$；\textcircled{3} 断电后取出阴极，洗净、干燥，再称量质量 $m_2$；\textcircled{4} 由增重 $\Delta m = m_2 - m_1$ 计算。
+
+\textbf{[数据处理]} 五步依次为：
+
+\vspace{-2mm}
+
+\begin{itemize}
+\setlength{\itemsep}{-3pt}
+\item 阴极增重 $\Delta m$，则析出铜的物质的量 $n(\ce{Cu}) = \Delta m / 63.5$。
+\item 由 $\ce{Cu^{2+} + 2e^- -> Cu}$ 得 $n(\ce{e^-}) = 2n(\ce{Cu})$。
+\item 通过的电量 $Q = It$。
+\item 法拉第常数 $F = Q / n(\ce{e^-})$。
+\item 阿伏加德罗常数 $L = F / e$。
+\end{itemize}
+
+\vspace{1mm}
+
+\textbf{[为什么选铜]} 铜库仑计的阴极上只有 $\ce{Cu^{2+}}$ 得电子，不会像水溶液电解那样析出 \fillin[氢气][1.5cm] 带来副反应；铜层致密、附着牢固，称量前后的增重可靠。
+
+\vspace{1mm}
+
+\begin{mdframed}
+\textbf{[例8]} 某同学用铜库仑计测 $L$：电流恒为 $1.00\ \mathrm{A}$，通电 $965\ \mathrm{s}$，阴极增重 $0.3175\ \mathrm{g}$。
+
+\vspace{1mm}
+
+（$A_{\mathrm{r}}(\ce{Cu}) = 63.5$，$e = 1.60\times10^{-19}\ \mathrm{C}$）
+
+\vspace{1mm}
+
+（1）析出铜的物质的量为 \fillin[][3cm] $\mathrm{mol}$，转移电子 \fillin[][3cm] $\mathrm{mol}$。
+
+\vspace{1mm}
+
+（2）通过的电量为 \fillin[][2.5cm] $\mathrm{C}$，测得 $F = $ \fillin[][3.5cm] $\mathrm{C\cdot mol^{-1}}$。
+
+\vspace{1mm}
+
+（3）由此算得 $L = $ \fillin[][4cm] $\mathrm{mol^{-1}}$（保留 3 位有效数字）。
+\end{mdframed}
+
+\begin{mdframed}
+\textbf{[例9]} 仍用上题的装置与数据，讨论下列情况对测定结果的影响（填“偏大”“偏小”或“无影响”）：
+
+（1）通电过程中电流逐渐减小，而计算时仍用初始电流值：\fillin[][2cm]
+
+（2）取出阴极后未充分干燥就称量：\fillin[][2cm]
+
+（3）电解过程中部分铜层脱落：\fillin[][2cm]
+\end{mdframed}
+
+\vspace{1mm}
+
+\textbf{[易错点提示]}
+
+\vspace{-2mm}
+
+\begin{itemize}
+\setlength{\itemsep}{-3pt}
+\item 时间忘乘 60：$30.0\ \mathrm{min}$ 必须写成 $1800\ \mathrm{s}$，否则电量只有正确值的 $1/60$。
+\item 把 $z$ 当作离子的电荷数却用错对象：$\ce{O2}$ 的 $z$ 是 \fillin[4][1cm]，不是 2；$\ce{H2}$ 的 $z$ 是 2，不是 1。
+\item 用 $22.4$ 与 $24.0$ 混算：r.t.p. 取 \fillin[24.0][1.5cm] $\mathrm{dm^3\cdot mol^{-1}}$，s.t.p. 取 22.4。
+\item 串联时逐池重算电量：各池电量相同，只需算一次，再用电子守恒分配。
+\item 把 $F$ 与 $L$ 混淆：$F$ 是 1 mol 电子的电量（$\mathrm{C\cdot mol^{-1}}$），$L$ 是 1 mol 微粒的个数（$\mathrm{mol^{-1}}$）。
+\end{itemize}
+
+% ============================================================
+\section*{本讲小结：计算的主线}
+
+\vspace{1mm}
+
+\begin{center}
+\renewcommand{\arraystretch}{1.3}
+\begin{tabular}{!{\vrule width 0.6pt}p{0.20\textwidth}!{\vrule width 0.6pt}p{0.34\textwidth}!{\vrule width 0.6pt}p{0.36\textwidth}!{\vrule width 0.6pt}}
+\noalign{\hrule height 0.6pt}
+\makecell{步骤} & \makecell{公式} & \makecell{说明} \\
+\noalign{\hrule height 0.6pt}
+电量 & $Q = It$ & $t$ 以秒计 \\
+\noalign{\hrule height 0.6pt}
+电子 & $n(\ce{e^-}) = Q/F$ & $F = 96500\ \mathrm{C\cdot mol^{-1}}$ \\
+\noalign{\hrule height 0.6pt}
+产物 & $n = Q/(zF)$ & $z$ 由半反应读出 \\
+\noalign{\hrule height 0.6pt}
+质量/体积 & $m = nM$，$V = nV_{\mathrm{m}}$ & r.t.p. 取 $24.0$ \\
+\noalign{\hrule height 0.6pt}
+串联 & 各池 $n(\ce{e^-})$ 相同 & 电量相同，电子守恒 \\
+\noalign{\hrule height 0.6pt}
+测 $L$ & $L = F/e = Q/(n(\ce{e^-})e)$ & 铜库仑计称重法 \\
+\noalign{\hrule height 0.6pt}
+\end{tabular}
+\end{center}
+
+\vspace{6mm}
+
+\section*{课后作业}
+
+% 旧版作业与答案已移至 exercises/，暂时置空，待习题重新编排
+\input{exercises/lecture06_ex}
+
+\input{exercises/answers/lecture06_ans}
+
+\input{appendix/lecture06_app}
