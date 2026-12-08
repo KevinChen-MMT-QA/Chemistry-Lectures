@@ -5,7 +5,7 @@
 
 \newpage
 
-\settitle{吉布斯自由能与反应自发性（Gibbs Free Energy and Feasibility）}
+\settitle{吉布斯自由能（Gibbs Free Energy）}
 
 \setcounter{section}{0}
 
@@ -15,75 +15,39 @@
 \providecommand{\dH}{\ensuremath{\Delta H^{\ominus}}}
 
 % ============================================================
-\section{反应自发性的判据（Criteria for Spontaneous Change）}
+\section{吉布斯自由能与反应自发性（Gibbs Free Energy and Feasibility of Reactions）}
 
-\textbf{[自发过程]} 在一定条件下不需要外界做功就能自动进行的过程，称为 \fillin[自发过程][2cm]。长期以来，人们想用两个简单判据来判断反应能否自发。
-
-\textbf{[焓判据]} 大多数自发反应都是放热的，于是把 $\Delta H < 0$ 当作自发判据：体系能量降低，趋于 \fillin[稳定][1.5cm]。但反例不少：
+\textbf{[反应自发性的经验判据]} 判断一个化学反应是否自发进行，有两条经验规律：
 
 \vspace{-2mm}
 
 \begin{itemize}
 \setlength{\itemsep}{-3pt}
-\item 冰在室温下自发熔化、$\ce{NH4NO3}$ 溶于水使温度明显下降——这两个过程都 \fillin[吸热][1.5cm]（$\Delta H > 0$），却都能自发进行。
-\item 常温下 $\ce{H2}$ 与 $\ce{O2}$ 的混合气体放热趋势极大，却几乎不反应——能否进行还取决于 \fillin[活化能][1.5cm]，与放热多少无关。
+\item \textbf{焓判据}：大多数自发反应都是放热的，体系能量降低，趋于 \fillin[稳定][1.5cm]。化学家曾经将 $\Delta H < 0$ 当作自发判据。但存在反例：冰在室温下自发熔化、$\ce{NH4NO3}$ 溶于水使温度明显下降——这两个过程都 \fillin[吸热][1.5cm]（$\Delta H > 0$），却都能自发进行。
+\item \textbf{熵判据}：另一类自发过程总伴随无序度增大，化学家又提出 $\Delta S > 0$ 的判据。但它同样不是充分条件，例如碳酸钙在高温下会自发分解，$\ce{CaCO3(s) -> CaO(s) + CO2(g)}$ 的 $\Delta S > 0$，但常温下并不分解。
 \end{itemize}
 
-\textbf{[熵判据]} 另一类自发过程总伴随无序度增大，于是又提出 $\Delta S > 0$ 的判据。它同样不是充分条件：
+焓判据和熵判据都存在一定的局限性，真正的判据要把二者综合考虑，这正是吉布斯自由能要解决的问题。
 
-\vspace{-2mm}
-
-\begin{itemize}
-\setlength{\itemsep}{-3pt}
-\item $\ce{CaCO3(s) -> CaO(s) + CO2(g)}$ 的 $\Delta S > 0$，但常温下并不分解。
-\item 电解水是 $\Delta S > 0$ 的过程，却必须靠外界 \fillin[做功][1.5cm]（通电）才能进行。
-\end{itemize}
-
-\textbf{[两个判据都不完备]} 放热不一定自发，熵增也不一定自发，单看任何一个都会得出错误结论。真正的判据要把二者 \fillin[综合考虑][2cm]，这正是下一节吉布斯自由能要解决的问题。
-
-% ============================================================
-\section{吉布斯自由能（Gibbs Free Energy）}
-
-\textbf{[定义]} 吉布斯自由能定义为 $G = H - TS$。恒温恒压下，过程能否自发只取决于它的变化量 $\Delta G$；而 $\Delta G$ 恰好把前两讲的两个驱动力——能量降低（$\Delta H < 0$）与无序度增大（$\Delta S > 0$）——写进同一个式子，因此它同时包含了焓判据与熵判据：
+\textbf{[定义]} 吉布斯自由能的计算公式为：
 
 $$\Delta G = \Delta H - T\Delta S$$
 
-\textbf{[各项含义]} $\Delta H$ 的单位是 $\mathrm{kJ\cdot mol^{-1}}$，$\Delta S$ 的单位是 \fillin[$\mathrm{J\cdot K^{-1}\cdot mol^{-1}}$][4cm]，$T$ 为 \fillin[热力学温度][2cm]（单位 $\mathrm{K}$）。由于 $\mathrm{J}$ 与 $\mathrm{kJ}$ 相差 1000 倍，代入前须先把 $\Delta S$ 除以 1000，使 $T\Delta S$ 与 $\Delta H$ 同为 $\mathrm{kJ\cdot mol^{-1}}$；$\Delta G$ 的单位也是 $\mathrm{kJ\cdot mol^{-1}}$。
+若$\Delta G < 0$：过程 \fillin[自发（可行）][2cm]；若$\Delta G = 0$：体系处于 \fillin[平衡][1.5cm]；若$\Delta G > 0$：过程 \fillin[不能自发进行][2.5cm]。
 
-\textbf{[自发性判据]}
-
-\vspace{-2mm}
-
-\begin{itemize}
-\setlength{\itemsep}{-3pt}
-\item $\Delta G < 0$：过程 \fillin[自发（可行）][2cm]。
-\item $\Delta G = 0$：体系处于 \fillin[平衡][1.5cm]。
-\item $\Delta G > 0$：过程 \fillin[不能自发进行][2.5cm]。
-\end{itemize}
-
-\vspace{1mm}
-
-\textbf{[可行不等于快]} 这是最容易混淆的一点：$\Delta G < 0$ 只表示过程在热力学上 \fillin[可以发生][2cm]，并不表示它会 \fillin[很快发生][1.5cm]。例如常温下 $\ce{H2}$ 与 $\ce{O2}$ 混合的 $\Delta G$ 远小于零，但若没有催化剂或点火，几十年也不反应——这是 \fillin[动力学][1.5cm] 的问题，与吉布斯自由能无关。
+\textbf{[单位]} $\Delta G$ 的单位是 $\mathrm{kJ\cdot mol^{-1}}$，$\Delta H$ 的单位也是 $\mathrm{kJ\cdot mol^{-1}}$，$\Delta S$ 的单位是 \fillin[$\mathrm{J\cdot K^{-1}\cdot mol^{-1}}$][4cm]，$T$ 的单位是 $\mathrm{K}$。若$\Delta S$ 的单位取 $\mathrm{J\cdot K^{-1}\cdot mol^{-1}}$，由于 $\mathrm{J}$ 与 $\mathrm{kJ}$ 相差 1000 倍，代入前须先把 $\Delta S$ 除以 1000，将单位统一。
 
 \textbf{[标准吉布斯自由能]} 各物质均处于标准状态时的自由能变化，记作 $\dG$。
 
-\vspace{1mm}
-
-\textbf{[三步法]} 第一步算 $\dH$（用标准生成焓），第二步算 $\dS$（用标准熵），第三步把 $\dS$ \fillin[除以 1000][2cm] 化成 $\mathrm{kJ\cdot K^{-1}\cdot mol^{-1}}$，再代入 $\dG = \dH - T\dS$。
-
 \begin{mdframed}
-\textbf{[例1]} 已知 $\ce{MgCO3(s) -> MgO(s) + CO2(g)}$ 的 $\dH = +117.3\ \mathrm{kJ\cdot mol^{-1}}$，$\dS = +175\ \mathrm{J\cdot K^{-1}\cdot mol^{-1}}$。分别计算 $298\ \mathrm{K}$ 与 $1000\ \mathrm{K}$ 下的 $\dG$，并判断反应能否自发进行。
+\textbf{[例1]} 已知 $\ce{MgCO3(s) -> MgO(s) + CO2(g)}$ 的 $\dH = +117.3\ \mathrm{kJ\cdot mol^{-1}}$，$\dS = +175\ \mathrm{J\cdot K^{-1}\cdot mol^{-1}}$。分别计算 $298\ \mathrm{K}$ 与 $1000\ \mathrm{K}$ 下的 $\Delta G$，并判断反应能否自发进行。
 
-\vspace{1mm}
+（1）$298\ \mathrm{K}$：$\dG = $ \fillin[$+65.1$][2.5cm] $\mathrm{kJ\cdot mol^{-1}}$，\fillin[不能][1.5cm] 自发。
 
-\begin{itemize}
-\setlength{\itemsep}{-3pt}
-\item $298\ \mathrm{K}$：$\dG = 117.3 - 298 \times 0.175 = 117.3 - 52.2 = $ \fillin[$+65.1$][2.5cm] $\mathrm{kJ\cdot mol^{-1}}$，\fillin[不能][1.5cm] 自发。
-\item $1000\ \mathrm{K}$：$\dG = 117.3 - 1000 \times 0.175 = 117.3 - 175 = $ \fillin[$-57.7$][2.5cm] $\mathrm{kJ\cdot mol^{-1}}$，\fillin[能][1.5cm] 自发。
-\end{itemize}
+（2）$1000\ \mathrm{K}$：$\Delta G = $ \fillin[$-57.7$][2.5cm] $\mathrm{kJ\cdot mol^{-1}}$，\fillin[能][1.5cm] 自发。
 \end{mdframed}
 
-\textbf{[转变温度]} 令 $\dG = 0$，得
+\textbf{[临界温度]} 令 $\Delta G = 0$，得
 
 $$T = \frac{\dH}{\dS}$$
 
@@ -92,9 +56,11 @@ $$T = \frac{\dH}{\dS}$$
 \vspace{1mm}
 
 \begin{mdframed}
-\textbf{[例2]} 已知（单位同前）：
-{\small $$\ce{Ba(OH)2.8H2O(s) + 2NH4NO3(s) -> Ba(NO3)2(s) + 2NH3(g) + 10H2O(l)}$$}
-$\dH = +109\ \mathrm{kJ\cdot mol^{-1}}$，$\dS = +630\ \mathrm{J\cdot K^{-1}\cdot mol^{-1}}$。
+\textbf{[例2]} 已知：
+
+$$\ce{Ba(OH)2.8H2O(s) + 2NH4NO3(s) -> Ba(NO3)2(s) + 2NH3(g) + 10H2O(l)}$$
+
+\noindent $\dH = +109\ \mathrm{kJ\cdot mol^{-1}}$，$\dS = +630\ \mathrm{J\cdot K^{-1}\cdot mol^{-1}}$。
 
 \vspace{1mm}
 
@@ -111,26 +77,16 @@ $\dH = +109\ \mathrm{kJ\cdot mol^{-1}}$，$\dS = +630\ \mathrm{J\cdot K^{-1}\cdo
 \begin{ansbox}
 （1）$\dG = 109 - 298 \times 0.630 = 109 - 187.7 = -78.7\ \mathrm{kJ\cdot mol^{-1}}$，$\dG < 0$，$298\ \mathrm{K}$ 下能自发进行。
 
-（2）令 $\dG = 0$：$T = \dfrac{\dH}{\dS} = \dfrac{109000}{630} \approx 173\ \mathrm{K}$。温度高于约 $173\ \mathrm{K}$ 时 $\dG < 0$，故能够自发进行的最低温度约为 $173\ \mathrm{K}$。
+（2）令 $\Delta G = 0$：$T = \dfrac{\dH}{\dS} = \dfrac{109000}{630} \approx 173\ \mathrm{K}$。温度高于约 $173\ \mathrm{K}$ 时 $\Delta G < 0$，故能够自发进行的最低温度约为 $173\ \mathrm{K}$。
 
 （3）烧杯会明显变凉。该反应 $\dH = +109\ \mathrm{kJ\cdot mol^{-1}} > 0$，需从环境吸热，周围温度随之下降。
 \end{ansbox}
 \end{mdframed}
 
-\begin{mdframed}
-\textbf{[例3]} 已知 $25\ ^\circ\mathrm{C}$ 时（单位同前）：
-{\small $$\ce{Ba(OH)2(aq) + 2NH4Cl(aq) -> BaCl2(aq) + 2NH3(g) + 2H2O(l)}$$}
-$\dH = +43.2\ \mathrm{kJ\cdot mol^{-1}}$，$\dS = +112\ \mathrm{J\cdot K^{-1}\cdot mol^{-1}}$。计算该温度下的 $\dG$，并判断能否自发进行。\ansline{4cm}
-
-\begin{ansbox}
-$\dG = 43.2 - 298 \times 0.112 = 43.2 - 33.4 = +9.8\ \mathrm{kJ\cdot mol^{-1}}$，$\dG > 0$，故 $25\ ^\circ\mathrm{C}$（$298\ \mathrm{K}$）下该反应不能自发进行。
-\end{ansbox}
-\end{mdframed}
-
 % ============================================================
-\section{温度对可行性的影响（Effect of Temperature on Feasibility）}
+\section{温度对反应自发性的影响（Effect of Temperature on Feasibility）}
 
-\textbf{[符号组合的四种情形]} 由 $\Delta G = \Delta H - T\Delta S$ 可知，$\Delta H$ 与 $\Delta S$ 的符号组合决定了自发性如何随温度变化：
+由 $\Delta G = \Delta H - T\Delta S$ 可知，$\Delta H$ 与 $\Delta S$ 的符号组合决定了自发性如何随温度变化：
 
 \vspace{1mm}
 
@@ -153,16 +109,12 @@ $+$ & $-$ & 任意温度下都不自发 & 常温下石墨转金刚石 \\
 
 \vspace{1mm}
 
-\textbf{[单位要统一]} 表中所有组合都建立在"$\dH$ 与 $T\dS$ 同单位"的前提上。若把 $\dS = 175\ \mathrm{J\cdot K^{-1}\cdot mol^{-1}}$ 直接与 $\dH = 117.3\ \mathrm{kJ\cdot mol^{-1}}$ 相减，会得到错误的结论。
-
-\vspace{1mm}
-
 \textbf{[$\Delta G$ 随温度的变化图]} 以 $T$ 为横坐标、$\Delta G$ 为纵坐标，$\Delta G = \Delta H - T\Delta S$ 是一条直线，其 \fillin[斜率][1.5cm] 等于 $-\Delta S$，纵截距等于 \fillin[$\Delta H$][1.5cm]。
 
-\vspace{1mm}
+\vspace{-2mm}
 
 \begin{center}
-\begin{tikzpicture}[font=\footnotesize, x=1cm, y=0.85cm]
+\begin{tikzpicture}[font=\footnotesize, x=0.9cm, y=0.42cm]
   % 坐标轴
   \draw[->,thick] (0,-2.6) -- (9.2,-2.6) node[right] {$T$};
   \draw[->,thick] (0,-2.6) -- (0,5.0) node[above] {$\Delta G$};
@@ -186,21 +138,16 @@ $+$ & $-$ & 任意温度下都不自发 & 常温下石墨转金刚石 \\
 \end{tikzpicture}
 \end{center}
 
-\vspace{1mm}
-
-\textbf{[如何读图]}
-
-\vspace{-2mm}
+\vspace{-3mm}
 
 \begin{itemize}
 \setlength{\itemsep}{-3pt}
 \item 直线在 $\Delta G = 0$ 基准线 \fillin[下方][1.5cm] 的温度区间内，反应自发。
-\item $\Delta S > 0$ 时斜率为负，直线随温度 \fillin[下降][1.5cm]，故"高温更有利"。
-\item $\Delta S < 0$ 时斜率为正，直线随温度 \fillin[上升][1.5cm]，故"低温更有利"。
-\item 直线与基准线的交点即 \fillin[转变温度][2cm] $T = \Delta H/\Delta S$。
+\item $\Delta S > 0$ 时斜率为负，直线随温度 \fillin[下降][1.5cm]，故"高温更有利"。$\Delta S < 0$ 时斜率为正，直线随温度 \fillin[上升][1.5cm]，故"低温更有利"。
+\item 直线与基准线的交点即 \fillin[临界温度][2cm] $T = \Delta H/\Delta S$。
 \end{itemize}
 
-\vspace{1mm}
+\vspace{-2mm}
 
 \begin{mdframed}
 \textbf{[例4]} 某难溶盐 $\mathrm{MX}$ 溶于水时，$298\ \mathrm{K}$ 下的 $\dG = +25\ \mathrm{kJ\cdot mol^{-1}}$，$\dH = +30\ \mathrm{kJ\cdot mol^{-1}}$。
@@ -216,7 +163,7 @@ $+$ & $-$ & 任意温度下都不自发 & 常温下石墨转金刚石 \\
 \begin{ansbox}
 （1）$\dS = \dfrac{\dH - \dG}{T} = \dfrac{(30 - 25) \times 1000}{298} \approx +16.8\ \mathrm{J\cdot K^{-1}\cdot mol^{-1}}$
 
-（2）溶解度增大。$\dS > 0$，升温使 $T\dS$ 增大，$\dG = \dH - T\dS$ 变得更负，溶解比低温时更有利。
+（2）溶解度增大。$\dS > 0$，升温使 $T\dS$ 增大，$\Delta G = \dH - T\dS$ 变得更负，溶解比低温时更有利。
 \end{ansbox}
 \end{mdframed}
 
@@ -229,31 +176,33 @@ $+$ & $-$ & 任意温度下都不自发 & 常温下石墨转金刚石 \\
 
 \vspace{1mm}
 
-（2）若已知 $\dH = -50\ \mathrm{kJ\cdot mol^{-1}}$，$\dS = -100\ \mathrm{J\cdot K^{-1}\cdot mol^{-1}}$，求转变温度。\ansline{3cm}
+（2）若已知 $\dH = -50\ \mathrm{kJ\cdot mol^{-1}}$，$\dS = -100\ \mathrm{J\cdot K^{-1}\cdot mol^{-1}}$，求临界温度。\ansline{3cm}
 
 \vspace{1mm}
 
 （3）在 $400\ \mathrm{K}$ 时该反应能否自发？计算结果支持你的判断吗？\ansline{6cm}
 
 \begin{ansbox}
-（1）$\dH < 0$，$\dS < 0$。低温时 $|T\dS|$ 很小，焓项占主导，$\dG < 0$ 故自发；升温后 $-T\dS$ 的正贡献增大，$\dG$ 逐渐变正，反应不再自发。若 $\dS > 0$，升温只会使 $\dG$ 更负，不可能出现“高温不自发”。
+（1）$\dH < 0$，$\dS < 0$。低温时 $|T\dS|$ 很小，焓项占主导，$\Delta G < 0$ 故自发；升温后 $-T\dS$ 的正贡献增大，$\Delta G$ 逐渐变正，反应不再自发。若 $\dS > 0$，升温只会使 $\Delta G$ 更负，不可能出现“高温不自发”。
 
 （2）$T = \dfrac{\dH}{\dS} = \dfrac{50000}{100} = 500\ \mathrm{K}$
 
-（3）$400\ \mathrm{K}$ 时 $\dG = -50 - 400 \times (-0.100) = -50 + 40 = -10\ \mathrm{kJ\cdot mol^{-1}} < 0$，能自发，与“低温自发”的判断一致。
+（3）$400\ \mathrm{K}$ 时 $\Delta G = -50 - 400 \times (-0.100) = -50 + 40 = -10\ \mathrm{kJ\cdot mol^{-1}} < 0$，能自发，与“低温自发”的判断一致。
 \end{ansbox}
 \end{mdframed}
+
+\enlargethispage{1cm}
 
 \begin{mdframed}
 \textbf{[例6]} 已知 $\ce{CaCO3(s) -> CaO(s) + CO2(g)}$ 的 $\dH = +178\ \mathrm{kJ\cdot mol^{-1}}$，$\dS = +160.5\ \mathrm{J\cdot K^{-1}\cdot mol^{-1}}$。
 
 \vspace{1mm}
 
-（1）计算转变温度。\ansline{4cm}
+（1）计算临界温度。\ansline{4cm}
 
 \vspace{1mm}
 
-（2）以 $\Delta G$ 为纵坐标、$T$ 为横坐标画出该反应的图像，并在图上标出转变温度。
+（2）以 $\Delta G$ 为纵坐标、$T$ 为横坐标画出该反应的图像，并在图上标出临界温度。
 
 \ansspace{3.5cm}
 
@@ -263,33 +212,18 @@ $+$ & $-$ & 任意温度下都不自发 & 常温下石墨转金刚石 \\
 （2）$\Delta G$ 随 $T$ 线性减小：纵截距为 $+178\ \mathrm{kJ\cdot mol^{-1}}$，斜率为 $-0.1605\ \mathrm{kJ\cdot K^{-1}\cdot mol^{-1}}$，直线与 $\Delta G = 0$ 交于 $1109\ \mathrm{K}$；交点左侧 $\Delta G > 0$（不自发），右侧 $\Delta G < 0$（自发）。
 
 \begin{center}
-\begin{tikzpicture}[font=\footnotesize, x=1cm, y=0.020cm]
+\begin{tikzpicture}[font=\footnotesize, x=0.85cm, y=0.017cm]
   \draw[->,thick] (0,-130) -- (8.4,-130) node[right] {$T/\mathrm{K}$};
   \draw[->,thick] (0,-130) -- (0,215) node[above] {$\Delta G/\mathrm{kJ\,mol^{-1}}$};
   \draw[very thick] (0.15,178) -- (7.6,-99);
   \filldraw (4.44,-130) circle (1.6pt);
   \node[below] at (4.44,-138) {$1109$};
   \node[left] at (0,178) {$+178$};
-  \node[below] at (4.9,-175) {转变温度};
+  \node[below] at (4.9,-175) {临界温度};
 \end{tikzpicture}
 \end{center}
 \end{ansbox}
 \end{mdframed}
-
-\vspace{1mm}
-
-\textbf{[易错点提示]}
-
-\vspace{-2mm}
-
-\begin{itemize}
-\setlength{\itemsep}{-3pt}
-\item 忘记把 $\dS$ 换算成 $\mathrm{kJ}$：直接相减会得到"$\Delta G$ 巨大为正"的错误结论。
-\item 用摄氏度代入 $T$：$T$ 必须是 \fillin[热力学温度][2cm]（$\mathrm{K}$）。
-\item 把 $\Delta G < 0$ 当作"反应一定快"：$\Delta G$ 只判断 \fillin[方向][1.5cm]，速率由活化能决定。
-\item 认为"吸热就不能自发"：只要 $\Delta S > 0$ 且温度足够高，$\Delta H > 0$ 的反应同样可以自发（如碳酸钙分解）。
-\item 转变温度处 $\Delta G = 0$，体系处于 \fillin[平衡][1.5cm]；只有温度越过该值，$\Delta G$ 才改变符号，反应才由非自发转为自发（或相反），不能把转变温度本身说成"反应已经开始"。
-\end{itemize}
 
 % ============================================================
 \section*{本讲小结：判据与公式}
