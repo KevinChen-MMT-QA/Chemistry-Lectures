@@ -140,7 +140,9 @@ latexmk -xelatex -g -outdir=books/G10-Fall/out books/G10-Fall/main.tex
 latexmk -c -outdir=books/G10-Fall/out books/G10-Fall/main.tex
 ```
 
-TeX Live 2026 已全局安装，直接可调用 `xelatex` / `latexmk` / `biber`。
+TeX Live 2026 已安装于 `C:\texlive\2026`。若终端提示找不到 `xelatex` / `latexmk` / `biber`，请重启终端或 IDE 使 PATH 生效（可执行文件在 `C:\texlive\2026\bin\windows`）。
+
+> **注意**：各书 `main.tex` 用 `\input{../../common/preamble.tex}` 引用全局导言区，TeX 以**当前工作目录**为基准解析该相对路径。因此上面的命令必须在**书目录内**执行（或自行给 `latexmk` 加 `-cd` 参数），直接在项目根目录执行会报 `File '../../common/preamble.tex' not found`。
 
 ---
 
@@ -157,6 +159,7 @@ TeX Live 2026 已全局安装，直接可调用 `xelatex` / `latexmk` / `biber`�
 
 ## 变更记录
 
+- **2026-12-08**：搭建本地 TeX Live 2026 环境；`common/preamble.tex` 加两处兼容补丁（解除 exam 与 fancyhdr 的 `\lhead` 等六个页眉页脚命令冲突、tocloft 与 subfigure 的 `lofdepth` / `lotdepth` 冲突）；`books/A2-Level` 首次完整编译通过（85 页，0 错误）
 - **2026-12-03**：新增 `books/A2-Level`（A2 Chemistry 讲义骨架）；新增本地 `textbooks/` 教材资料目录；`scratch/` 与 `textbooks/` 已加入 `.gitignore`
 - **2026-11-30** v1.0 正式搭建完成：
   - 11 本书目录（G10-Pre / G10-Fall / G10-Winter / G10-Spring / G11-Pre / G11-Fall / G11-Winter / G11-Spring / G12-Review1 / G12-Review2 / A-Level）

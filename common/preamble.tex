@@ -27,6 +27,12 @@
 \usepackage{booktabs}
 \usepackage{graphicx}
 \usepackage{geometry}
+
+% fancyhdr 与 exam 争抢 \lhead/\chead/\rhead/\lfoot/\cfoot/\rfoot：
+% exam 在 \documentclass 阶段已 \def 同名命令，fancyhdr 用 \newcommand 定义会直接报错。
+% 本项目页眉页脚全部走 fancyhdr，不使用 exam 的 headandfoot 机制，故先解除占用。
+\let\lhead\relax \let\chead\relax \let\rhead\relax
+\let\lfoot\relax \let\cfoot\relax \let\rfoot\relax
 \usepackage{fancyhdr}
 \usepackage{titlesec}
 \usepackage{titletoc}
@@ -34,6 +40,10 @@
 \usepackage{tocbibind}
 \usepackage{mdframed}
 \usepackage{needspace}
+
+% tocloft 与 subfigure 都定义 lofdepth/lotdepth，subfigure 后加载时 \newcounter 报错。
+% 先解除 tocloft 的定义让 subfigure 定义，两者语义等价（都设为 1）。
+\makeatletter\let\c@lofdepth\relax \let\c@lotdepth\relax\makeatother
 \usepackage{subfigure}
 \usepackage{multirow}
 \usepackage{makecell}
