@@ -1,4 +1,4 @@
-﻿% ============================================================
+% ============================================================
 %  A2-Level Lecture 09：酸碱、共轭酸碱对与 pH 计算
 %  对应教材 Topic 25.1.1–25.1.4
 % ============================================================
@@ -12,7 +12,7 @@
 \setcounter{section}{0}
 
 % ============================================================
-\section{酸碱与共轭酸碱对（Brønsted--Lowry Acids and Bases）}
+\section{共轭酸碱对（Conjugate Acid--Base Pairs）}
 
 \textbf{[质子理论]} 布朗斯特—劳里（Brønsted--Lowry）理论用\textbf{质子}（$\ce{H+}$）的转移来定义酸碱：
 
@@ -32,15 +32,12 @@ $$\ce{NH3 + H2O <=> NH4+ + OH-}$$
 
 在这个反应中，$\ce{NH3}$ 接受质子，是碱；$\ce{H2O}$ 给出质子，是酸。反应后 $\ce{NH4+}$ 是 $\ce{NH3}$ 的共轭酸，$\ce{OH-}$ 是 $\ce{H2O}$ 的共轭碱。把反应反过来看，$\ce{NH4+}$ 给出质子、$\ce{NH3}$ 接受质子，所以 $\ce{NH3}$ 又是 $\ce{NH4+}$ 的共轭碱，$\ce{H2O}$ 又是 $\ce{OH-}$ 的共轭酸。
 
-\textbf{[识别方法]} 判断共轭体只需做加减法：
-
 \vspace{-2mm}
 
 \begin{itemize}
 \setlength{\itemsep}{-3pt}
 \item 给指定物种\textbf{加上一个 $\ce{H+}$}，得到它的共轭酸；
 \item 给指定物种\textbf{减去一个 $\ce{H+}$}，得到它的共轭碱；
-\item 加减一个 $\ce{H+}$ 的同时，电荷数相应改变 \fillin[1][1cm] 个单位。
 \end{itemize}
 
 \vspace{1mm}
@@ -108,24 +105,6 @@ $$\ce{CH3COOH + H2O <=> CH3COO- + H3O+}$$
 （2）写出 $\ce{HPO4^{2-}}$ 在水中作酸时与水的反应式：\fillin[][7cm]
 \end{mdframed}
 
-\begin{mdframed}
-\textbf{[例3]} 判断下列说法是否正确：
-
-（1）$\ce{H2O}$ 只是溶剂，不能作酸或碱。（\quad）
-
-\vspace{1mm}
-
-（2）$\ce{HCO3-}$ 既能作酸又能作碱，因此它有两个共轭体。（\quad）
-
-\vspace{1mm}
-
-（3）强酸的共轭碱一定是很弱的碱。（\quad）
-
-\vspace{1mm}
-
-（4）某酸与其共轭碱的化学式只相差一个氢原子，电荷数相同。（\quad）
-\end{mdframed}
-
 % ============================================================
 \section{酸电离常数 $K_{\mathrm{a}}$ 与 $\mathrm{p}K_{\mathrm{a}}$（The Acid Dissociation Constant）}
 
@@ -138,6 +117,61 @@ $$\ce{HA <=> H+ + A-}$$
 $$K_{\mathrm{a}} = \frac{[\ce{H+}][\ce{A-}]}{[\ce{HA}]}$$
 
 $K_{\mathrm{a}}$ 的单位为 $\mathrm{mol\cdot dm^{-3}}$，习惯上常省略不写。$K_{\mathrm{a}}$ 只随温度改变，与酸的浓度无关。
+
+\textbf{[$\mathrm{p}K_{\mathrm{a}}$]} 许多弱酸的 $K_{\mathrm{a}}$ 很小，书写与比较都不方便，因此定义
+
+$$\mathrm{p}K_{\mathrm{a}} = -\lg K_{\mathrm{a}}$$
+
+$\mathrm{p}K_{\mathrm{a}}$ 与 $\mathrm{pH}$ 一样是纯数，没有单位。$K_{\mathrm{a}}$ 越大，$\mathrm{p}K_{\mathrm{a}}$ 越 \fillin[小][1.5cm]，酸性越强。
+
+$\mathrm{p}K_{\mathrm{a}}$ 每减小 1，$K_{\mathrm{a}}$ 增大 \fillin[10][1.5cm] 倍。
+
+\textbf{[常见酸的 $K_{\mathrm{a}}$ 与 $\mathrm{p}K_{\mathrm{a}}$]} $298\ \mathrm{K}$ 时几种常见弱酸的数值如下表，按酸性由强到弱排列：
+
+\vspace{1mm}
+
+\begin{center}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{!{\vrule width 0.6pt}l!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}}
+\noalign{\hrule height 0.6pt}
+\makecell{酸} & \makecell{$K_{\mathrm{a}}/\mathrm{mol\cdot dm^{-3}}$} & \makecell{$\mathrm{p}K_{\mathrm{a}}$} \\
+\noalign{\hrule height 0.6pt}
+甲酸 $\ce{HCOOH}$ & $1.8\times10^{-4}$ & 3.75 \\
+\noalign{\hrule height 0.6pt}
+苯甲酸 $\ce{C6H5COOH}$ & $6.3\times10^{-5}$ & 4.20 \\
+\noalign{\hrule height 0.6pt}
+乙酸 $\ce{CH3COOH}$ & $1.74\times10^{-5}$ & 4.76 \\
+\noalign{\hrule height 0.6pt}
+碳酸 $\ce{H2CO3}$ & $4.3\times10^{-7}$ & 6.37 \\
+\noalign{\hrule height 0.6pt}
+次氯酸 $\ce{HClO}$ & $2.9\times10^{-8}$ & 7.54 \\
+\noalign{\hrule height 0.6pt}
+氢氰酸 $\ce{HCN}$ & $4.9\times10^{-10}$ & 9.31 \\
+\noalign{\hrule height 0.6pt}
+\end{tabular}
+\end{center}
+
+\vspace{1mm}
+
+$K_{\mathrm{a}}$ 越大、$\mathrm{p}K_{\mathrm{a}}$ 越小，酸性越强。$\ce{HCl}$、$\ce{HNO3}$ 等强酸在水中完全电离，$K_{\mathrm{a}}$ 极大，习惯上不列数值。
+
+\begin{mdframed}
+\textbf{[例3]} $298\ \mathrm{K}$ 时，$0.010\ \mathrm{mol\cdot dm^{-3}}$ 甲酸溶液的 $\mathrm{pH}$ 为 2.90。求甲酸的 $K_{\mathrm{a}}$ 与 $\mathrm{p}K_{\mathrm{a}}$。
+
+\vspace{1mm}
+
+（1）$[\ce{H+}] = $ \fillin[][3cm] $\mathrm{mol\cdot dm^{-3}}$。
+
+\vspace{1mm}
+
+（2）写出 $K_{\mathrm{a}}$ 的表达式并计算：
+
+\vspace{2cm}
+
+（3）$\mathrm{p}K_{\mathrm{a}} = $ \fillin[][2cm]。
+\end{mdframed}
+
+\newpage
 
 \textbf{[两个近似假设]} 由于弱酸的电离程度很小，计算时可以作两个近似：
 
@@ -155,86 +189,14 @@ $K_{\mathrm{a}}$ 的单位为 $\mathrm{mol\cdot dm^{-3}}$，习惯上常省略�
 
 $$K_{\mathrm{a}} = \frac{[\ce{H+}]^2}{c} \qquad\Longrightarrow\qquad [\ce{H+}] = \sqrt{K_{\mathrm{a}}c}$$
 
-\textbf{[$\mathrm{p}K_{\mathrm{a}}$]} 许多弱酸的 $K_{\mathrm{a}}$ 很小，书写与比较都不方便，因此定义
-
-$$\mathrm{p}K_{\mathrm{a}} = -\lg K_{\mathrm{a}}$$
-
-$\mathrm{p}K_{\mathrm{a}}$ 与 $\mathrm{pH}$ 一样是纯数，没有单位。$K_{\mathrm{a}}$ 越大，$\mathrm{p}K_{\mathrm{a}}$ 越 \fillin[小][1.5cm]，酸性越强。
-
-$\mathrm{p}K_{\mathrm{a}}$ 每减小 1，$K_{\mathrm{a}}$ 增大 \fillin[10][1.5cm] 倍。
-
-\textbf{[同系列羧酸的酸性]} 固定羧基、只改变烃基时，三种一元羧酸的 $K_{\mathrm{a}}$ 与 $\mathrm{p}K_{\mathrm{a}}$ 如下表：
-
-\vspace{1mm}
-
-\begin{center}
-\renewcommand{\arraystretch}{1.25}
-\begin{tabular}{!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}}
-\noalign{\hrule height 0.6pt}
-\makecell{酸} & \makecell{$K_{\mathrm{a}}/\mathrm{mol\cdot dm^{-3}}$} & \makecell{$\mathrm{p}K_{\mathrm{a}}$} \\
-\noalign{\hrule height 0.6pt}
-$\ce{HCOOH}$ & $1.8\times10^{-4}$ & 3.75 \\
-\noalign{\hrule height 0.6pt}
-$\ce{CH3COOH}$ & $1.74\times10^{-5}$ & 4.76 \\
-\noalign{\hrule height 0.6pt}
-$\ce{CH3CH2COOH}$ & $1.35\times10^{-5}$ & 4.87 \\
-\noalign{\hrule height 0.6pt}
-\end{tabular}
-\end{center}
-
-\vspace{1mm}
-
-烃基是给电子基团，碳链越长给电子效应越强，羧基中的 $\ce{O-H}$ 键越难断裂，电离程度越小，因此 $K_{\mathrm{a}}$ 依次减小、$\mathrm{p}K_{\mathrm{a}}$ 依次增大、酸性依次减弱。
-
-\textbf{[取代基的影响]} 固定乙酸骨架、只改变甲基上取代的氯原子数时：
-
-\vspace{1mm}
-
-\begin{center}
-\renewcommand{\arraystretch}{1.25}
-\begin{tabular}{!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}}
-\noalign{\hrule height 0.6pt}
-\makecell{酸} & \makecell{$K_{\mathrm{a}}/\mathrm{mol\cdot dm^{-3}}$} & \makecell{$\mathrm{p}K_{\mathrm{a}}$} \\
-\noalign{\hrule height 0.6pt}
-$\ce{CH3COOH}$ & $1.74\times10^{-5}$ & 4.76 \\
-\noalign{\hrule height 0.6pt}
-$\ce{ClCH2COOH}$ & $1.4\times10^{-3}$ & 2.85 \\
-\noalign{\hrule height 0.6pt}
-$\ce{Cl2CHCOOH}$ & $3.3\times10^{-2}$ & 1.48 \\
-\noalign{\hrule height 0.6pt}
-$\ce{Cl3CCOOH}$ & $2.2\times10^{-1}$ & 0.66 \\
-\noalign{\hrule height 0.6pt}
-\end{tabular}
-\end{center}
-
-\vspace{1mm}
-
-氯的电负性大，是吸电子基团。氯原子越多，吸电子作用越强，羧基 $\ce{O-H}$ 键的极性越大，电离后生成的酸根离子也越稳定，因此 $K_{\mathrm{a}}$ 依次增大、$\mathrm{p}K_{\mathrm{a}}$ 依次减小、酸性依次增强。
-
 \begin{mdframed}
-\textbf{[例4]} $298\ \mathrm{K}$ 时，$0.010\ \mathrm{mol\cdot dm^{-3}}$ 甲酸溶液的 $\mathrm{pH}$ 为 2.90。求甲酸的 $K_{\mathrm{a}}$ 与 $\mathrm{p}K_{\mathrm{a}}$。
-
-\vspace{1mm}
-
-（1）$[\ce{H+}] = $ \fillin[][3cm] $\mathrm{mol\cdot dm^{-3}}$。
-
-\vspace{1mm}
-
-（2）写出 $K_{\mathrm{a}}$ 的表达式并计算：
-
-\vspace{2cm}
-
-（3）$\mathrm{p}K_{\mathrm{a}} = $ \fillin[][2cm]。
-\end{mdframed}
-
-\begin{mdframed}
-\textbf{[例5]} $298\ \mathrm{K}$ 时，$0.100\ \mathrm{mol\cdot dm^{-3}}$ 乙酸溶液中 $[\ce{H+}] = 1.32\times10^{-3}\ \mathrm{mol\cdot dm^{-3}}$。求乙酸的 $K_{\mathrm{a}}$ 与 $\mathrm{p}K_{\mathrm{a}}$。
+\textbf{[例4]} $298\ \mathrm{K}$ 时，$0.100\ \mathrm{mol\cdot dm^{-3}}$ 乙酸溶液中 $[\ce{H+}] = 1.32\times10^{-3}\ \mathrm{mol\cdot dm^{-3}}$。求乙酸的 $K_{\mathrm{a}}$ 与 $\mathrm{p}K_{\mathrm{a}}$。
 
 \vspace{2.5cm}
 \end{mdframed}
 
 \begin{mdframed}
-\textbf{[例6]} 苯甲酸 $\ce{C6H5COOH}$ 是弱酸，$0.0250\ \mathrm{mol\cdot dm^{-3}}$ 溶液的 $\mathrm{pH}$ 为 2.90。求苯甲酸的 $K_{\mathrm{a}}$（保留两位有效数字）。
+\textbf{[例5]} 苯甲酸 $\ce{C6H5COOH}$ 是弱酸，$0.0250\ \mathrm{mol\cdot dm^{-3}}$ 溶液的 $\mathrm{pH}$ 为 2.90。求苯甲酸的 $K_{\mathrm{a}}$（保留两位有效数字）。
 
 \vspace{2.5cm}
 \end{mdframed}
@@ -267,19 +229,19 @@ $\mathrm{pH}$ 每改变 1 个单位，$[\ce{H+}]$ 改变 \fillin[10][1.5cm] 倍�
 \textbf{[温度的影响]} 水的电离是吸热过程，温度升高，$K_{\mathrm{w}}$ 增大。$50\ ^{\circ}\mathrm{C}$ 时纯水的 $\mathrm{pH}$ 为 6.64，但纯水中仍有 $[\ce{H+}] = [\ce{OH-}]$，所以它仍是 \fillin[中性][1.5cm]。这说明 $\mathrm{pH} = 7$ 只在 $298\ \mathrm{K}$ 时才代表中性，判断酸碱性应比较 $[\ce{H+}]$ 与 $[\ce{OH-}]$ 的大小。
 
 \begin{mdframed}
-\textbf{[例7]} $50\ ^{\circ}\mathrm{C}$ 时纯水的 $\mathrm{pH}$ 为 6.64，求该温度下 $K_{\mathrm{w}}$ 的数值。
+\textbf{[例6]} $50\ ^{\circ}\mathrm{C}$ 时纯水的 $\mathrm{pH}$ 为 6.64，求该温度下 $K_{\mathrm{w}}$ 的数值。
 
 \vspace{2cm}
 \end{mdframed}
 
 \begin{mdframed}
-\textbf{[例8]} 某溶液的 $[\ce{H+}] = 5.32\times10^{-4}\ \mathrm{mol\cdot dm^{-3}}$，求其 $\mathrm{pH}$。
+\textbf{[例7]} 某溶液的 $[\ce{H+}] = 5.32\times10^{-4}\ \mathrm{mol\cdot dm^{-3}}$，求其 $\mathrm{pH}$。
 
 \vspace{2cm}
 \end{mdframed}
 
 \begin{mdframed}
-\textbf{[例9]} 某溶液的 $\mathrm{pH} = 10.5$，求 $[\ce{H+}]$ 与 $[\ce{OH-}]$。
+\textbf{[例8]} 某溶液的 $\mathrm{pH} = 10.5$，求 $[\ce{H+}]$ 与 $[\ce{OH-}]$。
 
 \vspace{2cm}
 \end{mdframed}
@@ -296,7 +258,7 @@ $$\ce{HCl -> H+ + Cl-} \qquad [\ce{H+}] = c(\text{酸})$$
 一元强酸 $[\ce{H+}]$ 等于酸的浓度；二元强酸如 $\ce{H2SO4}$ 可给出两个质子，计算时取 $[\ce{H+}] = 2c$。水电离出的 $\ce{H+}$ 约为 $10^{-7}\ \mathrm{mol\cdot dm^{-3}}$，与酸提供的量相比可以忽略。
 
 \begin{mdframed}
-\textbf{[例10]} 求 $0.8\times10^{-4}\ \mathrm{mol\cdot dm^{-3}}$ 硫酸溶液的 $\mathrm{pH}$。
+\textbf{[例9]} 求 $0.8\times10^{-4}\ \mathrm{mol\cdot dm^{-3}}$ 硫酸溶液的 $\mathrm{pH}$。
 
 \vspace{1mm}
 
@@ -305,10 +267,6 @@ $$\ce{HCl -> H+ + Cl-} \qquad [\ce{H+}] = c(\text{酸})$$
 \vspace{1mm}
 
 （2）$\mathrm{pH} = $ \fillin[][2cm]。
-
-\vspace{1mm}
-
-（3）若把硫酸改为同浓度的盐酸，$\mathrm{pH}$ 会 \fillin[升高][1.5cm]，原因是 \fillin[][7cm]。
 \end{mdframed}
 
 \subsection{强碱溶液}
@@ -322,7 +280,7 @@ $$[\ce{H+}] = \frac{K_{\mathrm{w}}}{[\ce{OH-}]} = \frac{1.00\times10^{-14}}{[\ce
 也可以先求 $\mathrm{pOH} = -\lg[\ce{OH-}]$，再用 $\mathrm{pH} = 14 - \mathrm{pOH}$。碱性溶液\textbf{不能}直接用 $\mathrm{pH} = -\lg c$ 计算。
 
 \begin{mdframed}
-\textbf{[例11]} 求 $298\ \mathrm{K}$ 时 $0.0500\ \mathrm{mol\cdot dm^{-3}}$ 氢氧化钠溶液的 $\mathrm{pH}$。
+\textbf{[例10]} 求 $298\ \mathrm{K}$ 时 $0.0500\ \mathrm{mol\cdot dm^{-3}}$ 氢氧化钠溶液的 $\mathrm{pH}$。
 
 \vspace{1mm}
 
@@ -371,7 +329,7 @@ $\alpha$ 越大，电离程度越大。对同一弱酸，溶液越稀，电离�
 \textbf{[近似的检验]} 近似式 $[\ce{H+}] = \sqrt{K_{\mathrm{a}}c}$ 成立的前提，是电离掉的分子远少于起始量，即 $[\ce{H+}] \ll c$。通常当 $c/K_{\mathrm{a}} \geq 100$ 时，近似带来的误差小于 5\%，可以直接使用；若酸的浓度很小或 $K_{\mathrm{a}}$ 较大，就应保留 $c - [\ce{H+}]$ 这一项，解一元二次方程。
 
 \begin{mdframed}
-\textbf{[例12]} 求 $298\ \mathrm{K}$ 时 $0.100\ \mathrm{mol\cdot dm^{-3}}$ 乙酸溶液的 $\mathrm{pH}$ 与电离度，已知 $K_{\mathrm{a}} = 1.74\times10^{-5}\ \mathrm{mol\cdot dm^{-3}}$。
+\textbf{[例11]} 求 $298\ \mathrm{K}$ 时 $0.100\ \mathrm{mol\cdot dm^{-3}}$ 乙酸溶液的 $\mathrm{pH}$ 与电离度，已知 $K_{\mathrm{a}} = 1.74\times10^{-5}\ \mathrm{mol\cdot dm^{-3}}$。
 
 \vspace{1mm}
 
@@ -391,7 +349,7 @@ $\alpha$ 越大，电离程度越大。对同一弱酸，溶液越稀，电离�
 已知 $\mathrm{pH}$ 时，先由 $[\ce{H+}] = 10^{-\mathrm{pH}}$ 求出 $[\ce{H+}]$，再代回 $K_{\mathrm{a}}$ 的表达式。这是弱酸计算的逆运算，步骤与上一小节正好相反。
 
 \begin{mdframed}
-\textbf{[例13]} $298\ \mathrm{K}$ 时丙酸 $\ce{CH3CH2COOH}$ 的 $K_{\mathrm{a}} = 1.35\times10^{-5}\ \mathrm{mol\cdot dm^{-3}}$。某丙酸溶液的 $\mathrm{pH} = 3.60$。
+\textbf{[例12]} $298\ \mathrm{K}$ 时丙酸 $\ce{CH3CH2COOH}$ 的 $K_{\mathrm{a}} = 1.35\times10^{-5}\ \mathrm{mol\cdot dm^{-3}}$。某丙酸溶液的 $\mathrm{pH} = 3.60$。
 
 \vspace{1mm}
 
@@ -411,7 +369,7 @@ $\alpha$ 越大，电离程度越大。对同一弱酸，溶液越稀，电离�
 \end{mdframed}
 
 \begin{mdframed}
-\textbf{[例14]} 某一元弱酸 $\ce{HA}$ 的浓度为 $0.10\ \mathrm{mol\cdot dm^{-3}}$，$\mathrm{pH} = 3.00$。
+\textbf{[例13]} 某一元弱酸 $\ce{HA}$ 的浓度为 $0.10\ \mathrm{mol\cdot dm^{-3}}$，$\mathrm{pH} = 3.00$。
 
 \vspace{1mm}
 
@@ -428,22 +386,8 @@ $\alpha$ 越大，电离程度越大。对同一弱酸，溶液越稀，电离�
 
 \vspace{1mm}
 
-\textbf{[易错点提示]}
-
-\vspace{-2mm}
-
-\begin{itemize}
-\setlength{\itemsep}{-3pt}
-\item 把 $\mathrm{pH}$ 当作 $[\ce{H+}]$：$\mathrm{pH}$ 是负对数，$\mathrm{pH}$ 减小 1 表示 $[\ce{H+}]$ 增大 10 倍。
-\item 二元强酸忘记乘 2：$0.1\ \mathrm{mol\cdot dm^{-3}}$ 的 $\ce{H2SO4}$ 提供 $0.2\ \mathrm{mol\cdot dm^{-3}}$ 的 $\ce{H+}$。
-\item 碱性溶液直接套 $\mathrm{pH} = -\lg c$：必须先求 $[\ce{OH-}]$，再用 $K_{\mathrm{w}}$ 换算。
-\item 弱酸近似无条件使用：$K_{\mathrm{a}}$ 较大或溶液极稀时，$[\ce{HA}] \approx c$ 不再成立，需解一元二次方程。
-\item 混淆 $K_{\mathrm{a}}$ 与 $\mathrm{p}K_{\mathrm{a}}$ 的大小关系：酸性越强，$K_{\mathrm{a}}$ 越大而 $\mathrm{p}K_{\mathrm{a}}$ 越小。
-\item 把 $K_{\mathrm{w}} = 1.00\times10^{-14}$ 用于所有温度：该数值只适用于 $298\ \mathrm{K}$。
-\end{itemize}
-
 % ============================================================
-\section*{本讲小结：核心公式与判据}
+\section*{本讲小结：核心公式}
 
 \vspace{1mm}
 
@@ -453,7 +397,7 @@ $\alpha$ 越大，电离程度越大。对同一弱酸，溶液越稀，电离�
 \noalign{\hrule height 0.6pt}
 \makecell{内容} & \makecell{公式} & \makecell{用途} \\
 \noalign{\hrule height 0.6pt}
-共轭酸碱对 & 相差一个 $\ce{H+}$，电荷相差 1 & 识别共轭体 \\
+共轭酸碱对 & 相差一个 $\ce{H+}$，电荷相差 1 \newline{\small A pair of species that differ by one proton ($\ce{H+}$): an acid and its conjugate base.} & 识别共轭体 \\
 \noalign{\hrule height 0.6pt}
 酸电离常数 & $K_{\mathrm{a}} = \dfrac{[\ce{H+}][\ce{A-}]}{[\ce{HA}]}$，$\mathrm{p}K_{\mathrm{a}} = -\lg K_{\mathrm{a}}$ & 衡量弱酸强弱 \\
 \noalign{\hrule height 0.6pt}
@@ -472,7 +416,6 @@ $\mathrm{pH}$ & $\mathrm{pH} = -\lg[\ce{H+}]$ & 表示酸度 \\
 
 \section*{课后作业}
 
-% 旧版作业与答案已移至 exercises/，暂时置空，待习题重新编排
 \input{exercises/lecture09_ex}
 
 \input{exercises/answers/lecture09_ans}
