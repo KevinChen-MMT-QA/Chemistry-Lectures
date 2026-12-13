@@ -1,0 +1,440 @@
+% ============================================================
+%  A2-Level Lecture 13：反应速率与速率方程
+%  对应教材 Topic 26.1.1–26.1.4
+% ============================================================
+
+\newpage
+
+\settitle{反应速率与速率方程（Reaction Rates and Rate Equations）}
+
+\setcounter{section}{0}
+
+% ============================================================
+\section{反应速率的表示（Rate of Reaction）}
+
+\textbf{[定义]} 单位时间内反应物浓度的减少量，或产物浓度的增加量，称为\textbf{反应速率}（rate of reaction）：
+
+$$\text{rate of reaction} = \frac{\Delta c}{\Delta t}$$
+
+\textbf{[单位]} 浓度常用 $\mathrm{mol\cdot dm^{-3}}$，时间常用 $\mathrm{s}$，故速率单位为 \fillin[$\mathrm{mol\cdot dm^{-3}\,s^{-1}}$][4cm]。
+
+\textbf{[不同物质表示速率]} 同一反应若用不同物质表示，数值不同，须按化学计量数换算。例如
+
+$$\ce{2N2O5(g) -> 4NO2(g) + O2(g)}$$
+
+$\ce{N2O5}$ 的消耗速率是 $\ce{O2}$ 生成速率的 \fillin[2 倍][2cm]；若以 $\ce{NO2}$ 计时，其生成速率是 $\ce{N2O5}$ 消耗速率的 \fillin[2 倍][2cm]。
+
+\textbf{[平均速率与瞬时速率]} 随着反应进行，反应物浓度下降，速率逐渐变小。$\Delta c/\Delta t$ 只是某段时间内的\textbf{平均速率}；要得到某一时刻的速率，须在浓度–时间曲线上作\textbf{切线}（tangent），取切线的斜率。$t=0$ 时的速率称\textbf{初始速率}（initial rate），是动力学实验中最常用的量。
+
+\vspace{1mm}
+
+\begin{center}
+\begin{tikzpicture}[font=\footnotesize, x=1cm, y=1cm]
+  \draw[->,thick] (0,0) -- (5.0,0) node[below left] {时间 $t$};
+  \draw[->,thick] (0,0) -- (0,3.55) node[left] {浓度};
+  \draw[thick,domain=0:4.4,samples=80] plot (\x,{0.55+2.50*exp(-0.55*\x)});
+  \draw[dashed] (0,3.05) -- (2.30,0.03) node[right] {\small 切线};
+  \draw[dashed] (0,3.05) -- (1.5,3.05) -- (1.5,0.99);
+  \fill (0.05,3.03) circle (1.3pt);
+  \node[above] at (0.78,3.05) {\small $\Delta t$};
+  \node[right] at (1.54,2.30) {\small $\Delta c$};
+\end{tikzpicture}
+\end{center}
+
+\textbf{[连续监测的常用方法]} 速率无法直接读出，只能测某一物理量随时间的变化，再由它换算成浓度：
+
+\vspace{1mm}
+
+\begin{center}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{!{\vrule width 0.6pt}p{0.24\textwidth}!{\vrule width 0.6pt}p{0.30\textwidth}!{\vrule width 0.6pt}p{0.34\textwidth}!{\vrule width 0.6pt}}
+\noalign{\hrule height 0.6pt}
+\makecell{方法} & \makecell{测量的量} & \makecell{适用体系} \\
+\noalign{\hrule height 0.6pt}
+气体体积法 & 一定时间内生成气体的体积 & 放出气体的反应，如金属与酸、碳酸盐与酸 \\
+\noalign{\hrule height 0.6pt}
+失重法 & 反应体系减少的质量 & 有气体逸出的反应 \\
+\noalign{\hrule height 0.6pt}
+比色法（colorimeter） & 有色溶液的吸光度（与浓度成正比） & 有颜色加深或变浅的反应，如 $\ce{I2}$ 的生成 \\
+\noalign{\hrule height 0.6pt}
+电导率法 & 溶液的电导率 & 离子数目明显变化的反应 \\
+\noalign{\hrule height 0.6pt}
+取样–淬灭–滴定 & 定时取样，加冰水或试剂中止反应后滴定 & 溶液中的慢反应，如酯的水解 \\
+\noalign{\hrule height 0.6pt}
+\end{tabular}
+\end{center}
+
+\newpage
+
+\begin{mdframed}
+\textbf{[例1]} $50\ ^{\circ}\mathrm{C}$ 时 $\ce{N2O5}$ 按下式分解：
+
+$$\ce{2N2O5(g) -> 4NO2(g) + O2(g)}$$
+
+测得 $[\ce{N2O5}]$ 由 $0.200\ \mathrm{mol\cdot dm^{-3}}$ 降至 $0.148\ \mathrm{mol\cdot dm^{-3}}$ 用时 $40\ \mathrm{s}$。
+
+\vspace{1mm}
+
+（1）这段时间内 $\ce{N2O5}$ 的平均消耗速率：\ansline{4cm}
+
+\vspace{1mm}
+
+（2）同一段时间内 $\ce{NO2}$ 的平均生成速率：\ansline{4cm}
+
+\vspace{1mm}
+
+（3）若在浓度–时间曲线上求 $t=0$ 处的切线斜率，所得数值比（1）中的平均速率大还是小？为什么？\ansline{6cm}
+
+\begin{ansbox}
+（1）$\Delta c = 0.200 - 0.148 = 0.052\ \mathrm{mol\cdot dm^{-3}}$，
+
+$$v(\ce{N2O5}) = \frac{0.052}{40} = 1.30\times10^{-3}\ \mathrm{mol\cdot dm^{-3}\,s^{-1}}$$
+
+（2）由计量关系，生成 4 mol $\ce{NO2}$ 同时消耗 2 mol $\ce{N2O5}$：
+
+$$v(\ce{NO2}) = 2\times1.30\times10^{-3} = 2.60\times10^{-3}\ \mathrm{mol\cdot dm^{-3}\,s^{-1}}$$
+
+（3）更大。反应物的浓度随时间不断减小，速率也随之减小；$t=0$ 时浓度最大、速率最大，平均速率只是这 $40\ \mathrm{s}$ 内的平均值。
+\end{ansbox}
+\end{mdframed}
+
+% ============================================================
+\section{速率方程与反应级数（Rate Equation and Order of Reaction）}
+
+\textbf{[速率方程]} 实验表明，恒温下反应速率与各反应物浓度的某次幂成正比，这一关系式称为\textbf{速率方程}（rate equation）：
+
+$$\text{rate} = k[\ce{A}]^m[\ce{B}]^n$$
+
+式中 $k$ 为\textbf{速率常数}（rate constant），$m$、$n$ 由实验测定。
+
+\textbf{[级数]} 速率方程中某反应物浓度的指数，称为该反应的\textbf{级数}（order of reaction with respect to that reactant）。$m$ 是对 $\ce{A}$ 的级数，$n$ 是对 $\ce{B}$ 的级数；各指数之和 $m+n$ 称为\textbf{总级数}（overall order）。教材涉及的级数只有 0、1、2 三种。
+
+\textbf{[级数与配平系数无关]} 级数只能由实验确定，不能由化学方程式中的系数推断。例如
+
+$$\ce{2NO(g) + 2H2(g) -> N2(g) + 2H2O(l)} \qquad \text{rate} = k[\ce{NO}]^2[\ce{H2}]$$
+
+$\ce{H2}$ 在方程式中的系数是 2，但它是一级；$\ce{NO}$ 的系数也是 2，却是二级。
+
+\textbf{[浓度加倍时速率的变化]}
+
+\vspace{1mm}
+
+\begin{center}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{!{\vrule width 0.6pt}c!{\vrule width 0.6pt}p{0.28\textwidth}!{\vrule width 0.6pt}p{0.30\textwidth}!{\vrule width 0.6pt}}
+\noalign{\hrule height 0.6pt}
+\makecell{级数} & \makecell{该物质浓度加倍时} & \makecell{速率–浓度图} \\
+\noalign{\hrule height 0.6pt}
+0 & 速率不变 & 水平线 \\
+\noalign{\hrule height 0.6pt}
+1 & 速率变为 2 倍 & 过原点的直线 \\
+\noalign{\hrule height 0.6pt}
+2 & 速率变为 4 倍 & 抛物线 \\
+\noalign{\hrule height 0.6pt}
+\end{tabular}
+\end{center}
+
+\vspace{1mm}
+
+\textbf{[速率–浓度图]} 以速率为纵坐标、某一反应物的浓度为横坐标作图，三种级数对应三种形状：
+
+\vspace{1mm}
+
+\begin{center}
+\begin{tikzpicture}[font=\scriptsize, x=1cm, y=1cm]
+  % 零级
+  \begin{scope}[shift={(0,0)}]
+    \draw[->] (0,0) -- (2.5,0) node[below] {$[\ce{A}]$};
+    \draw[->] (0,0) -- (0,2.2) node[left] {rate};
+    \draw[thick] (0.15,1.35) -- (2.25,1.35);
+    \node[below] at (1.25,-0.62) {零级};
+  \end{scope}
+  % 一级
+  \begin{scope}[shift={(4.0,0)}]
+    \draw[->] (0,0) -- (2.5,0) node[below] {$[\ce{A}]$};
+    \draw[->] (0,0) -- (0,2.2) node[left] {rate};
+    \draw[thick,domain=0:2.2] plot (\x,{0.95*\x});
+    \node[below] at (1.25,-0.62) {一级};
+  \end{scope}
+  % 二级
+  \begin{scope}[shift={(8.0,0)}]
+    \draw[->] (0,0) -- (2.5,0) node[below] {$[\ce{A}]$};
+    \draw[->] (0,0) -- (0,2.2) node[left] {rate};
+    \draw[thick,domain=0:2.2,samples=50] plot (\x,{0.43*\x*\x});
+    \node[below] at (1.25,-0.62) {二级};
+  \end{scope}
+\end{tikzpicture}
+\end{center}
+
+\needspace{7cm}
+
+\textbf{[浓度–时间图]} 以浓度为纵坐标、时间为横坐标，三种级数的曲线形状不同：
+
+\vspace{1mm}
+
+\begin{center}
+\begin{tikzpicture}[font=\scriptsize, x=1cm, y=1cm]
+  % 零级
+  \begin{scope}[shift={(0,0)}]
+    \draw[->] (0,0) -- (2.5,0) node[below] {$t$};
+    \draw[->] (0,0) -- (0,2.2) node[left] {$[\ce{A}]$};
+    \draw[thick] (0.1,1.95) -- (2.25,0.15);
+    \node[below] at (1.25,-0.62) {零级};
+  \end{scope}
+  % 一级
+  \begin{scope}[shift={(4.0,0)}]
+    \draw[->] (0,0) -- (2.5,0) node[below] {$t$};
+    \draw[->] (0,0) -- (0,2.2) node[left] {$[\ce{A}]$};
+    \draw[thick,domain=0:2.35,samples=60] plot (\x,{0.12+1.82*exp(-0.85*\x)});
+    \node[below] at (1.25,-0.62) {一级};
+  \end{scope}
+  % 二级
+  \begin{scope}[shift={(8.0,0)}]
+    \draw[->] (0,0) -- (2.5,0) node[below] {$t$};
+    \draw[->] (0,0) -- (0,2.2) node[left] {$[\ce{A}]$};
+    \draw[thick,domain=0:2.35,samples=60] plot (\x,{1.94/(1+1.95*\x)});
+    \node[below] at (1.25,-0.62) {二级};
+  \end{scope}
+\end{tikzpicture}
+\end{center}
+
+\vspace{-1mm}
+
+三种曲线的区别：零级反应的浓度随时线性下降，与浓度无关的速率保持不变；一级反应的曲线“先陡后缓”，但每降一半所用时间相同；二级反应的曲线初期下降更陡，之后越来越平，半衰期越来越长。
+
+% ============================================================
+\section{初始速率法确定级数（The Initial Rates Method）}
+
+\textbf{[思路]} 在其它条件不变时，只改变一种反应物的浓度，看初始速率如何变化，就能求出该物质的级数。
+
+\textbf{[解题步骤]}
+
+\vspace{1mm}
+
+\begin{center}
+\renewcommand{\arraystretch}{1.3}
+\begin{tabular}{!{\vrule width 0.6pt}p{0.08\textwidth}!{\vrule width 0.6pt}p{0.80\textwidth}!{\vrule width 0.6pt}}
+\noalign{\hrule height 0.6pt}
+\makecell{步骤} & \makecell{内容} \\
+\noalign{\hrule height 0.6pt}
+1 & 在数据表中找两组实验，它们只有一种反应物的浓度不同 \\
+\noalign{\hrule height 0.6pt}
+2 & 用两组初始速率之比，结合浓度之比的幂次求出该物质的级数 \\
+\noalign{\hrule height 0.6pt}
+3 & 换另一种反应物，重复步骤 1、2，写出速率方程 \\
+\noalign{\hrule height 0.6pt}
+4 & 把任一组数据代入速率方程，求出 $k$ 并写出单位 \\
+\noalign{\hrule height 0.6pt}
+\end{tabular}
+\end{center}
+
+\needspace{9cm}
+
+\begin{mdframed}
+\textbf{[例2]}（教材原题）酸性溶液中 $\ce{H2O2}$ 与 $\ce{I-}$ 反应：
+
+$$\ce{H2O2(aq) + 2I-(aq) + 2H+(aq) -> 2H2O(l) + I2(aq)}$$
+
+由生成碘的初始速率得到下表数据：
+
+\vspace{1mm}
+
+\begin{center}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}}
+\noalign{\hrule height 0.6pt}
+\makecell{实验} & \makecell{$[\ce{H2O2}]$ / $\mathrm{mol\,dm^{-3}}$} & \makecell{$[\ce{I-}]$ / $\mathrm{mol\,dm^{-3}}$} & \makecell{$[\ce{H+}]$ / $\mathrm{mol\,dm^{-3}}$} & \makecell{初始速率 / $\mathrm{mol\,dm^{-3}\,s^{-1}}$} \\
+\noalign{\hrule height 0.6pt}
+1 & $0.0200$ & $0.0100$ & $0.0100$ & $3.50\times10^{-6}$ \\
+\noalign{\hrule height 0.6pt}
+2 & $0.0300$ & $0.0100$ & $0.0100$ & $5.30\times10^{-6}$ \\
+\noalign{\hrule height 0.6pt}
+3 & $0.0050$ & $0.0200$ & $0.0200$ & $1.75\times10^{-6}$ \\
+\noalign{\hrule height 0.6pt}
+\end{tabular}
+\end{center}
+
+\vspace{1mm}
+
+（1）求对 $\ce{H2O2}$ 的级数：\ansline{7cm}
+
+\vspace{1mm}
+
+（2）求对 $\ce{I-}$ 的级数：\ansline{7cm}
+
+\vspace{1mm}
+
+（3）求对 $\ce{H+}$ 的级数与总级数：\ansline{6cm}
+
+\vspace{1mm}
+
+（4）写出速率方程，并求 $k$ 的值与单位：\ansline{8cm}
+
+\begin{ansbox}
+（1）比较实验 1 与 2：$[\ce{I-}]$、$[\ce{H+}]$ 相同，$[\ce{H2O2}]$ 由 $0.0200$ 增至 $0.0300$（$1.5$ 倍），速率由 $3.50\times10^{-6}$ 增至 $5.30\times10^{-6}$（约 $1.5$ 倍）。速率与 $[\ce{H2O2}]$ 成正比，故对 $\ce{H2O2}$ 为一级（$1.5^1 = 1.5$）。
+
+（2）比较实验 1 与 3：$[\ce{H2O2}]$ 变为原来的 $1/4$，$[\ce{I-}]$ 变为原来的 2 倍。若对 $\ce{H2O2}$ 为一级，则仅由 $\ce{H2O2}$ 引起的速率变化为 $3.50\times10^{-6}\times\frac{1}{4} = 8.75\times10^{-7}$；实测速率为 $1.75\times10^{-6}$，恰为它的 2 倍，正对应 $[\ce{I-}]$ 的 2 倍，故对 $\ce{I-}$ 为一级。
+
+（3）实验 1 与 3 中 $[\ce{H+}]$ 也同时加倍，但速率的变化已完全由 $[\ce{H2O2}]$ 与 $[\ce{I-}]$ 解释，说明 $[\ce{H+}]$ 不影响速率，对 $\ce{H+}$ 为\textbf{零级}。总级数 $= 1+1+0 = 2$。
+
+（4）速率方程为
+
+$$\text{rate} = k[\ce{H2O2}][\ce{I-}]$$
+
+代入实验 1：
+
+$$k = \frac{3.50\times10^{-6}}{0.0200\times0.0100} = 1.75\times10^{-2}\ \mathrm{mol^{-1}\,dm^{3}\,s^{-1}}$$
+\end{ansbox}
+\end{mdframed}
+
+\textbf{[零级反应物]} 速率方程中不出现 $[\ce{H+}]$，说明改变 $\ce{H+}$ 的浓度不影响速率。零级并不意味着该物质不参与反应，只是它不参与决定速率的那一步（见第 14 讲的决速步）。
+
+% ============================================================
+\section{半衰期（Half-life）}
+
+\textbf{[定义]} 某反应物的浓度降到其初始值的一半所需的时间，称为该反应的\textbf{半衰期}（half-life），记作 $t_{1/2}$。
+
+\textbf{[半衰期与级数]} 逐次测量“浓度减半”所用的时间，即可判断级数：
+
+\vspace{1mm}
+
+\begin{center}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{!{\vrule width 0.6pt}c!{\vrule width 0.6pt}p{0.42\textwidth}!{\vrule width 0.6pt}p{0.26\textwidth}!{\vrule width 0.6pt}}
+\noalign{\hrule height 0.6pt}
+\makecell{级数} & \makecell{逐次半衰期的变化} & \makecell{判断依据} \\
+\noalign{\hrule height 0.6pt}
+0 & 越来越短 & 浓度越低速率不变，减半所需时间变短 \\
+\noalign{\hrule height 0.6pt}
+1 & 保持不变 & 半衰期与浓度无关，是一级反应的标志 \\
+\noalign{\hrule height 0.6pt}
+2 & 越来越长 & 浓度越低速率越小，减半所需时间变长 \\
+\noalign{\hrule height 0.6pt}
+\end{tabular}
+\end{center}
+
+\vspace{1mm}
+
+\textbf{[一级反应的速率常数]} 一级反应的半衰期只与 $k$ 有关，与初始浓度无关：
+
+$$k = \frac{\ln 2}{t_{1/2}} = \frac{0.693}{t_{1/2}}$$
+
+\textbf{[推论]} 经过 $n$ 个半衰期，剩余浓度为初始浓度的 $1/2^{n}$。
+
+（练习）某一级反应的 $t_{1/2} = 32\ \mathrm{min}$，则 $k = $ \fillin[$2.17\times10^{-2}\ \mathrm{min^{-1}}$][3.5cm]；浓度降到初始值的 $1/8$ 需要 \fillin[$96\ \mathrm{min}$][2.5cm]，即 \fillin[3][0.8cm] 个半衰期。
+
+\needspace{8cm}
+
+\begin{mdframed}
+\textbf{[例3]} 某一级反应在 $25\ ^{\circ}\mathrm{C}$ 时的半衰期为 $25\ \mathrm{min}$，某反应物 X 的初始浓度为 $0.400\ \mathrm{mol\cdot dm^{-3}}$。
+
+\vspace{1mm}
+
+（1）求该温度下的速率常数 $k$：\ansline{5cm}
+
+\vspace{1mm}
+
+（2）经 $50\ \mathrm{min}$ 后 X 的浓度：\ansline{4cm}
+
+\vspace{1mm}
+
+（3）这 $50\ \mathrm{min}$ 内 X 的平均消耗速率：\ansline{5cm}
+
+\begin{ansbox}
+（1）$k = \dfrac{0.693}{25} = 2.77\times10^{-2}\ \mathrm{min^{-1}}$。
+
+（2）$50\ \mathrm{min} = 2t_{1/2}$，故
+
+$$[\ce{X}] = 0.400\times\frac{1}{2^{2}} = 0.100\ \mathrm{mol\cdot dm^{-3}}$$
+
+（3）$v = \dfrac{0.400 - 0.100}{50} = 6.00\times10^{-3}\ \mathrm{mol\cdot dm^{-3}\,min^{-1}}$。
+\end{ansbox}
+\end{mdframed}
+
+% ============================================================
+\section{速率常数（The Rate Constant）}
+
+\textbf{[定义]} 速率方程中的比例常数 $k$ 称为\textbf{速率常数}（rate constant）：
+
+$$k = \frac{\text{rate}}{[\ce{A}]^m[\ce{B}]^n}$$
+
+\textbf{[两个性质]}
+
+\vspace{-2mm}
+
+\begin{itemize}
+\setlength{\itemsep}{-3pt}
+\item $k$ 的数值与反应物的浓度无关。同一温度下，无论起始浓度如何，$k$ 都是同一个值。
+\item $k$ 的数值随温度改变。温度升高，$k$ 增大，速率随之增大（第 14 讲）。
+\end{itemize}
+
+\textbf{[$k$ 的单位]} $k$ 的单位由总级数决定，可由速率方程反推：
+
+\vspace{1mm}
+
+\begin{center}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}}
+\noalign{\hrule height 0.6pt}
+\makecell{总级数} & \makecell{速率方程形式} & \makecell{$k$ 的单位} \\
+\noalign{\hrule height 0.6pt}
+0 & $\text{rate} = k$ & $\mathrm{mol\,dm^{-3}\,s^{-1}}$ \\
+\noalign{\hrule height 0.6pt}
+1 & $\text{rate} = k[\ce{A}]$ & $\mathrm{s^{-1}}$ \\
+\noalign{\hrule height 0.6pt}
+2 & $\text{rate} = k[\ce{A}][\ce{B}]$ & $\mathrm{dm^{3}\,mol^{-1}\,s^{-1}}$ \\
+\noalign{\hrule height 0.6pt}
+3 & $\text{rate} = k[\ce{A}]^2[\ce{B}]$ & $\mathrm{dm^{6}\,mol^{-2}\,s^{-1}}$ \\
+\noalign{\hrule height 0.6pt}
+\end{tabular}
+\end{center}
+
+\begin{mdframed}
+\textbf{[例4]}（教材原题）$\ce{CH3Br + OH- -> CH3OH + Br-}$，$\text{rate} = k[\ce{CH3Br}][\ce{OH-}]$，$k = 1.75\times10^{-2}\ \mathrm{dm^{3}\,mol^{-1}\,s^{-1}}$。
+
+\vspace{1mm}
+
+当 $[\ce{CH3Br}] = 0.0200$、$[\ce{OH-}] = 0.0100\ \mathrm{mol\cdot dm^{-3}}$ 时，求初始速率：\ansline{5cm}
+
+\begin{ansbox}
+$$\text{rate} = 1.75\times10^{-2}\times0.0200\times0.0100 = 3.50\times10^{-6}\ \mathrm{mol\cdot dm^{-3}\,s^{-1}}$$
+\end{ansbox}
+\end{mdframed}
+
+\section*{本讲小结：速率方程、级数与半衰期}
+
+\vspace{1mm}
+
+\begin{center}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{!{\vrule width 0.6pt}p{0.16\textwidth}!{\vrule width 0.6pt}p{0.52\textwidth}!{\vrule width 0.6pt}p{0.22\textwidth}!{\vrule width 0.6pt}}
+\noalign{\hrule height 0.6pt}
+\makecell{类型} & \makecell{关键式 / 要点} & \makecell{注意} \\
+\noalign{\hrule height 0.6pt}
+反应速率 & $\text{rate} = \dfrac{\Delta c}{\Delta t}$，单位 $\mathrm{mol\,dm^{-3}\,s^{-1}}$
+\newline{\small The change in concentration of a reactant or product per unit time.} & 某时刻速率取切线斜率 \\
+\noalign{\hrule height 0.6pt}
+速率方程 & $\text{rate} = k[\ce{A}]^m[\ce{B}]^n$
+\newline{\small An equation showing how the rate depends on the concentrations of the reactants.} & 级数由实验测定 \\
+\noalign{\hrule height 0.6pt}
+级数 & 浓度项的指数；总级数 $= m+n$
+\newline{\small The power to which the concentration of a reactant is raised in the rate equation.} & 与配平系数无关 \\
+\noalign{\hrule height 0.6pt}
+半衰期 & 一级：$k = \dfrac{0.693}{t_{1/2}}$
+\newline{\small The time taken for the concentration of a limiting reactant to fall to half of its initial value.} & 一级 $t_{1/2}$ 恒定 \\
+\noalign{\hrule height 0.6pt}
+速率常数 & $k = \dfrac{\text{rate}}{[\ce{A}]^m[\ce{B}]^n}$
+\newline{\small The constant of proportionality in the rate equation; its value depends on temperature but not on concentration.} & 单位随总级数改变 \\
+\noalign{\hrule height 0.6pt}
+\end{tabular}
+\end{center}
+
+\vspace{6mm}
+
+\section*{课后作业}
+
+\input{exercises/lecture13_ex}
+
+\input{exercises/answers/lecture13_ans}
+
+\input{appendix/lecture13_app}

@@ -1,0 +1,350 @@
+% ============================================================
+%  A2-Level Lecture 14：反应机理与催化
+%  对应教材 Topic 26.1.5、26.1.6、26.2
+% ============================================================
+
+\newpage
+
+\settitle{反应机理与催化（Reaction Mechanisms and Catalysis）}
+
+\setcounter{section}{0}
+
+% ============================================================
+\section{多步反应与决速步（Multi-step Reactions and the Rate-determining Step）}
+
+\textbf{[反应机理]} 反应机理（reaction mechanism）描述反应在成键与断键过程中经历的几个步骤。绝大多数反应并非一步完成，而是分成若干步。
+
+\textbf{[决速步]} 多步反应中最慢的一步决定整个反应的速率，称为\textbf{决速步}（rate-determining step）。因此
+
+\vspace{-2mm}
+
+\begin{itemize}
+\setlength{\itemsep}{-3pt}
+\item 速率方程中出现的每一种反应物，一定参与决速步（或参与决速步之前的平衡步骤）；
+\item 只出现在决速步之后的物质，其浓度不影响速率，级数为 \fillin[零][1.2cm]；
+\item 中间体在决速步中先生成或随后消耗，通常不出现在速率方程中。
+\end{itemize}
+
+\vspace{1mm}
+
+\textbf{[单分子与双分子]} 决速步只涉及一种分子，称\textbf{单分子}（unimolecular）；涉及两种分子（可以相同），称\textbf{双分子}（bimolecular）。例如 $\text{rate} = k[\ce{H+}]^2$ 的决速步是双分子步骤。
+
+\textbf{[能量图像]} 多步反应的能量剖面有多个峰，其中\textbf{最高}的峰对应决速步：
+
+\vspace{1mm}
+
+\begin{center}
+\begin{tikzpicture}[font=\footnotesize, x=1cm, y=1cm]
+  \draw[->,thick] (0,0) -- (6.6,0) node[below left] {反应进程};
+  \draw[->,thick] (0,0) -- (0,3.5) node[left] {能量};
+  \draw[thick] (0.2,1.15) .. controls (0.6,1.15) and (0.7,2.05) .. (1.0,2.05)
+    .. controls (1.3,2.05) and (1.4,1.45) .. (1.8,1.45)
+    .. controls (2.2,1.45) and (2.4,3.05) .. (2.8,3.05)
+    .. controls (3.2,3.05) and (3.5,0.55) .. (4.2,0.50)
+    .. controls (4.8,0.46) and (5.4,0.45) .. (5.8,0.45);
+  \draw[dashed] (1.0,2.05) -- (1.0,0);
+  \draw[dashed] (2.8,3.05) -- (2.8,0);
+  \node[below] at (1.0,-0.05) {\small 第一步};
+  \node[below] at (2.8,-0.05) {\small 第二步};
+  \node[above] at (2.8,3.05) {\small 决速步（能垒最高）};
+  \node[left] at (0.2,1.15) {\small 反应物};
+  \node[below] at (1.8,1.38) {\small 中间体};
+  \node[right] at (5.8,0.45) {\small 产物};
+\end{tikzpicture}
+\end{center}
+
+\textbf{[由速率方程判断多步]} 若实验测得的级数与化学方程式的系数不符、出现零级反应物或分数级，就说明反应不是一步完成，需用多步机理（含决速步）来解释。
+
+\newpage
+
+\begin{mdframed}
+\textbf{[例1]}（教材原题）$\ce{NO}$ 与 $\ce{H2}$ 反应生成 $\ce{N2}$ 与水：
+
+$$\ce{2NO(g) + 2H2(g) -> N2(g) + 2H2O(l)} \qquad \text{rate} = k[\ce{NO}]^2[\ce{H2}]$$
+
+实验提出的机理为：
+
+\vspace{1mm}
+
+\begin{tabular}{!{\vrule width 0.6pt}p{0.10\textwidth}!{\vrule width 0.6pt}p{0.46\textwidth}!{\vrule width 0.6pt}p{0.16\textwidth}!{\vrule width 0.6pt}}
+\noalign{\hrule height 0.6pt}
+\makecell{步骤} & \makecell{反应} & \makecell{快慢} \\
+\noalign{\hrule height 0.6pt}
+1 & $\ce{NO + NO -> N2O2}$ & 快 \\
+\noalign{\hrule height 0.6pt}
+2 & $\ce{N2O2 + H2 -> H2O + N2O}$ & 慢 \\
+\noalign{\hrule height 0.6pt}
+3 & $\ce{N2O + H2 -> N2 + H2O}$ & 快 \\
+\noalign{\hrule height 0.6pt}
+\end{tabular}
+
+\vspace{2mm}
+
+（1）哪一步是决速步？\ansline{3cm}
+
+\vspace{1mm}
+
+（2）由该机理说明速率方程为什么是 $k[\ce{NO}]^2[\ce{H2}]$：\ansline{8cm}
+
+\vspace{1mm}
+
+（3）$\ce{N2O}$ 在机理中的作用：\ansline{6cm}
+
+\begin{ansbox}
+（1）第 2 步，它是最慢的一步。
+
+（2）决速步是第 2 步，其速率取决于 $\ce{N2O2}$ 与 $\ce{H2}$ 的浓度。$\ce{N2O2}$ 由第 1 步（快平衡）生成，$\ce{2NO <=> N2O2}$，故 $[\ce{N2O2}] \propto [\ce{NO}]^2$。因此
+
+$$\text{rate} \propto [\ce{N2O2}][\ce{H2}] \propto [\ce{NO}]^2[\ce{H2}]$$
+
+即速率方程中 $\ce{NO}$ 为二级、$\ce{H2}$ 为一级，总级数 3，与实验一致。
+
+（3）$\ce{N2O}$ 在第 2 步生成、在第 3 步被消耗，是反应的\textbf{中间体}，不出现在总反应式中。
+\end{ansbox}
+\end{mdframed}
+
+% ============================================================
+\section{中间体与催化剂的识别（Identifying Intermediates and Catalysts）}
+
+\textbf{[催化剂]} 若某物质\textbf{不在}总反应式中，却\textbf{出现在}速率方程中，则它是\textbf{催化剂}（catalyst）。它在某一步被消耗、在另一步又被重新生成。
+
+\textbf{[中间体]} 在机理中先生成、后消耗，且不出现在总反应式与速率方程中的物质，是\textbf{中间体}（intermediate）。
+
+\needspace{10cm}
+
+\begin{mdframed}
+\textbf{[例2]}（教材原题）丙酮与碘在酸催化下反应：
+
+$$\ce{CH3COCH3 + I2 ->[H+] CH3COCH2I + HI} \qquad \text{rate} = k[\ce{CH3COCH3}][\ce{H+}]$$
+
+（1）速率方程中出现了 $\ce{H+}$，而总反应式中没有，说明 $\ce{H+}$ 是什么？\ansline{4cm}
+
+\vspace{1mm}
+
+（2）对 $\ce{I2}$ 的级数是多少？原因是什么？\ansline{8cm}
+
+\vspace{1mm}
+
+（3）反应分三步进行，其中哪些物种是中间体？
+
+{\small
+\vspace{1mm}
+
+\noindent 步骤 1（快）\quad $\ce{CH3COCH3 + H+ <=> CH3COH+CH3}$
+
+\vspace{0.6mm}
+
+\noindent 步骤 2（慢）\quad $\ce{CH3COH+CH3 -> CH3C(OH)=CH2 + H+}$
+
+\vspace{0.6mm}
+
+\noindent 步骤 3（快）\quad $\ce{CH3C(OH)=CH2 + I2 -> CH3COCH2I + I- + H+}$
+}
+
+\vspace{2mm}
+
+\ansline{4cm}
+
+\begin{ansbox}
+（1）催化剂。$\ce{H+}$ 参与决速步之前的快平衡，加快反应，但反应前后量不变。
+
+（2）零级。决速步是第 2 步，$\ce{I2}$ 只出现在其后的第 3 步，故 $\ce{I2}$ 的浓度不影响速率。
+
+（3）$\ce{CH3COH+CH3}$ 与 $\ce{CH3C(OH)=CH2}$ 都是中间体：它们在机理中先生成、后消耗，且不出现在总反应式中。
+\end{ansbox}
+\end{mdframed}
+
+% ============================================================
+\section{温度对速率常数的影响（Effect of Temperature on the Rate Constant）}
+
+\textbf{[结论]} 温度升高，反应速率增大。由于速率方程中浓度不变时速率只能由 $k$ 决定，所以\textbf{温度升高使 $k$ 增大}。
+
+\textbf{[定性解释]} 温度升高，分子的平均动能增大，能量分布曲线向高能方向移动、变宽，能量不低于活化能 $E_{\mathrm{a}}$ 的分子所占比例显著增大，有效碰撞增多，故 $k$ 增大。
+
+\vspace{1mm}
+
+\begin{center}
+\begin{tikzpicture}[font=\footnotesize, x=1cm, y=1cm]
+  \draw[->,thick] (0,0) -- (6.6,0) node[below left] {分子能量};
+  \draw[->,thick] (0,0) -- (0,2.7) node[left] {分子数};
+  \draw[thick,domain=0:6,samples=80] plot (\x,{3.6*\x*exp(-1.45*\x)});
+  \draw[thick,domain=0:6,samples=80] plot (\x,{2.5*\x*exp(-0.95*\x)});
+  \draw[dashed] (3.6,0) -- (3.6,2.3);
+  \fill[blue!12] (3.6,0) -- plot[domain=3.6:6,samples=40] (\x,{3.6*\x*exp(-1.45*\x)}) -- (6,0) -- cycle;
+  \node[right] at (1.35,1.55) {\small $T_1$};
+  \node[right] at (2.6,1.05) {\small $T_2 > T_1$};
+  \node[below] at (3.6,-0.05) {\small $E_{\mathrm{a}}$};
+  \node at (4.9,0.55) {\small 能量 $\ge E_{\mathrm{a}}$};
+\end{tikzpicture}
+\end{center}
+
+\vspace{-1mm}
+
+图中阴影面积为能量达到 $E_{\mathrm{a}}$ 的分子比例，温度由 $T_1$ 升到 $T_2$ 时该比例明显增大。
+
+（练习）温度升高时，速率常数 $k$ \fillin[增大][1.5cm]；对 $E_{\mathrm{a}}$ 较大的反应，$k$ 随温度的变化更 \fillin[显著][1.5cm]。温度改变时，速率方程的级数 \fillin[不变][1.5cm]。
+
+% ============================================================
+\section{均相催化（Homogeneous Catalysis）}
+
+\textbf{[催化剂]}\ 催化剂能提高反应速率，其作用是提供一条\textbf{活化能更低}的替代路径；催化剂在反应前后不被消耗。
+
+\textbf{[均相催化]} 催化剂与反应物处于\textbf{同一相}（如同为水溶液、同为气相），称\textbf{均相催化}（homogeneous catalysis）。均相催化常涉及氧化还原：催化剂离子先被还原，再被氧化回原状态。
+
+\textbf{[例：$\ce{Fe^{3+}}$ 催化碘离子与过二硫酸根的反应]}
+
+$$\ce{S2O8^{2-}(aq) + 2I-(aq) -> 2SO4^{2-}(aq) + I2(aq)}$$
+
+两种离子都带负电，相互排斥，直接碰撞所需能量很高，反应很慢。加入 $\ce{Fe^{3+}}$ 后分两步进行：
+
+$$\ce{2Fe^{3+} + 2I- -> 2Fe^{2+} + I2}$$
+$$\ce{2Fe^{2+} + S2O8^{2-} -> 2Fe^{3+} + 2SO4^{2-}}$$
+
+$\ce{Fe^{3+}}$ 先在第一步被还原为 $\ce{Fe^{2+}}$，再在第二步被氧化回 $\ce{Fe^{3+}}$，两步的活化能都低于原反应。
+
+\vspace{1mm}
+
+\begin{center}
+\begin{tikzpicture}[font=\footnotesize, x=1cm, y=1cm]
+  \draw[->,thick] (0,0) -- (6.6,0) node[below left] {反应进程};
+  \draw[->,thick] (0,0) -- (0,3.4) node[left] {能量};
+  % 未催化
+  \draw[thick,dashed] (0.2,1.05) .. controls (1.2,1.05) and (1.5,2.95) .. (2.4,2.95)
+    .. controls (3.3,2.95) and (4.0,0.40) .. (5.9,0.35);
+  % 催化
+  \draw[thick] (0.2,1.05) .. controls (0.7,1.05) and (0.8,1.95) .. (1.15,1.95)
+    .. controls (1.5,1.95) and (1.6,1.35) .. (1.95,1.35)
+    .. controls (2.3,1.35) and (2.45,2.00) .. (2.8,2.00)
+    .. controls (3.15,2.00) and (3.4,0.40) .. (4.2,0.37)
+    .. controls (4.9,0.36) and (5.4,0.35) .. (5.9,0.35);
+  \node[above,fill=white,inner sep=1pt] at (2.4,2.95) {\small 未催化};
+  \node[fill=white,inner sep=1.2pt] at (1.15,2.14) {\small 1};
+  \node[fill=white,inner sep=1.2pt] at (2.80,2.20) {\small 2};
+\end{tikzpicture}
+\end{center}
+
+\vspace{-1mm}
+
+图中实线的两个峰为催化路径：峰 1 对应 $\ce{Fe^{3+} -> Fe^{2+}}$，峰 2 对应 $\ce{Fe^{2+} -> Fe^{3+}}$；虚线的单峰为未催化的反应，其能垒明显更高。
+
+\textbf{[$\ce{NO}$ 催化 $\ce{SO2}$ 氧化]} 化石燃料燃烧生成 $\ce{SO2}$，它在空气中被氧化为 $\ce{SO3}$，再溶于雨水形成硫酸（酸雨）。氮的氧化物能催化这一氧化：
+
+$$\ce{NO2 + SO2 -> SO3 + NO} \qquad\qquad \ce{NO + \frac{1}{2}O2 -> NO2}$$
+
+$\ce{NO2}$ 被 $\ce{SO2}$ 还原为 $\ce{NO}$，$\ce{NO}$ 又被氧气氧化回 $\ce{NO2}$，循环往复，$\ce{NO2}$ 起均相催化剂的作用。
+
+% ============================================================
+\section{多相催化（Heterogeneous Catalysis）}
+
+\textbf{[多相催化]} 催化剂与反应物处于\textbf{不同相}，称\textbf{多相催化}（heterogeneous catalysis）。最常见的是\textbf{固体催化剂 + 气体（或液体）反应物}。
+
+\textbf{[作用方式]} 反应在固体表面进行，分四步：
+
+\vspace{1mm}
+
+\begin{center}
+\renewcommand{\arraystretch}{1.3}
+\begin{tabular}{!{\vrule width 0.6pt}p{0.08\textwidth}!{\vrule width 0.6pt}p{0.30\textwidth}!{\vrule width 0.6pt}p{0.50\textwidth}!{\vrule width 0.6pt}}
+\noalign{\hrule height 0.6pt}
+\makecell{步骤} & \makecell{过程} & \makecell{说明} \\
+\noalign{\hrule height 0.6pt}
+1 & 吸附（adsorption） & 反应物分子被吸附到催化剂表面 \\
+\noalign{\hrule height 0.6pt}
+2 & 削弱化学键 & 吸附使反应物内部的共价键减弱，易于断裂 \\
+\noalign{\hrule height 0.6pt}
+3 & 表面成键 & 相邻的原子在表面结合成新键，生成产物分子 \\
+\noalign{\hrule height 0.6pt}
+4 & 脱附（desorption） & 产物从表面脱附并扩散离开 \\
+\noalign{\hrule height 0.6pt}
+\end{tabular}
+\end{center}
+
+\vspace{1mm}
+
+\textbf{[实例]}
+
+\vspace{-2mm}
+
+\begin{itemize}
+\setlength{\itemsep}{-3pt}
+\item \textbf{合成氨（Haber 法）}：$\ce{N2(g) + 3H2(g) ->[Fe(s)] 2NH3(g)}$。铁是固体，反应物是气体，属多相催化。
+\item \textbf{过氧化氢分解}：$\ce{2H2O2(aq) ->[MnO2(s)] 2H2O(l) + O2(g)}$。
+\item \textbf{汽车尾气催化转化器}：以铂、钯、铑的细小颗粒作催化剂，把 $\ce{NO_x}$ 还原为 $\ce{N2}$，把 $\ce{CO}$ 氧化为 $\ce{CO2}$：
+$$\ce{2NO2 + 4CO -> N2 + 4CO2}$$
+\end{itemize}
+
+\vspace{1mm}
+
+\textbf{[两个要点]}
+
+\vspace{-2mm}
+
+\begin{itemize}
+\setlength{\itemsep}{-3pt}
+\item 催化剂只加快反应速率、缩短达到平衡的时间，\textbf{不改变平衡的位置}，因此不改变产率。
+\item 多相催化只发生在催化剂\textbf{表面}，把催化剂做成粉末或多孔结构可增大表面积，提高催化效率。
+\end{itemize}
+
+\begin{mdframed}
+\textbf{[例3]} 合成氨反应：
+
+$$\ce{N2(g) + 3H2(g) <=>[Fe(s)] 2NH3(g)}$$
+
+（1）判断该催化属于均相还是多相，并说明依据：\ansline{6cm}
+
+\vspace{1mm}
+
+（2）描述在铁表面发生的四个步骤：\ansline{8cm}
+
+\vspace{1mm}
+
+（3）使用催化剂能否提高 $\ce{NH3}$ 的平衡产率？为什么？\ansline{5cm}
+
+\begin{ansbox}
+（1）多相催化。铁是固体，$\ce{N2}$、$\ce{H2}$ 是气体，催化剂与反应物处于不同相。
+
+（2）吸附：$\ce{N2}$、$\ce{H2}$ 分子被吸附到铁表面；削弱化学键：吸附使 $\ce{N#N}$ 与 $\ce{H-H}$ 键减弱、断裂；表面成键：氮原子与氢原子在表面结合成 $\ce{NH3}$；脱附：$\ce{NH3}$ 从表面脱附并扩散离开。
+
+（3）不能。催化剂只改变反应速率、缩短达到平衡的时间，不改变平衡的位置，因此不改变平衡产率。
+\end{ansbox}
+\end{mdframed}
+
+\section*{本讲小结：机理、温度与催化}
+
+\vspace{1mm}
+
+\begin{center}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{!{\vrule width 0.6pt}p{0.18\textwidth}!{\vrule width 0.6pt}p{0.50\textwidth}!{\vrule width 0.6pt}p{0.20\textwidth}!{\vrule width 0.6pt}}
+\noalign{\hrule height 0.6pt}
+\makecell{类型} & \makecell{关键式 / 要点} & \makecell{注意} \\
+\noalign{\hrule height 0.6pt}
+决速步 & 多步反应中最慢的一步，决定总速率
+\newline{\small The slowest step in a reaction mechanism, which determines the rate of the overall reaction.} & 能垒最高的峰 \\
+\noalign{\hrule height 0.6pt}
+中间体 & 机理中先生成、后消耗，不出现在总反应式中
+\newline{\small A species formed in one step and used up in a later step of a reaction mechanism.} & 如 $\ce{N2O}$、$\ce{HIO}$ \\
+\noalign{\hrule height 0.6pt}
+催化剂 & 提高速率，提供更低 $E_{\mathrm{a}}$ 的替代路径，反应前后不变
+\newline{\small A substance that increases the rate of a reaction by providing an alternative pathway of lower activation energy.} & 不改变平衡位置 \\
+\noalign{\hrule height 0.6pt}
+均相催化 & 催化剂与反应物同相，常经两步氧化还原
+\newline{\small Catalysis in which the catalyst is in the same phase as the reactants.} & 如 $\ce{Fe^{3+}/Fe^{2+}}$ \\
+\noalign{\hrule height 0.6pt}
+多相催化 & 催化剂与反应物异相，在固体表面吸附、活化、脱附
+\newline{\small Catalysis in which the catalyst is in a different phase from the reactants.} & 如 $\ce{Fe}$、$\ce{MnO2}$、$\ce{Pt}$ \\
+\noalign{\hrule height 0.6pt}
+温度 & 温度升高，$k$ 增大，速率增大 & 只作定性解释 \\
+\noalign{\hrule height 0.6pt}
+\end{tabular}
+\end{center}
+
+\vspace{6mm}
+
+\section*{课后作业}
+
+\input{exercises/lecture14_ex}
+
+\input{exercises/answers/lecture14_ans}
+
+\input{appendix/lecture14_app}
