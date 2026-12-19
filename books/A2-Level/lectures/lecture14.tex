@@ -27,35 +27,7 @@
 
 \vspace{1mm}
 
-\textbf{[单分子与双分子]} 决速步只涉及一种分子，称\textbf{单分子}（unimolecular）；涉及两种分子（可以相同），称\textbf{双分子}（bimolecular）。例如 $\text{rate} = k[\ce{H+}]^2$ 的决速步是双分子步骤。
-
-\textbf{[能量图像]} 多步反应的能量剖面有多个峰，其中\textbf{最高}的峰对应决速步：
-
-\vspace{1mm}
-
-\begin{center}
-\begin{tikzpicture}[font=\footnotesize, x=1cm, y=1cm]
-  \draw[->,thick] (0,0) -- (6.6,0) node[below left] {反应进程};
-  \draw[->,thick] (0,0) -- (0,3.5) node[left] {能量};
-  \draw[thick] (0.2,1.15) .. controls (0.6,1.15) and (0.7,2.05) .. (1.0,2.05)
-    .. controls (1.3,2.05) and (1.4,1.45) .. (1.8,1.45)
-    .. controls (2.2,1.45) and (2.4,3.05) .. (2.8,3.05)
-    .. controls (3.2,3.05) and (3.5,0.55) .. (4.2,0.50)
-    .. controls (4.8,0.46) and (5.4,0.45) .. (5.8,0.45);
-  \draw[dashed] (1.0,2.05) -- (1.0,0);
-  \draw[dashed] (2.8,3.05) -- (2.8,0);
-  \node[below] at (1.0,-0.05) {\small 第一步};
-  \node[below] at (2.8,-0.05) {\small 第二步};
-  \node[above] at (2.8,3.05) {\small 决速步（能垒最高）};
-  \node[left] at (0.2,1.15) {\small 反应物};
-  \node[below] at (1.8,1.38) {\small 中间体};
-  \node[right] at (5.8,0.45) {\small 产物};
-\end{tikzpicture}
-\end{center}
-
-\textbf{[由速率方程判断多步]} 若实验测得的级数与化学方程式的系数不符、出现零级反应物或分数级，就说明反应不是一步完成，需用多步机理（含决速步）来解释。
-
-\newpage
+\textbf{[单分子与双分子]} 决速步只涉及一种分子，称\textbf{单分子}（unimolecular）；涉及两种分子（可以相同），称\textbf{双分子}（bimolecular）。
 
 \begin{mdframed}
 \textbf{[例1]}（教材原题）$\ce{NO}$ 与 $\ce{H2}$ 反应生成 $\ce{N2}$ 与水：
@@ -78,15 +50,11 @@ $$\ce{2NO(g) + 2H2(g) -> N2(g) + 2H2O(l)} \qquad \text{rate} = k[\ce{NO}]^2[\ce{
 \noalign{\hrule height 0.6pt}
 \end{tabular}
 
-\vspace{2mm}
+\vspace{1mm}
 
 （1）哪一步是决速步？\ansline{3cm}
 
-\vspace{1mm}
-
 （2）由该机理说明速率方程为什么是 $k[\ce{NO}]^2[\ce{H2}]$：\ansline{8cm}
-
-\vspace{1mm}
 
 （3）$\ce{N2O}$ 在机理中的作用：\ansline{6cm}
 
@@ -103,14 +71,44 @@ $$\text{rate} \propto [\ce{N2O2}][\ce{H2}] \propto [\ce{NO}]^2[\ce{H2}]$$
 \end{ansbox}
 \end{mdframed}
 
+\vspace{1mm}
+
+\needspace{6cm}
+
+\textbf{[能量图像]} 多步反应的能量剖面有多个峰，其中\textbf{最高}的峰对应决速步：
+
+\vspace{1mm}
+
+\begin{center}
+\begin{tikzpicture}[font=\footnotesize, x=0.92cm, y=0.92cm]
+  \draw[->,thick] (0,0) -- (6.6,0) node[below left] {反应进程};
+  \draw[->,thick] (0,0) -- (0,3.5) node[left] {能量};
+  \draw[thick] (0.2,1.15) .. controls (0.6,1.15) and (0.7,2.05) .. (1.0,2.05)
+    .. controls (1.3,2.05) and (1.4,1.45) .. (1.8,1.45)
+    .. controls (2.2,1.45) and (2.4,3.05) .. (2.8,3.05)
+    .. controls (3.2,3.05) and (3.5,0.55) .. (4.2,0.50)
+    .. controls (4.8,0.46) and (5.4,0.45) .. (5.8,0.45);
+  \draw[dashed] (1.0,2.05) -- (1.0,0);
+  \draw[dashed] (2.8,3.05) -- (2.8,0);
+  \node[below] at (1.0,-0.05) {\small 第一步};
+  \node[below] at (2.8,-0.05) {\small 第二步};
+  \node[above] at (2.8,3.05) {\small 决速步（能垒最高）};
+  \node[left] at (0.2,1.15) {\small 反应物};
+  \node[below] at (1.8,1.38) {\small 中间体};
+  \node[right] at (5.8,0.45) {\small 产物};
+\end{tikzpicture}
+\end{center}
+
+\vspace{-1mm}
+
+\textbf{[由速率方程判断多步]} 若实验测得的级数与化学方程式的系数不符、出现零级反应物或分数级，就说明反应不是一步完成，需用多步机理（含决速步）来解释。
+
 % ============================================================
 \section{中间体与催化剂的识别（Identifying Intermediates and Catalysts）}
 
 \textbf{[催化剂]} 若某物质\textbf{不在}总反应式中，却\textbf{出现在}速率方程中，则它是\textbf{催化剂}（catalyst）。它在某一步被消耗、在另一步又被重新生成。
 
 \textbf{[中间体]} 在机理中先生成、后消耗，且不出现在总反应式与速率方程中的物质，是\textbf{中间体}（intermediate）。
-
-\needspace{10cm}
 
 \begin{mdframed}
 \textbf{[例2]}（教材原题）丙酮与碘在酸催化下反应：
@@ -273,11 +271,7 @@ $\ce{NO2}$ 被 $\ce{SO2}$ 还原为 $\ce{NO}$，$\ce{NO}$ 又被氧气氧化回 
 $$\ce{2NO2 + 4CO -> N2 + 4CO2}$$
 \end{itemize}
 
-\vspace{1mm}
-
-\textbf{[两个要点]}
-
-\vspace{-2mm}
+\newpage
 
 \begin{itemize}
 \setlength{\itemsep}{-3pt}

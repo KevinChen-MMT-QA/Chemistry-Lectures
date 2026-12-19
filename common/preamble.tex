@@ -148,6 +148,10 @@
 \makeatletter
 \newcommand{\settitle}[1]{%
   \refstepcounter{lecturecounter}%
+  % 讲内 section 重新计数，故让超链接锚点名带上讲次，避免各讲锚点重名
+  \renewcommand{\theHsection}{\thelecturecounter.\arabic{section}}%
+  \phantomsection
+  \pdfbookmark[0]{第\chinese{lecturecounter}讲：#1}{lecture.\thelecturecounter}%
   \addcontentsline{lec}{lecture}{\protect\numberline{\thelecturecounter}#1}%
   {
     \vspace{9mm}
@@ -173,7 +177,12 @@
 \let\oldsection\section
 \makeatletter
 \newcommand{\lecturesection}[1]{%
+  % 先关闭自动书签，避免标题锚点落在上一页；标题后再手工生成书签与目录链接
+  \hypersetup{bookmarksdepth=0}%
   \oldsection{#1}%
+  \hypersetup{bookmarksdepth=5}%
+  \pdfbookmark[1]{#1}{sec.\thelecturecounter.\arabic{section}}%
+  \phantomsection
   \addcontentsline{lec}{subsection}{#1}%
 }
 \renewcommand{\section}{%
