@@ -1,0 +1,349 @@
+% ============================================================
+%  A2-Level Lecture 16：过渡元素（一）
+%  对应教材 Topic 28.1–28.2.6
+% ============================================================
+
+\newpage
+
+\settitle{过渡元素（一）：通性、氧化态与配合物（Transition Elements I）}
+
+\setcounter{section}{0}
+
+% ============================================================
+\section{过渡元素的定义（Definition）}
+
+\textbf{[过渡元素的定义]} 过渡元素（transition element）指能形成\textbf{一个或多个具有未充满 d 亚层的稳定离子}的 d 区元素：
+
+\textbf{[d 区与过渡元素不完全重合]} d 区包括周期表中第 3 至第 12 族，但并非所有 d 区元素都是过渡元素：
+
+\vspace{1mm}
+
+\begin{center}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}p{0.44\textwidth}!{\vrule width 0.6pt}}
+\noalign{\hrule height 0.6pt}
+\makecell{元素} & \makecell{常见离子} & \makecell{为什么不是过渡元素} \\
+\noalign{\hrule height 0.6pt}
+Sc & $\ce{Sc^{3+}}$：$[\ce{Ar}]\,3\mathrm{d}^0$ & 3d 亚层全空，没有 d 电子 \\
+\noalign{\hrule height 0.6pt}
+Zn & $\ce{Zn^{2+}}$：$[\ce{Ar}]\,3\mathrm{d}^{10}$ & 3d 亚层全充满，不是“未充满” \\
+\noalign{\hrule height 0.6pt}
+\end{tabular}
+\end{center}
+
+\vspace{1mm}
+
+\textbf{[四条通性]} 第一过渡系（Ti 到 Cu）的元素具有下列共同性质：
+
+\vspace{-2mm}
+
+\begin{itemize}
+\setlength{\itemsep}{-3pt}
+\item 具有\textbf{可变氧化态}（variable oxidation states）；
+\item 能作\textbf{催化剂}（catalysts）；
+\item 能形成\textbf{配合离子}（complex ions）；
+\item 能形成\textbf{有色化合物}（coloured compounds）。
+\end{itemize}
+
+\section{可变氧化态（Variable Oxidation States）}
+
+\textbf{[常见氧化态]}
+
+\vspace{1mm}
+
+\begin{center}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}}
+\noalign{\hrule height 0.6pt}
+\makecell{元素} & \makecell{常见氧化态} & \makecell{元素} & \makecell{常见氧化态} \\
+\noalign{\hrule height 0.6pt}
+Ti & $+3$, $+4$ & Mn & $+2$, $+4$, $+6$, $+7$ \\
+\noalign{\hrule height 0.6pt}
+V & $+2$, $+3$, $+4$, $+5$ & Fe & $+2$, $+3$ \\
+\noalign{\hrule height 0.6pt}
+Cr & $+3$, $+6$ & Co & $+2$, $+3$ \\
+\noalign{\hrule height 0.6pt}
+-- & -- & Ni & $+2$ \\
+\noalign{\hrule height 0.6pt}
+-- & -- & Cu & $+1$, $+2$ \\
+\noalign{\hrule height 0.6pt}
+\end{tabular}
+\end{center}
+
+\vspace{1mm}
+
+\textbf{[失去电子的顺序]} 过渡元素形成离子时，先失去 \textbf{4s} 电子，再失去 \textbf{3d} 电子。例如
+
+$$\ce{Fe}\ ([\ce{Ar}]\,3\mathrm{d}^6\,4\mathrm{s}^2)\ \longrightarrow\ \ce{Fe^{2+}}\ ([\ce{Ar}]\,3\mathrm{d}^6)\ \longrightarrow\ \ce{Fe^{3+}}\ ([\ce{Ar}]\,3\mathrm{d}^5)$$
+
+因此大多数过渡元素最稳定的氧化态是 +2，因为只需失去最外层的两个 4s 电子。$\ce{Mn^{2+}}$（$3\mathrm{d}^5$）与 $\ce{Zn^{2+}}$（$3\mathrm{d}^{10}$）分别具有半充满与全充满的稳定结构。
+
+\textbf{[最高氧化态]} 从 Ti 到 Mn，最高氧化态依次升高，等于\textbf{族序数}：Ti +4、V +5、Cr +6、Mn +7，此时 4s 与 3d 电子全部失去。Mn 之后，3d 电子已超过半充满，再全部失去所需能量过高，最高氧化态反而下降。
+
+\textbf{[连续电离能的证据]} 以 Ti 与 V 为例，相邻两级电离能之间没有巨大的突跃：
+
+\vspace{1mm}
+
+\begin{center}
+\begin{tikzpicture}[font=\scriptsize, x=1cm, y=1cm]
+  \draw[->,thick] (0,0) -- (8.4,0) node[below left] {连续电离级数};
+  \draw[->,thick] (0,0) -- (0,3.8) node[left] {电离能};
+  \foreach \y/\t in {1/5000,2/10000,3/15000}{
+    \draw[dashed,gray] (0,\y) -- (7.9,\y);
+    \node[left] at (0,\y) {\t};
+  }
+  \foreach \x in {1,...,7}{\draw (\x,0.04) -- (\x,-0.04) node[below] {\x};}
+  % Ti
+  \draw[thick,blue!70!black,mark=*,mark size=1.3pt]
+    plot coordinates {(1,0.132) (2,0.262) (3,0.530) (4,0.835) (5,1.916) (6,2.46) (7,2.92)};
+  % V
+  \draw[thick,orange!85!black,mark=square*,mark size=1.2pt]
+    plot coordinates {(1,0.130) (2,0.283) (3,0.566) (4,0.921) (5,2.12) (6,2.72) (7,3.24)};
+  \node[blue!70!black] at (2.1,0.55) {Ti};
+  \node[orange!85!black] at (3.3,0.30) {V};
+\end{tikzpicture}
+\end{center}
+
+\vspace{-1mm}
+
+前 4 级电离能上升平缓（3d 与 4s 能量相近），第 5 级起才明显变陡（开始破坏较稳定的 3d 亚层）。正因为相邻氧化态之间的能量差不大，过渡元素才能以多种氧化态存在。
+
+\textbf{[水溶液中的稳定性]} 相邻两种氧化态之间的标准电极电势适中（如 $\ce{Fe^{3+} + e- <=> Fe^{2+}}$，$E^{\ominus} = +0.77\ \mathrm{V}$），两种离子都能在水溶液中稳定存在，且可以互相转化。
+
+% ============================================================
+\section{催化作用（Catalytic Activity）}
+
+\textbf{[两个结构原因]}
+
+\vspace{-2mm}
+
+\begin{itemize}
+\setlength{\itemsep}{-3pt}
+\item \textbf{可变氧化态}：催化剂先被氧化（或还原），再被还原（或氧化）回原状态，构成一个循环，使反应分两步进行，每一步的活化能都更低。
+\item \textbf{空的 d 轨道}：能量上可及的 d 轨道能接受配体（反应物分子）的孤对电子，形成配位键，把反应物吸附在表面并使其中的化学键减弱。
+\end{itemize}
+
+\vspace{1mm}
+
+\textbf{[均相催化]} 催化剂与反应物同相，通常通过氧化还原循环实现。例如 $\ce{Fe^{2+}}$ 催化过二硫酸根氧化碘离子：
+
+$$\ce{S2O8^{2-} + 2I- -> 2SO4^{2-} + I2}$$
+
+分两步进行，$\ce{Fe^{2+}}$ 先被氧化为 $\ce{Fe^{3+}}$，再被还原回 $\ce{Fe^{2+}}$：
+
+$$\ce{2Fe^{2+} + S2O8^{2-} -> 2Fe^{3+} + 2SO4^{2-}}$$
+$$\ce{2Fe^{3+} + 2I- -> 2Fe^{2+} + I2}$$
+
+\textbf{[多相催化]} 催化剂与反应物异相，反应在固体表面进行。以合成氨为例：
+
+$$\ce{N2(g) + 3H2(g) <=>[Fe(s)] 2NH3(g)}$$
+
+\vspace{-1mm}
+
+过程为：$\ce{N2}$ 与 $\ce{H2}$ 分子吸附到铁表面 → 铁的空 d 轨道接受孤对电子形成配位键，使 $\ce{N#N}$ 与 $\ce{H-H}$ 键减弱、断裂 → 表面上的 N、H 原子结合成 $\ce{NH3}$ → $\ce{NH3}$ 脱附。吸附使反应物在表面的局部浓度升高，且断键所需能量降低，故速率增大。
+
+\textbf{[其他实例]} 镍催化烯烃加氢；$\ce{MnO2}$ 催化 $\ce{H2O2}$ 分解；铂、钯、铑催化汽车尾气中 $\ce{CO}$ 与 $\ce{NO_x}$ 的转化。
+
+% ============================================================
+\section{配体与配合物（Ligands and Complex Ions）}
+
+\textbf{[配位键]} 由一个原子提供孤对电子、另一个原子提供空轨道而形成的共价键，称\textbf{配位键}（dative covalent bond，coordinate bond）。
+
+\textbf{[配体]} 含有孤对电子、能通过配位键与中心金属原子（或离子）结合的分子或离子，称\textbf{配体}（ligand）。
+
+\textbf{[配合物]} 由中心金属原子（或离子）与一个或多个配体结合而成的分子或离子，称\textbf{配合物}（complex）。
+
+例如 $\ce{Fe^{2+}}$ 在水溶液中与 6 个水分子配位：
+
+$$\ce{Fe^{2+}(aq) + 6H2O(l) -> [Fe(H2O)6]^{2+}(aq)}$$
+
+水分子通过氧原子上的孤对电子与 $\ce{Fe^{2+}}$ 的空轨道成键，6 个水分子就是 6 个配体。
+
+\textbf{[配体的分类]} 按一个配体所能形成的配位键数目分类：
+
+\vspace{1mm}
+
+\begin{center}
+\renewcommand{\arraystretch}{1.3}
+\begin{tabular}{!{\vrule width 0.6pt}p{0.20\textwidth}!{\vrule width 0.6pt}p{0.14\textwidth}!{\vrule width 0.6pt}p{0.48\textwidth}!{\vrule width 0.6pt}}
+\noalign{\hrule height 0.6pt}
+\makecell{类型} & \makecell{配位键数} & \makecell{实例} \\
+\noalign{\hrule height 0.6pt}
+单齿（monodentate） & 1 & $\ce{H2O}$、$\ce{NH3}$、$\ce{Cl-}$、$\ce{CN-}$、$\ce{SCN-}$ \\
+\noalign{\hrule height 0.6pt}
+双齿（bidentate） & 2 & 1,2-二氨基乙烷 $\ce{H2NCH2CH2NH2}$（简写 en）；乙二酸根 $\ce{C2O4^{2-}}$（简写 ox） \\
+\noalign{\hrule height 0.6pt}
+多齿（polydentate） & $>2$ & 乙二胺四乙酸根 $\ce{EDTA^{4-}}$（六齿） \\
+\noalign{\hrule height 0.6pt}
+\end{tabular}
+\end{center}
+
+\vspace{1mm}
+
+\textbf{[配合物的电荷]} 配合离子的电荷等于中心离子电荷与全部配体电荷之和：
+
+$$\text{charge of complex} = \text{charge of metal ion} + \sum \text{charge of ligands}$$
+
+例如 $\ce{[CuCl4]^{2-}}$：$+2 + 4\times(-1) = -2$；$\ce{[Fe(CN)6]^{4-}}$：$+2 + 6\times(-1) = -4$。
+
+\begin{mdframed}
+\textbf{[例1]}（教材原题）$\ce{CN-}$ 是单齿配体。下表给出两种只含 $\ce{CN-}$ 配体的配合离子，请补全：
+
+\vspace{1mm}
+
+\begin{center}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}}
+\noalign{\hrule height 0.6pt}
+\makecell{中心离子} & \makecell{配位数} & \makecell{配合离子化学式} & \makecell{配合离子电荷} \\
+\noalign{\hrule height 0.6pt}
+$\ce{Ag+}$ & 2 & \fillin[][3cm] & \fillin[][1.5cm] \\
+\noalign{\hrule height 0.6pt}
+$\ce{Fe^{2+}}$ & \fillin[][1.5cm] & \fillin[][3cm] & $4-$ \\
+\noalign{\hrule height 0.6pt}
+\end{tabular}
+\end{center}
+
+\end{mdframed}
+
+% ============================================================
+\section{配位数与空间构型（Coordination Number and Shape）}
+
+\textbf{[配位数]} 与中心金属离子直接成键的配位原子的数目，称\textbf{配位数}（coordination number）。单齿配体的配位数等于配体数；双齿配体一个分子占用 2 个配位位置。
+
+\textbf{[四种常见构型]}
+
+\vspace{1mm}
+
+\begin{center}
+\begin{tikzpicture}[font=\scriptsize, x=1cm, y=1cm]
+  % 线性
+  \draw[thick] (0,1.2) -- (2.0,1.2);
+  \fill (0,1.2) circle (0.07); \fill (2.0,1.2) circle (0.07);
+  \fill (1.0,1.2) circle (0.10);
+  \node[align=center] at (1.0,-0.25) {配位数 2\\直线形 $180^{\circ}$};
+  % 四面体
+  \draw[thick] (4.8,1.2) -- (4.8,2.15);
+  \draw[thick] (4.8,1.2) -- (3.95,0.65);
+  \draw[thick] (4.8,1.2) -- (5.60,0.45);
+  \draw[thick,dashed] (4.8,1.2) -- (4.45,0.35);
+  \fill (4.8,1.2) circle (0.10);
+  \foreach \p in {(4.8,2.15),(3.95,0.65),(5.60,0.45),(4.45,0.35)}{\fill \p circle (0.06);}
+  \node[align=center] at (4.8,-0.25) {配位数 4\\四面体 $109.5^{\circ}$};
+  % 平面正方形
+  \draw[thick] (8.6,0.4) -- (8.6,2.0);
+  \draw[thick] (7.8,1.2) -- (9.4,1.2);
+  \draw[thick,blue!60] (7.8,0.4) -- (9.4,0.4) -- (9.4,2.0) -- (7.8,2.0) -- cycle;
+  \fill (8.6,1.2) circle (0.10);
+  \foreach \p in {(8.6,0.4),(8.6,2.0),(7.8,1.2),(9.4,1.2)}{\fill \p circle (0.06);}
+  \node[align=center] at (8.6,-0.25) {配位数 4\\平面正方形 $90^{\circ}$};
+  % 八面体
+  \draw[thick] (12.8,0.2) -- (12.8,2.2);
+  \draw[thick] (11.8,1.2) -- (13.8,1.2);
+  \draw[thick] (12.8,1.2) -- (12.2,0.6);
+  \draw[thick] (12.8,1.2) -- (13.4,0.6);
+  \draw[thick] (12.8,1.2) -- (12.2,1.8);
+  \draw[thick] (12.8,1.2) -- (13.4,1.8);
+  \fill (12.8,1.2) circle (0.10);
+  \foreach \p in {(12.8,0.2),(12.8,2.2),(11.8,1.2),(13.8,1.2),(12.2,0.6),(13.4,0.6),(12.2,1.8),(13.4,1.8)}{\fill \p circle (0.06);}
+  \node[align=center] at (12.8,-0.25) {配位数 6\\八面体 $90^{\circ}$};
+\end{tikzpicture}
+\end{center}
+
+\vspace{-1mm}
+
+\begin{center}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{!{\vrule width 0.6pt}c!{\vrule width 0.6pt}p{0.22\textwidth}!{\vrule width 0.6pt}p{0.16\textwidth}!{\vrule width 0.6pt}p{0.28\textwidth}!{\vrule width 0.6pt}}
+\noalign{\hrule height 0.6pt}
+\makecell{配位数} & \makecell{构型} & \makecell{键角} & \makecell{实例} \\
+\noalign{\hrule height 0.6pt}
+2 & 直线形 & $180^{\circ}$ & $\ce{[Ag(NH3)2]+}$、$\ce{[Ag(CN)2]-}$ \\
+\noalign{\hrule height 0.6pt}
+4 & 四面体 & $109.5^{\circ}$ & $\ce{[CuCl4]^{2-}}$、$\ce{[CoCl4]^{2-}}$、$\ce{[Ni(CO)4]}$ \\
+\noalign{\hrule height 0.6pt}
+4 & 平面正方形 & $90^{\circ}$ & $\ce{[Ni(CN)4]^{2-}}$、$\ce{[PtCl4]^{2-}}$、$\ce{Pt(NH3)2Cl2}$ \\
+\noalign{\hrule height 0.6pt}
+6 & 八面体 & $90^{\circ}$ & $\ce{[Fe(H2O)6]^{2+}}$、$\ce{[Cu(NH3)4(H2O)2]^{2+}}$ \\
+\noalign{\hrule height 0.6pt}
+\end{tabular}
+\end{center}
+
+\vspace{1mm}
+
+\textbf{[配位数为 4 时的两种构型]} 4 配位的配合物可以是四面体，也可以是平面正方形，取决于中心离子与配体：
+
+\vspace{-2mm}
+
+\begin{itemize}
+\setlength{\itemsep}{-3pt}
+\item $\mathrm{d}^{8}$ 离子（如 $\ce{Ni^{2+}}$、$\ce{Pd^{2+}}$、$\ce{Pt^{2+}}$）倾向于形成\textbf{平面正方形}；
+\item $\mathrm{d}^{10}$ 离子或多数其它情况倾向于形成\textbf{四面体}，配体较大（如 $\ce{Cl-}$）时尤其如此。
+\end{itemize}
+
+\begin{mdframed}
+\textbf{[例2]}（教材原题）镍能形成多种配合物。
+
+\vspace{1mm}
+
+（1）$\ce{Ni}$ 与一氧化碳（单齿配体）形成四面体配合物 E，写出 E 的化学式：\ansline{5cm}
+
+\vspace{1mm}
+
+（2）$\ce{Ni^{2+}}$ 与乙二酸根离子（双齿配体）形成八面体配合物 F，写出 F 的化学式与电荷：
+
+\ansline{7cm}
+
+\vspace{1mm}
+
+（3）说明（2）中配位数与配体数的关系：\ansline{5cm}
+
+\begin{ansbox}
+（1）配位数为 4，故 E 为 $\ce{[Ni(CO)4]}$，电荷为 0。
+
+（2）八面体的配位数为 6，每个乙二酸根是双齿配体，占用 2 个配位位置，故需 3 个 $\ce{C2O4^{2-}}$：F 为 $\ce{[Ni(C2O4)3]^{4-}}$，电荷 $= +2 + 3\times(-2) = -4$。
+
+（3）配位数是配位原子的数目，等于 6；配体数是配体分子的数目，等于 3。每个双齿配体提供 2 个配位原子，故配位数是配体数的 2 倍。
+\end{ansbox}
+\end{mdframed}
+
+\section*{本讲小结：过渡元素的通性与配合物}
+
+\vspace{1mm}
+
+\begin{center}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{!{\vrule width 0.6pt}p{0.16\textwidth}!{\vrule width 0.6pt}p{0.54\textwidth}!{\vrule width 0.6pt}p{0.20\textwidth}!{\vrule width 0.6pt}}
+\noalign{\hrule height 0.6pt}
+\makecell{要点} & \makecell{内容} & \makecell{注意} \\
+\noalign{\hrule height 0.6pt}
+过渡元素 & 能形成未充满 d 亚层稳定离子的 d 区元素
+\newline{\small A d-block element that forms one or more stable ions with an incomplete d subshell.} & Sc、Zn 除外 \\
+\noalign{\hrule height 0.6pt}
+配体 & 有孤对电子、能形成配位键的物种
+\newline{\small A species that contains a lone pair of electrons that forms a dative covalent bond to a central metal atom or ion.} & 单齿、双齿、多齿 \\
+\noalign{\hrule height 0.6pt}
+配合物 & 中心金属离子被一个或多个配体包围
+\newline{\small A molecule or ion formed by a central metal atom or ion surrounded by one or more ligands.} & 配体以配位键相连 \\
+\noalign{\hrule height 0.6pt}
+单齿配体 & 只形成一个配位键，如 $\ce{H2O}$、$\ce{NH3}$、$\ce{Cl-}$
+\newline{\small A ligand that forms one dative covalent bond to a central metal ion.} & 配位数 $=$ 配体数 \\
+\noalign{\hrule height 0.6pt}
+双齿配体 & 形成两个配位键，如 en、$\ce{C2O4^{2-}}$
+\newline{\small A ligand that forms two dative covalent bonds to the same central metal ion.} & 占 2 个配位位置 \\
+\noalign{\hrule height 0.6pt}
+配位数 & 与中心离子成键的配位原子数
+\newline{\small The number of dative covalent bonds from ligands to the central metal ion.} & 常见 2、4、6 \\
+\noalign{\hrule height 0.6pt}
+\end{tabular}
+\end{center}
+
+\needspace{7cm}
+
+\section*{课后作业}
+
+\input{exercises/lecture16_ex}
+
+\input{exercises/answers/lecture16_ans}
+
+\input{appendix/lecture16_app}

@@ -1,0 +1,324 @@
+% ============================================================
+%  A2-Level Lecture 17：过渡元素（二）
+%  对应教材 Topic 28.2.7–28.4
+% ============================================================
+
+\newpage
+
+\settitle{过渡元素（二）：稳定常数、配体交换与异构（Transition Elements II）}
+
+\setcounter{section}{0}
+
+% ============================================================
+\section{稳定常数（Stability Constants）}
+
+\textbf{[定义]} 中心离子与配体结合生成配合物的平衡常数，称配合物的\textbf{稳定常数}（stability constant），记作 $K_{\mathrm{stab}}$。例如 $\ce{[Cu(H2O)6]^{2+}}$ 与 $\ce{Cl-}$ 发生配体交换：
+
+$$\ce{[Cu(H2O)6]^{2+} + 4Cl- <=> [CuCl4]^{2-} + 6H2O}$$
+
+$$K_{\mathrm{stab}} = \frac{[\ce{CuCl4^{2-}}]}{[\ce{Cu(H2O)6^{2+}}][\ce{Cl-}]^4}$$
+
+\textbf{[表达式要点]}
+
+\vspace{-2mm}
+
+\begin{itemize}
+\setlength{\itemsep}{-3pt}
+\item 水不写入平衡表达式（它是溶剂，浓度近似恒定）；
+\item 配体的浓度取\textbf{配位数的幂}，如 $\ce{Cl-}$ 的指数为 4；
+\item $K_{\mathrm{stab}}$ 越大，配合物越稳定，配体与中心离子的结合越强。
+\end{itemize}
+
+\vspace{1mm}
+
+\textbf{[配体强度]} 同一中心离子与不同配体形成配合物时，$K_{\mathrm{stab}}$ 的大小反映配体的结合能力。$\ce{Cu^{2+}}$ 的几种配合物数据如下（$\log K_{\mathrm{stab}}$ 越大越稳定）：
+
+\vspace{1mm}
+
+\begin{center}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}}
+\noalign{\hrule height 0.6pt}
+\makecell{配体} & \makecell{$\log K_{\mathrm{stab}}$} & \makecell{说明} \\
+\noalign{\hrule height 0.6pt}
+$\ce{Cl-}$ & 5.6 & 单齿，最弱 \\
+\noalign{\hrule height 0.6pt}
+$\ce{NH3}$ & 13.1 & 单齿，较强 \\
+\noalign{\hrule height 0.6pt}
+2-羟基苯甲酸根 & 16.9 & 双齿 \\
+\noalign{\hrule height 0.6pt}
+1,2-二羟基苯 & 25.0 & 双齿，最强 \\
+\noalign{\hrule height 0.6pt}
+\end{tabular}
+\end{center}
+
+\vspace{1mm}
+
+\textbf{[双齿配体为何更稳定]} 双齿配体用一个分子同时占据两个配位位置，要使配合物解离，必须\textbf{同时断开两条键}，概率远小于断开一条键；而且一个双齿配体取代两个水分子，使体系中的粒子数增加、熵增大。因此双齿、多齿配体形成的配合物通常比单齿配体更稳定。
+
+\textbf{[比较方法]} 若 $\log K_{\mathrm{stab}}$ 相差 1，则 $K_{\mathrm{stab}}$ 相差 10 倍；相差 3 则相差 $10^3$ 倍。
+
+\begin{mdframed}
+\textbf{[例1]}（教材原题）镉能形成配合物。$\ce{[Cd(CH3NH2)4]^{2+}}$ 的 $K_{\mathrm{stab}} = 3.5\times10^6$，$\ce{[Cd(en)]^{2+}}$ 的 $K_{\mathrm{stab}} = 4.0\times10^{10}$。
+
+\vspace{1mm}
+
+（1）从结构上说明 $\ce{CH3NH2}$ 为什么是单齿配体：\ansline{7cm}
+
+\vspace{1mm}
+
+（2）比较两种配合物的稳定性，并说明原因：\ansline{8cm}
+
+\begin{ansbox}
+（1）$\ce{CH3NH2}$ 分子中只有氮原子上有一对孤对电子，只能形成一个配位键，所以是单齿配体。
+
+（2）$\ce{[Cd(en)]^{2+}}$ 更稳定（$K_{\mathrm{stab}}$ 大 $10^4$ 倍以上）。en 是双齿配体，一个分子同时形成两个配位键；要使配合物解离必须同时断开两条键，概率小得多，且一个 en 取代两个单齿配体使粒子数增加、熵增大。因此双齿配体形成的配合物更稳定。
+\end{ansbox}
+\end{mdframed}
+
+% ============================================================
+\section{配体交换（Ligand Exchange）}
+
+\textbf{[定义]} 配合物中的配体被另一种配体取代，生成新的配合物，称\textbf{配体交换}（ligand exchange）或配体取代。交换能否发生取决于两者稳定常数的大小：只有生成 $K_{\mathrm{stab}}$ 更大（更稳定）的配合物，交换才能进行（见第 1 节）。
+
+\textbf{[铜(II)的配合物]} $\ce{Cu^{2+}}$ 在水溶液中以淡蓝色的 $\ce{[Cu(H2O)6]^{2+}}$ 存在。加入不同的配体，发生一系列配体交换：
+
+\vspace{1mm}
+
+\begin{center}
+\renewcommand{\arraystretch}{1.35}
+\begin{tabular}{!{\vrule width 0.6pt}p{0.10\textwidth}!{\vrule width 0.6pt}p{0.56\textwidth}!{\vrule width 0.6pt}p{0.24\textwidth}!{\vrule width 0.6pt}}
+\noalign{\hrule height 0.6pt}
+\makecell{加入} & \makecell{反应} & \makecell{现象} \\
+\noalign{\hrule height 0.6pt}
+$\ce{NH3}$（过量） & $\ce{[Cu(H2O)6]^{2+} + 4NH3 <=> [Cu(NH3)4(H2O)2]^{2+} + 4H2O}$ & 淡蓝 $\to$ 深蓝溶液 \\
+\noalign{\hrule height 0.6pt}
+$\ce{OH-}$ & $\ce{[Cu(H2O)6]^{2+} + 2OH- -> Cu(H2O)4(OH)2(s) + 2H2O}$ & 淡蓝色沉淀 \\
+\noalign{\hrule height 0.6pt}
+$\ce{Cl-}$（浓盐酸） & $\ce{[Cu(H2O)6]^{2+} + 4Cl- <=> [CuCl4]^{2-} + 6H2O}$ & 蓝 $\to$ 黄（绿）溶液 \\
+\noalign{\hrule height 0.6pt}
+\end{tabular}
+\end{center}
+
+\vspace{1mm}
+
+\textbf{[钴(II)的配合物]} $\ce{Co^{2+}}$ 在水溶液中以粉红色的 $\ce{[Co(H2O)6]^{2+}}$ 存在：
+
+\vspace{1mm}
+
+\begin{center}
+\renewcommand{\arraystretch}{1.35}
+\begin{tabular}{!{\vrule width 0.6pt}p{0.10\textwidth}!{\vrule width 0.6pt}p{0.56\textwidth}!{\vrule width 0.6pt}p{0.24\textwidth}!{\vrule width 0.6pt}}
+\noalign{\hrule height 0.6pt}
+\makecell{加入} & \makecell{反应} & \makecell{现象} \\
+\noalign{\hrule height 0.6pt}
+$\ce{NH3}$（过量） & $\ce{[Co(H2O)6]^{2+} + 6NH3 <=> [Co(NH3)6]^{2+} + 6H2O}$ & 粉红 $\to$ 棕色溶液 \\
+\noalign{\hrule height 0.6pt}
+$\ce{OH-}$ & $\ce{[Co(H2O)6]^{2+} + 2OH- -> Co(H2O)4(OH)2(s) + 2H2O}$ & 蓝色沉淀 \\
+\noalign{\hrule height 0.6pt}
+$\ce{Cl-}$（浓盐酸） & $\ce{[Co(H2O)6]^{2+} + 4Cl- <=> [CoCl4]^{2-} + 6H2O}$ & 粉红 $\to$ 蓝色溶液 \\
+\noalign{\hrule height 0.6pt}
+\end{tabular}
+\end{center}
+
+\vspace{1mm}
+
+\textbf{[颜色汇总]}
+
+\vspace{1mm}
+
+\begin{center}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}}
+\noalign{\hrule height 0.6pt}
+\makecell{配体} & \makecell{$\ce{Cu^{2+}}$ 配合物} & \makecell{颜色} & \makecell{$\ce{Co^{2+}}$ 配合物 / 颜色} \\
+\noalign{\hrule height 0.6pt}
+$\ce{H2O}$ & $\ce{[Cu(H2O)6]^{2+}}$ & 淡蓝 & $\ce{[Co(H2O)6]^{2+}}$ 粉红 \\
+\noalign{\hrule height 0.6pt}
+$\ce{NH3}$ & $\ce{[Cu(NH3)4(H2O)2]^{2+}}$ & 深蓝 & $\ce{[Co(NH3)6]^{2+}}$ 棕色 \\
+\noalign{\hrule height 0.6pt}
+$\ce{OH-}$ & $\ce{Cu(H2O)4(OH)2}$ & 淡蓝沉淀 & $\ce{Co(H2O)4(OH)2}$ 蓝色沉淀 \\
+\noalign{\hrule height 0.6pt}
+$\ce{Cl-}$ & $\ce{[CuCl4]^{2-}}$ & 黄（绿） & $\ce{[CoCl4]^{2-}}$ 蓝色 \\
+\noalign{\hrule height 0.6pt}
+\end{tabular}
+\end{center}
+
+\vspace{1mm}
+
+\textbf{[平衡移动]} 配体交换是\textbf{可逆}的。例如加浓盐酸生成 $\ce{[CuCl4]^{2-}}$ 后加水稀释，平衡左移，又变回蓝色的水合离子。加\textbf{过量}配体使平衡右移，是实验中观察到配合物颜色的常用手段。
+
+\begin{mdframed}
+\textbf{[例2]} 向硫酸铜(II)溶液中分别加入下列试剂，写出离子方程式并描述现象：
+
+\vspace{1mm}
+
+（1）过量氨水：\ansline{9cm}
+
+\vspace{1mm}
+
+（2）少量氢氧化钠溶液：\ansline{8cm}
+
+\vspace{1mm}
+
+（3）浓盐酸：\ansline{8cm}
+
+\begin{ansbox}
+（1）$$\ce{[Cu(H2O)6]^{2+} + 4NH3 <=> [Cu(NH3)4(H2O)2]^{2+} + 4H2O}$$
+
+先出现淡蓝色沉淀，氨水过量时沉淀溶解，得到深蓝色溶液。
+
+（2）$$\ce{[Cu(H2O)6]^{2+} + 2OH- -> Cu(H2O)4(OH)2(s) + 2H2O}$$
+
+生成淡蓝色（蓝色）沉淀。
+
+（3）$$\ce{[Cu(H2O)6]^{2+} + 4Cl- <=> [CuCl4]^{2-} + 6H2O}$$
+
+溶液由蓝色变为黄绿色（黄色）。
+\end{ansbox}
+\end{mdframed}
+
+% ============================================================
+\section{配合物的异构体（Isomerism in Complex Ions）}
+
+\textbf{[立体异构]} 分子式与成键方式都相同、只是原子在空间中的排列不同的异构体，称\textbf{立体异构体}（stereoisomers）。配合物的立体异构有两类：配体的空间排列不同，称\textbf{几何异构}（geometrical isomerism）；两种异构体互为镜像且不能重合，称\textbf{旋光异构}（optical isomerism）。
+
+\textbf{[几何异构]} 以 $\ce{Pt(NH3)2Cl2}$ 为例：两个 $\ce{NH3}$ 相邻为\textbf{顺式}（cis），相对为\textbf{反式}（trans）。
+
+\vspace{1mm}
+
+\begin{center}
+\begin{tikzpicture}[font=\scriptsize, x=1cm, y=1cm]
+  % cis
+  \begin{scope}[shift={(0,0)}]
+    \draw[thick,blue!55] (-0.8,0.8) -- (0.8,0.8) -- (0.8,-0.8) -- (-0.8,-0.8) -- cycle;
+    \draw[thick] (0,0.8) -- (0,0.35);
+    \draw[thick] (0,-0.8) -- (0,-0.35);
+    \draw[thick] (0.8,0) -- (0.35,0);
+    \draw[thick] (-0.8,0) -- (-0.35,0);
+    \fill (0,0) circle (0.10); \node[below right] at (0.02,-0.02) {Pt};
+    \node[above] at (0,0.85) {$\ce{NH3}$};
+    \node[below] at (0,-0.85) {$\ce{NH3}$};
+    \node[right] at (0.85,0) {$\ce{Cl}$};
+    \node[left] at (-0.85,0) {$\ce{Cl}$};
+    \node[below] at (0,-1.35) {顺式（cis）};
+  \end{scope}
+  % trans
+  \begin{scope}[shift={(4.6,0)}]
+    \draw[thick,blue!55] (-0.8,0.8) -- (0.8,0.8) -- (0.8,-0.8) -- (-0.8,-0.8) -- cycle;
+    \draw[thick] (0,0.8) -- (0,0.35);
+    \draw[thick] (0,-0.8) -- (0,-0.35);
+    \draw[thick] (0.8,0) -- (0.35,0);
+    \draw[thick] (-0.8,0) -- (-0.35,0);
+    \fill (0,0) circle (0.10);
+    \node[above] at (0,0.85) {$\ce{NH3}$};
+    \node[below] at (0,-0.85) {$\ce{Cl}$};
+    \node[right] at (0.85,0) {$\ce{NH3}$};
+    \node[left] at (-0.85,0) {$\ce{Cl}$};
+    \node[below] at (0,-1.35) {反式（trans）};
+  \end{scope}
+\end{tikzpicture}
+\end{center}
+
+\vspace{-1mm}
+
+顺铂（cis-platin）能与 DNA 结合、抑制癌细胞分裂，是重要的抗癌药物；反式异构体没有这种活性。这正说明几何异构体的性质可以差别很大。
+
+\textbf{[八面体的顺反异构]} 八面体配合物 $\ce{[Co(NH3)4Cl2]+}$ 中，两个 $\ce{Cl-}$ 相邻为顺式，相对（$180^{\circ}$）为反式。配体为 $\ce{MA3B3}$ 型（如 $\ce{[Co(NH3)3Cl3]}$）时还有\textbf{面式}（facial，三个相同配体占八面体的一个面）与\textbf{经式}（meridional，三个相同配体在同一子午面上）两种异构。
+
+\textbf{[出现几何异构的条件]} 配位数 4 的平面正方形、配位数 6 的八面体才可能有几何异构；\textbf{四面体}配合物（$\ce{MA2B2}$ 型）的四个位置彼此等价，任意两个配体都相邻，因此\textbf{没有}几何异构。
+
+\textbf{[旋光异构]} 若一个分子的\textbf{镜像}与其本身\textbf{不能重合}，则它与其镜像互为\textbf{对映体}（enantiomers），这种异构称\textbf{旋光异构}（optical isomerism）。一对对映体能使偏振光的振动面分别向相反方向旋转，故又称旋光异构体。
+
+\textbf{[八面体配合物的旋光异构]} 含双齿配体的八面体配合物常有一对对映体。例如 $\ce{[Ni(en)3]^{2+}}$：三个 en 像三片螺旋桨一样绕中心离子排列，有左旋与右旋两种，二者互为镜像且不能重合。
+
+\vspace{1mm}
+
+\begin{center}
+\begin{tikzpicture}[font=\scriptsize, x=1cm, y=1cm]
+  \foreach \s/\sc in {0/1, 5.4/-1}{
+    \begin{scope}[shift={(\s,0)}, xscale=\sc]
+      \fill (0,0) circle (0.10);
+      \foreach \a in {90,210,330}{
+        \begin{scope}[rotate=\a]
+          \draw[thick,orange!70!black] (0.12,0) -- (1.18,0.30);
+          \draw[thick,orange!70!black] (1.18,0.30) -- (1.62,-0.10);
+          \fill (1.18,0.30) circle (0.05);
+          \fill (1.62,-0.10) circle (0.05);
+        \end{scope}}
+    \end{scope}}
+  \node[below] at (0.8,-1.15) {左旋};
+  \node[below] at (6.2,-1.15) {右旋};
+  \draw[<->,thick,dashed,gray] (2.6,-0.5) -- (4.0,-0.5);
+  \node[below] at (3.3,-0.55) {镜像};
+\end{tikzpicture}
+\end{center}
+
+\vspace{-1mm}
+
+\textbf{[判断方法]} 若分子（或离子）有\textbf{对称面}或\textbf{对称中心}，则它与镜像可以重合，\textbf{没有}旋光异构。因此：
+
+\vspace{-2mm}
+
+\begin{itemize}
+\setlength{\itemsep}{-3pt}
+\item 顺式 $\ce{[Co(en)2Cl2]+}$ 没有对称面，有一对对映体；
+\item 反式 $\ce{[Co(en)2Cl2]+}$ 有对称面，\textbf{没有}旋光异构。
+\end{itemize}
+
+\begin{mdframed}
+\textbf{[例3]}（教材原题）
+
+\vspace{1mm}
+
+（1）$\ce{Pt(NH3)2Cl2}$ 有顺式与反式两种几何异构体。判断其中哪一个有抗癌活性：
+
+\ansline{5cm}
+
+\vspace{1mm}
+
+（2）$\ce{[Co(en)2Cl2]+}$ 的顺式与反式异构体中，哪一个存在旋光异构体？说明理由：
+
+\ansline{9cm}
+
+\begin{ansbox}
+（1）顺式（cis-platin）有抗癌活性，反式没有。
+
+（2）顺式存在旋光异构体。顺式 $\ce{[Co(en)2Cl2]+}$ 没有对称面，其镜像不能与原分子重合，故有一对对映体。
+
+反式 $\ce{[Co(en)2Cl2]+}$ 具有对称面（通过两个 $\ce{Cl}$ 与中心离子的平面），镜像可以重合，故没有旋光异构体。
+\end{ansbox}
+\end{mdframed}
+
+\section*{本讲小结：稳定常数、配体交换与异构}
+
+\vspace{1mm}
+
+\begin{center}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{!{\vrule width 0.6pt}p{0.16\textwidth}!{\vrule width 0.6pt}p{0.54\textwidth}!{\vrule width 0.6pt}p{0.20\textwidth}!{\vrule width 0.6pt}}
+\noalign{\hrule height 0.6pt}
+\makecell{主题} & \makecell{要点} & \makecell{注意} \\
+\noalign{\hrule height 0.6pt}
+稳定常数 & $K_{\mathrm{stab}}$ 越大越稳定，多齿配体更稳定
+\newline{\small The equilibrium constant for the formation of a complex from its ions and ligands.} & 水的浓度不写入 \\
+\noalign{\hrule height 0.6pt}
+配体交换 & 配体被取代，生成更稳定的配合物，颜色改变
+\newline{\small One ligand is replaced by another, giving a more stable complex.} & 过量配体使平衡右移 \\
+\noalign{\hrule height 0.6pt}
+几何异构 & 配体空间排列不同：顺式、反式
+\newline{\small Isomers with different spatial arrangements of ligands.} & 四面体无此异构 \\
+\noalign{\hrule height 0.6pt}
+旋光异构 & 与镜像不能重合，一对对映体
+\newline{\small Isomers that are non-superimposable mirror images.} & 有对称面则无 \\
+\noalign{\hrule height 0.6pt}
+\end{tabular}
+\end{center}
+
+\section*{课后作业}
+
+\input{exercises/lecture17_ex}
+
+\input{exercises/answers/lecture17_ans}
+
+\input{appendix/lecture17_app}

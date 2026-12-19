@@ -1,0 +1,398 @@
+% ============================================================
+%  A2-Level Lecture 15：第 2 族元素
+%  对应教材 Topic 27
+% ============================================================
+
+\newpage
+
+\settitle{第 2 族元素（Group 2）}
+
+\setcounter{section}{0}
+
+% ============================================================
+\section{电子构型与周期性趋势（Electronic Configuration and Periodic Trends）}
+
+第 2 族元素包括 Be、Mg、Ca、Sr、Ba、Ra。本讲讨论 \textbf{Mg 到 Ba} 四种元素及其化合物。
+
+\textbf{[电子构型]} 第 2 族元素的价电子构型都是 $n\mathrm{s}^2$：
+
+\vspace{1mm}
+
+\begin{center}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{!{\vrule width 0.6pt}c!{\vrule width 0.6pt}p{0.15\textwidth}!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}}
+\noalign{\hrule height 0.6pt}
+\makecell{元素} & \makecell[l]{英文名} & \makecell{电子构型} & \makecell{原子半径 / pm} & \makecell{第一电离能 / $\mathrm{kJ\,mol^{-1}}$} \\
+\noalign{\hrule height 0.6pt}
+Mg & magnesium & $[\ce{Ne}]\,3\mathrm{s}^2$ & 140--160 & 738 \\
+\noalign{\hrule height 0.6pt}
+Ca & calcium & $[\ce{Ar}]\,4\mathrm{s}^2$ & 174--197 & 590 \\
+\noalign{\hrule height 0.6pt}
+Sr & strontium & $[\ce{Kr}]\,5\mathrm{s}^2$ & 191--215 & 550 \\
+\noalign{\hrule height 0.6pt}
+Ba & barium & $[\ce{Xe}]\,6\mathrm{s}^2$ & 198--217 & 503 \\
+\noalign{\hrule height 0.6pt}
+\end{tabular}
+\end{center}
+
+\vspace{1mm}
+
+\textbf{[趋势]} 自上而下：
+
+\vspace{-2mm}
+
+\begin{itemize}
+\setlength{\itemsep}{-3pt}
+\item 增加一个电子层，原子半径\textbf{增大}，原子核对最外层电子的吸引减弱；
+\item 第一电离能\textbf{减小}，失去电子更容易，金属性（还原性）\textbf{增强}；
+\item 与水的反应由缓慢到剧烈：Mg 只与热水明显反应，Ca 与冷水较快反应，Sr、Ba 与冷水剧烈反应；
+\item 氧化物的碱性\textbf{增强}，氢氧化物的碱性也增强。
+\end{itemize}
+
+\vspace{1mm}
+
+\textbf{[氧化态只有 +2]} 第 2 族元素失去 $n\mathrm{s}^2$ 两个电子即达到稀有气体构型，再失去内层电子所需能量极高，因此它们在化合物中\textbf{只有 +2} 一种氧化态，没有可变氧化态（与过渡元素不同）。
+
+% ============================================================
+\section{离子极化（Ion Polarisation）}
+
+\textbf{[离子键模型的局限]} 离子键模型把离子看作\textbf{刚性球体}：阳离子带正电、阴离子带负电，二者靠静电引力结合，电荷均匀分布。
+
+\textbf{[极化]} 实际上，阳离子的正电荷会把阴离子的电子云\textbf{拉向自己}，使阴离子的电子云发生\textbf{变形}（distortion），不再呈球形。这种现象称为\textbf{离子极化}（ion polarisation）。
+
+\vspace{1mm}
+
+\begin{center}
+\begin{tikzpicture}[font=\footnotesize, x=1cm, y=1cm]
+  % 离子键模型
+  \draw[thick] (0.4,0.6) circle (0.42); \node at (0.4,0.6) {$2+$};
+  \draw[thick] (2.3,0.6) circle (0.62); \node at (2.3,0.6) {$-$};
+  \node[right] at (3.5,0.6) {离子键模型：阴离子为球形};
+  % 极化
+  \draw[thick] (0.4,-1.6) circle (0.42); \node at (0.4,-1.6) {$2+$};
+  \draw[thick] (0.85,-1.6) .. controls (1.55,-0.85) and (2.95,-0.85) .. (3.05,-1.6)
+    .. controls (2.95,-2.35) and (1.55,-2.35) .. (0.85,-1.6);
+  \node at (1.95,-1.6) {$-$};
+  \node[right] at (3.5,-1.6) {离子极化：电子云被拉向阳离子};
+\end{tikzpicture}
+\end{center}
+
+\vspace{-1mm}
+
+\begin{itemize}
+\setlength{\itemsep}{-3pt}
+\item \textbf{极化能力}（polarising power）：阳离子使阴离子电子云变形的能力。电荷越高、半径越小（电荷密度越大），极化能力越强。
+\item \textbf{可极化性}（polarisability）：阴离子电子云被极化的难易程度。电荷越高、半径越大，电子云越松散，越容易被极化。
+\end{itemize}
+
+\begin{center}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{!{\vrule width 0.6pt}p{0.22\textwidth}!{\vrule width 0.6pt}p{0.30\textwidth}!{\vrule width 0.6pt}p{0.32\textwidth}!{\vrule width 0.6pt}}
+\noalign{\hrule height 0.6pt}
+\makecell{比较对象} & \makecell{极化能力 / 可极化性} & \makecell{原因} \\
+\noalign{\hrule height 0.6pt}
+$\ce{Na+}$、$\ce{Mg^{2+}}$、$\ce{Al^{3+}}$ & $\ce{Al^{3+}} > \ce{Mg^{2+}} > \ce{Na+}$ & 半径相近，电荷越高极化能力越强 \\
+\noalign{\hrule height 0.6pt}
+$\ce{F-}$、$\ce{Cl-}$、$\ce{Br-}$、$\ce{I-}$ & $\ce{I-} > \ce{Br-} > \ce{Cl-} > \ce{F-}$ & 半径越大，电子云越易变形 \\
+\noalign{\hrule height 0.6pt}
+$\ce{Mg^{2+}}$ 到 $\ce{Ba^{2+}}$ & 依次减弱 & 电荷相同，半径依次增大 \\
+\noalign{\hrule height 0.6pt}
+\end{tabular}
+\end{center}
+
+\vspace{1mm}
+
+\textbf{[极化与共价特征]} 纯粹的离子键与纯粹的共价键是两个极端。阴离子被极化后，阳离子与阴离子之间出现一定程度的\textbf{电子云重叠}，键就带有\textbf{共价特征}（covalent character）。极化越强，共价特征越明显，化合物的性质（热稳定性、溶解度、熔点）随之偏离典型离子化合物的规律。
+
+\begin{mdframed}
+\textbf{[例1]} 判断下列各组中极化能力（或可极化性）较大的一方，并说明理由：
+
+\vspace{1mm}
+
+（1）$\ce{Mg^{2+}}$ 与 $\ce{Ba^{2+}}$ 的极化能力：\ansline{7cm}
+
+\vspace{1mm}
+
+（2）$\ce{Cl-}$ 与 $\ce{I-}$ 的可极化性：\ansline{7cm}
+
+\vspace{1mm}
+
+（3）$\ce{Na2CO3}$ 与 $\ce{MgCO3}$ 中，哪一个的碳酸根被极化得更厉害？\ansline{6cm}
+
+\begin{ansbox}
+（1）$\ce{Mg^{2+}}$ 较大。二者电荷相同，$\ce{Mg^{2+}}$ 半径小、电荷密度大，对阴离子电子云的吸引更强。
+
+（2）$\ce{I-}$ 较大。$\ce{I-}$ 半径更大，电子云离核更远、更松散，更容易被极化。
+
+（3）$\ce{MgCO3}$。$\ce{Mg^{2+}}$ 的电荷密度大于 $\ce{Na+}$，极化能力更强，碳酸根离子被极化得更厉害，故 $\ce{MgCO3}$ 的共价特征更明显、热稳定性更低。
+\end{ansbox}
+\end{mdframed}
+
+% ============================================================
+\section{碳酸盐与硝酸盐的热稳定性（Thermal Stability）}
+
+\textbf{[分解反应]} 第 2 族碳酸盐与硝酸盐受热分解，通式为
+
+$$\ce{MCO3(s) -> MO(s) + CO2(g)}$$
+
+$$\ce{2M(NO3)2(s) -> 2MO(s) + 4NO2(g) + O2(g)}$$
+
+\textbf{[稳定性趋势]} 自上而下，碳酸盐与硝酸盐\textbf{越来越稳定}，分解温度越来越高：
+
+\vspace{1mm}
+
+\begin{center}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}}
+\noalign{\hrule height 0.6pt}
+\makecell{碳酸盐} & \makecell{分解温度 / $^{\circ}\mathrm{C}$} & \makecell{分解反应的 $\Delta H$ / $\mathrm{kJ\,mol^{-1}}$} \\
+\noalign{\hrule height 0.6pt}
+$\ce{MgCO3}$ & 540 & $+117$ \\
+\noalign{\hrule height 0.6pt}
+$\ce{CaCO3}$ & 900 & $+176$ \\
+\noalign{\hrule height 0.6pt}
+$\ce{SrCO3}$ & 1280 & $+238$ \\
+\noalign{\hrule height 0.6pt}
+$\ce{BaCO3}$ & 1360 & $+268$ \\
+\noalign{\hrule height 0.6pt}
+\end{tabular}
+\end{center}
+
+\vspace{1mm}
+
+\textbf{[用极化解释]} 分解的实质是阳离子把碳酸根（或硝酸根）中的电子拉向自己，削弱并最终断裂 $\ce{C-O}$（或 $\ce{N-O}$）键。
+
+\vspace{-2mm}
+
+\begin{itemize}
+\setlength{\itemsep}{-3pt}
+\item 自上而下，阳离子半径增大，电荷密度减小，\textbf{极化能力减弱}；
+\item 碳酸根、硝酸根被极化的程度减小，$\ce{C-O}$、$\ce{N-O}$ 键被削弱的程度减小；
+\item 因此需要\textbf{更高的温度}才能分解，热稳定性增大。
+\end{itemize}
+
+\vspace{1mm}
+
+表中 $\Delta H$ 均为正值（分解吸热），且自上而下\textbf{越来越大}，说明分解越来越困难，与分解温度的升高一致。
+
+\textbf{[对比]} 同一周期的阳离子，电荷越高极化能力越强，对应碳酸盐越不稳定，例如热稳定性
+
+$$\ce{Na2CO3} > \ce{MgCO3} > \ce{Al2(CO3)3}\ (\text{不存在，实际分解为 } \ce{Al2O3})$$
+
+\begin{mdframed}
+\textbf{[例2]}（教材原题）
+
+\vspace{1mm}
+
+（1）写出 $\ce{Ca(NO3)2}$ 受热分解的化学方程式：\ansline{9cm}
+
+\vspace{1mm}
+
+（2）描述第 2 族硝酸盐分解温度的变化趋势，并解释原因：
+
+\ansline{9cm}
+
+\begin{ansbox}
+（1）$$\ce{2Ca(NO3)2(s) -> 2CaO(s) + 4NO2(g) + O2(g)}$$
+
+（2）自上而下（Mg 到 Ba）分解温度升高，热稳定性增大。原因是阳离子半径依次增大、电荷密度依次减小，对硝酸根离子的极化能力依次减弱；硝酸根中的 $\ce{N-O}$ 键被削弱的程度减小，因而需要更高的温度才能分解。
+\end{ansbox}
+\end{mdframed}
+
+% ============================================================
+\section{氢氧化物的溶解度（Solubility of Hydroxides）}
+
+\textbf{[溶解度趋势]} 第 2 族氢氧化物的溶解度\textbf{自上而下增大}：
+
+\vspace{1mm}
+
+\begin{center}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}}
+\noalign{\hrule height 0.6pt}
+\makecell{氢氧化物} & \makecell{溶解度 / $\mathrm{mol\,dm^{-3}}$} & \makecell{相对大小} \\
+\noalign{\hrule height 0.6pt}
+$\ce{Mg(OH)2}$ & $2.0\times10^{-4}$ & 最难溶 \\
+\noalign{\hrule height 0.6pt}
+$\ce{Ca(OH)2}$ & $1.5\times10^{-2}$ & 微溶 \\
+\noalign{\hrule height 0.6pt}
+$\ce{Sr(OH)2}$ & $3.4\times10^{-2}$ & 可溶 \\
+\noalign{\hrule height 0.6pt}
+$\ce{Ba(OH)2}$ & $1.5\times10^{-1}$ & 最易溶 \\
+\noalign{\hrule height 0.6pt}
+\end{tabular}
+\end{center}
+
+\vspace{1mm}
+
+\textbf{[溶度积]} 难溶氢氧化物存在沉淀溶解平衡：
+
+$$\ce{M(OH)2(s) <=> M^{2+}(aq) + 2OH-(aq)} \qquad K_{\mathrm{sp}} = [\ce{M^{2+}}][\ce{OH-}]^2$$
+
+$K_{\mathrm{sp}}$ 越小，溶解度越小。同类型的难溶盐可直接用 $K_{\mathrm{sp}}$ 比较溶解度，所以自上而下 $K_{\mathrm{sp}}$ \fillin[依次增大][2cm]。
+
+\textbf{[用焓变解释]} 溶解过程可拆成两步，\textbf{晶格能}（$\Delta H_{\mathrm{latt}}$，由气态离子形成 1 mol 晶体时放出的焓变，为负值）与\textbf{水合焓}（$\Delta H_{\mathrm{hyd}}$，气态离子被水合时放出的焓变，也为负值）：
+
+\vspace{1mm}
+
+\begin{center}
+\begin{tikzpicture}[font=\footnotesize, x=1cm, y=1cm]
+  \node (s) at (0,0) {$\ce{M(OH)2(s)}$};
+  \node (aq) at (9.2,0) {$\ce{M^{2+}(aq) + 2OH-(aq)}$};
+  \node (g) at (4.6,-2.1) {$\ce{M^{2+}(g) + 2OH-(g)}$};
+  \draw[->,thick] (s) -- node[above] {$\Delta H_{\mathrm{sol}}$} (aq);
+  \draw[->,thick] (s) -- node[left,pos=0.55] {$-\Delta H_{\mathrm{latt}}$} (g);
+  \draw[->,thick] (g) -- node[right,pos=0.55] {$\Delta H_{\mathrm{hyd}}$} (aq);
+\end{tikzpicture}
+\end{center}
+
+\vspace{-4mm}
+
+由 Hess 定律：
+
+$$\Delta H_{\mathrm{sol}} = \Delta H_{\mathrm{hyd}} - \Delta H_{\mathrm{latt}}$$
+
+$\Delta H_{\mathrm{sol}}$ 越负（越放热），溶解越容易，溶解度越大。
+
+\textbf{[为什么氢氧化物越往下越易溶]} $\ce{OH-}$ 是\textbf{半径较小}的阴离子，与第 2 族阳离子的半径相近。
+
+\vspace{-2mm}
+
+\begin{itemize}
+\setlength{\itemsep}{-3pt}
+\item 自上而下，阳离子变大，$\Delta H_{\mathrm{latt}}$ 与 $\Delta H_{\mathrm{hyd}}$ 都变得不那么放热（数值都向正方向移动）；
+\item 因为阴、阳离子半径相近，晶格中离子间距随阳离子增大而明显增大，$\Delta H_{\mathrm{latt}}$ 向正方向移动的幅度\textbf{更大}；
+\item 于是 $\Delta H_{\mathrm{sol}} = \Delta H_{\mathrm{hyd}} - \Delta H_{\mathrm{latt}}$ 越来越负，溶解越来越放热，溶解度增大。
+\end{itemize}
+
+\vspace{1mm}
+
+\textbf{[应用]} $\ce{Mg(OH)2}$ 难溶而 $\ce{Ba(OH)2}$ 可溶，因此 $\ce{Ba(OH)2}$ 常用于配制标准碱溶液；$\ce{Mg(OH)2}$ 的悬浊液（乳镁）可作胃酸中和剂，因为它的碱性温和、不会像 $\ce{Ba(OH)2}$ 那样强烈腐蚀。
+
+% ============================================================
+\section{硫酸盐的溶解度（Solubility of Sulfates）}
+
+\textbf{[溶解度趋势]} 与氢氧化物\textbf{相反}，第 2 族硫酸盐的溶解度\textbf{自上而下减小}：
+
+\vspace{1mm}
+
+\begin{center}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}c!{\vrule width 0.6pt}}
+\noalign{\hrule height 0.6pt}
+\makecell{硫酸盐} & \makecell{溶解度 / $\mathrm{mol\,dm^{-3}}$} & \makecell{相对大小} \\
+\noalign{\hrule height 0.6pt}
+$\ce{MgSO4}$ & $1.83$ & 易溶 \\
+\noalign{\hrule height 0.6pt}
+$\ce{CaSO4}$ & $4.66\times10^{-2}$ & 微溶 \\
+\noalign{\hrule height 0.6pt}
+$\ce{SrSO4}$ & $7.11\times10^{-4}$ & 难溶 \\
+\noalign{\hrule height 0.6pt}
+$\ce{BaSO4}$ & $9.43\times10^{-6}$ & 最难溶 \\
+\noalign{\hrule height 0.6pt}
+\end{tabular}
+\end{center}
+
+\vspace{1mm}
+
+\textbf{[为什么硫酸盐越往下越难溶]} $\ce{SO4^{2-}}$ 是\textbf{半径很大}的阴离子，远大于第 2 族阳离子。
+
+\vspace{-2mm}
+
+\begin{itemize}
+\setlength{\itemsep}{-3pt}
+\item 晶格能主要由大阴离子决定，阳离子变大时 $\Delta H_{\mathrm{latt}}$ 变化\textbf{较小}；
+\item 水合焓主要由\textbf{小阳离子}决定，阳离子变大时 $\Delta H_{\mathrm{hyd}}$ 向正方向移动的幅度\textbf{较大}；
+\item 于是 $\Delta H_{\mathrm{sol}} = \Delta H_{\mathrm{hyd}} - \Delta H_{\mathrm{latt}}$ 越来越正，溶解越来越吸热，溶解度减小。
+\end{itemize}
+
+\vspace{1mm}
+
+\textbf{[对比记忆]} 两组趋势的差别只在于\textbf{阴离子的大小}：
+
+\vspace{1mm}
+
+\begin{center}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{!{\vrule width 0.6pt}p{0.22\textwidth}!{\vrule width 0.6pt}p{0.16\textwidth}!{\vrule width 0.6pt}p{0.22\textwidth}!{\vrule width 0.6pt}p{0.24\textwidth}!{\vrule width 0.6pt}}
+\noalign{\hrule height 0.6pt}
+\makecell{化合物} & \makecell{阴离子大小} & \makecell{自上而下的溶解度} & \makecell{$\Delta H_{\mathrm{sol}}$ 的变化} \\
+\noalign{\hrule height 0.6pt}
+氢氧化物 & 小 & 增大 & 越来越负（更放热） \\
+\noalign{\hrule height 0.6pt}
+硫酸盐 & 大 & 减小 & 越来越正（更吸热） \\
+\noalign{\hrule height 0.6pt}
+\end{tabular}
+\end{center}
+
+\vspace{1mm}
+
+\textbf{[检验硫酸根]} $\ce{BaSO4}$ 极难溶且不溶于稀硝酸（或稀盐酸），因此用 $\ce{BaCl2}$ 溶液并酸化来检验 $\ce{SO4^{2-}}$：
+
+$$\ce{Ba^{2+}(aq) + SO4^{2-}(aq) -> BaSO4(s)}\qquad \text{白色沉淀}$$
+
+\begin{mdframed}
+\textbf{[例3]}（教材原题）$\ce{BaSO4}$ 是第 2 族硫酸盐中最难溶的一个。解释第 2 族硫酸盐溶解度的变化趋势：
+
+\ansline{9cm}
+
+\begin{ansbox}
+自上而下硫酸盐的溶解度减小。溶解焓 $\Delta H_{\mathrm{sol}} = \Delta H_{\mathrm{hyd}} - \Delta H_{\mathrm{latt}}$。$\ce{SO4^{2-}}$ 半径很大，晶格能主要由它决定，阳离子半径增大时 $\Delta H_{\mathrm{latt}}$（放热）减小得较少；而水合焓主要来自半径较小的阳离子，阳离子增大时 $\Delta H_{\mathrm{hyd}}$（放热）减小得较多。因此 $\Delta H_{\mathrm{sol}}$ 越来越正，溶解越来越吸热，溶解度越来越小，$\ce{BaSO4}$ 最难溶。
+\end{ansbox}
+\end{mdframed}
+
+\begin{mdframed}
+\textbf{[例4]} 把 $\ce{BaCO3}$ 与 $\ce{BaSO4}$ 分别加入足量稀盐酸中，哪一个会溶解？结合平衡移动解释：
+
+\ansline{9cm}
+
+\begin{ansbox}
+$\ce{BaCO3}$ 溶解，$\ce{BaSO4}$ 不溶解。
+
+$\ce{BaCO3}$ 加入盐酸后：
+
+$$\ce{BaCO3(s) + 2H+(aq) -> Ba^{2+}(aq) + CO2(g) + H2O(l)}$$
+
+$\ce{CO2}$ 逸出使 $\ce{CO3^{2-}}$ 浓度不断降低，$\ce{BaCO3}$ 的沉淀溶解平衡不断右移，沉淀溶解。
+
+$\ce{BaSO4}$ 的 $K_{\mathrm{sp}}$ 极小，且 $\ce{SO4^{2-}}$ 不与 $\ce{H+}$ 反应、没有气体逸出，平衡不能右移，故 $\ce{BaSO4}$ 不溶于稀盐酸。这一差别正是用 $\ce{BaCl2}$ 酸化检验 $\ce{SO4^{2-}}$ 的依据。
+\end{ansbox}
+\end{mdframed}
+
+\section*{本讲小结：第 2 族的结构与性质趋势}
+
+\vspace{1mm}
+
+\begin{center}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{!{\vrule width 0.6pt}p{0.18\textwidth}!{\vrule width 0.6pt}p{0.52\textwidth}!{\vrule width 0.6pt}p{0.20\textwidth}!{\vrule width 0.6pt}}
+\noalign{\hrule height 0.6pt}
+\makecell{性质} & \makecell{趋势与原因} & \makecell{关键点} \\
+\noalign{\hrule height 0.6pt}
+电子构型 & $n\mathrm{s}^2$，只形成 +2 离子
+\newline{\small Group 2 elements have the outer configuration $n\mathrm{s}^2$ and form only +2 ions.} & 无变价 \\
+\noalign{\hrule height 0.6pt}
+极化 & 阳离子越小、电荷越高，极化能力越强；阴离子越大越易被极化
+\newline{\small The ability of a cation to distort an anion's electron cloud.} & 共价特征 \\
+\noalign{\hrule height 0.6pt}
+热稳定性 & 碳酸盐、硝酸盐自上而下更稳定
+\newline{\small The temperature at which a compound decomposes; it increases down the group.} & 极化减弱 \\
+\noalign{\hrule height 0.6pt}
+氢氧化物 & 自上而下溶解度增大，$\Delta H_{\mathrm{sol}}$ 更负
+\newline{\small Solubility increases down the group because dissolution becomes more exothermic.} & 阴离子小 \\
+\noalign{\hrule height 0.6pt}
+硫酸盐 & 自上而下溶解度减小，$\Delta H_{\mathrm{sol}}$ 更正
+\newline{\small Solubility decreases down the group because dissolution becomes more endothermic.} & $\ce{BaSO4}$ 最难溶 \\
+\noalign{\hrule height 0.6pt}
+\end{tabular}
+\end{center}
+
+\vspace{6mm}
+
+\section*{课后作业}
+
+\input{exercises/lecture15_ex}
+
+\input{exercises/answers/lecture15_ans}
+
+\input{appendix/lecture15_app}
